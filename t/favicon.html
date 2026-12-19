@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولّد favicon من صورة — ICO وPNG | صندوق</title>
+<meta name="description" content="اعمل favicon.ico وأيقونات PNG لكل المقاسات من صورة واحدة، مع كود HTML جاهز. كله في المتصفح.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/favicon.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مولّد favicon من صورة — ICO وPNG | صندوق">
+<meta property="og:description" content="اعمل favicon.ico وأيقونات PNG لكل المقاسات من صورة واحدة، مع كود HTML جاهز. كله في المتصفح.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/favicon.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مولّد فافيكون — Favicon Generator", "url": "https://sandouq-taupe.vercel.app/t/favicon.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل favicon.ico وأيقونات PNG لكل المقاسات من صورة واحدة، مع كود HTML جاهز. كله في المتصفح.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/images.html">صور وملفات</a> <span>›</span> <span>مولّد فافيكون</span></div>
+    <h1><span data-ar="مولّد فافيكون" data-en="Favicon Generator">مولّد فافيكون</span></h1>
+    <p class="lead"><span data-ar="ارفع صورة مربعة، وهنطلعلك favicon.ico + أيقونات ١٦ و٣٢ و١٨٠ و١٩٢ و٥١٢ وكود HTML جاهز." data-en="اعمل favicon.ico وأيقونات PNG لكل المقاسات من صورة واحدة، مع كود HTML جاهز. كله في المتصفح.">ارفع صورة مربعة، وهنطلعلك favicon.ico + أيقونات ١٦ و٣٢ و١٨٠ و١٩٢ و٥١٢ وكود HTML جاهز.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="field"><label for="file">اختار صورة (PNG أو JPG مربعة)</label><input type="file" id="file" accept="image/*"></div>
+<div class="btn-row"><button class="btn btn-primary" id="go" disabled>ولّد الأيقونات</button>
+  <button class="btn btn-ghost" id="zip" disabled>حمّل الكل ZIP</button></div>
+<div class="note" id="st"></div>
+<div class="result" id="out" style="margin-top:16px"></div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنرسم الصورة على canvas بكل مقاس، وبنجمع مقاسات ١٦ و٣٢ و٤٨ في ملف .ico واحد (PNG داخل ICO).</p><p>أيقونة ١٨٠ للآيفون، و١٩٢ و٥١٢ لأندرويد وPWA.</p><p>الكود الجاهز بيتحط في <head> وبيغطي المتصفحات والموبايل.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الصورة لازم مربعة؟</summary><p>أحسن نتيجة أيوه. الصورة المستطيلة هتتقص من النص.</p></details><details><summary>فين أحط الملفات؟</summary><p>في جذر الموقع، والكود في <head>.</p></details><details><summary>الصورة بتترفع؟</summary><p>لا، التوليد في المتصفح.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/image-compress.html"><div class="ico">🗜️</div><h3><span data-ar="ضغط الصور" data-en="Image Compressor">ضغط الصور</span></h3><p><span data-ar="صغّر حجم الصور من غير ما تخسر جودة، ونزّلها كلها مرة واحدة." data-en="اضغط صور JPG وPNG وWebP أونلاين مجانًا. الضغط بيحصل جوه المتصفح، وصورك مش بتترفع على أي سيرفر.">صغّر حجم الصور من غير ما تخسر جودة، ونزّلها كلها مرة واحدة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-convert.html"><div class="ico">🔄</div><h3><span data-ar="تحويل صيغ الصور" data-en="Image Format Converter">تحويل صيغ الصور</span></h3><p><span data-ar="حوّل من JPG لـPNG لـWebP وغيّر المقاس، لأكتر من صورة مرة واحدة." data-en="حوّل صور JPG إلى PNG أو WebP والعكس أونلاين مجانًا، وغيّر مقاس الصورة. كل حاجة بتحصل جوه المتصفح.">حوّل من JPG لـPNG لـWebP وغيّر المقاس، لأكتر من صورة مرة واحدة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/images-to-pdf.html"><div class="ico">📄</div><h3><span data-ar="صور إلى PDF" data-en="Images to PDF">صور إلى PDF</span></h3><p><span data-ar="حوّل صورك لملف PDF واحد مرتّب، كل صورة في صفحة." data-en="حوّل صور JPG وPNG إلى ملف PDF واحد أونلاين. الترتيب بمزاجك، والملف بيتعمل جوه المتصفح من غير رفع.">حوّل صورك لملف PDF واحد مرتّب، كل صورة في صفحة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-crop.html"><div class="ico">✂️</div><h3><span data-ar="قص الصور" data-en="Crop Image">قص الصور</span></h3><p><span data-ar="اقصص أي جزء من الصورة بالسحب، أو بمقاس جاهز ١:١ و١٦:٩." data-en="اقصص أي صورة بالسحب أو بنسبة جاهزة (١:١، ١٦:٩، ٤:٥). القص بيحصل في المتصفح من غير رفع.">اقصص أي جزء من الصورة بالسحب، أو بمقاس جاهز ١:١ و١٦:٩.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-resize.html"><div class="ico">📐</div><h3><span data-ar="تصغير الصور" data-en="Resize Image">تصغير الصور</span></h3><p><span data-ar="غيّر مقاس أي صورة بالبكسل أو بالنسبة، مع الحفاظ على الأبعاد." data-en="غيّر مقاس أي صورة بالبكسل أو بالنسبة المئوية مع الحفاظ على النسبة. التعديل في المتصفح من غير رفع.">غيّر مقاس أي صورة بالبكسل أو بالنسبة، مع الحفاظ على الأبعاد.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-to-webp.html"><div class="ico">🌐</div><h3><span data-ar="تحويل إلى WebP" data-en="Convert to WebP">تحويل إلى WebP</span></h3><p><span data-ar="حوّل صور JPG وPNG لـWebP بحجم أصغر وبنفس الوضوح." data-en="حوّل JPG وPNG إلى WebP بجودة تختارها. ملفات أخف بنفس الوضوح، والتحويل في المتصفح من غير رفع.">حوّل صور JPG وPNG لـWebP بحجم أصغر وبنفس الوضوح.</span></p><div class="tag">صور وملفات</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var fileEl=document.getElementById('file'),go=document.getElementById('go'),zipBtn=document.getElementById('zip'),
+    st=document.getElementById('st'),out=document.getElementById('out');
+var files=[];
+fileEl.addEventListener('change',function(){ go.disabled=!fileEl.files.length; });
+function makeIco(pngs){ // pngs: [{size, bytes}]
+  var count=pngs.length, header=6+16*count;
+  var total=header; pngs.forEach(function(p){ total+=p.bytes.length; });
+  var buf=new ArrayBuffer(total), v=new DataView(buf), off=0;
+  v.setUint16(0,0,true); v.setUint16(2,1,true); v.setUint16(4,count,true); off=6;
+  var dataOff=header;
+  pngs.forEach(function(p){
+    v.setUint8(off, p.size>=256?0:p.size); v.setUint8(off+1, p.size>=256?0:p.size);
+    v.setUint8(off+2,0); v.setUint8(off+3,0);
+    v.setUint16(off+4,1,true); v.setUint16(off+6,32,true);
+    v.setUint32(off+8,p.bytes.length,true); v.setUint32(off+12,dataOff,true);
+    off+=16; dataOff+=p.bytes.length;
+  });
+  var u8=new Uint8Array(buf), pos=header;
+  pngs.forEach(function(p){ u8.set(p.bytes,pos); pos+=p.bytes.length; });
+  return new Blob([u8],{type:'image/x-icon'});
+}
+go.addEventListener('click',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  st.textContent='جاري التوليد…'; files=[];
+  var bmp=await createImageBitmap(f);
+  var side=Math.min(bmp.width,bmp.height), sx=(bmp.width-side)/2, sy=(bmp.height-side)/2;
+  var sizes=[16,32,48,180,192,512], pngs=[];
+  for(var i=0;i<sizes.length;i++){
+    var s=sizes[i], cv=document.createElement('canvas'); cv.width=s; cv.height=s;
+    cv.getContext('2d').drawImage(bmp,sx,sy,side,side,0,0,s,s);
+    var blob=await new Promise(function(r){cv.toBlob(r,'image/png');});
+    var bytes=new Uint8Array(await blob.arrayBuffer());
+    if(s<=48) pngs.push({size:s,bytes:bytes});
+    files.push({name:'icon-'+s+'.png', blob:blob});
+    if(s===180) files.push({name:'apple-touch-icon.png', blob:blob});
+  }
+  var ico=makeIco(pngs);
+  files.push({name:'favicon.ico', blob:ico});
+  var code='<link rel="icon" href="/favicon.ico" sizes="any">\n<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">';
+  out.innerHTML='<div class="thumbs">'+sizes.map(function(s){
+      var u=URL.createObjectURL(files.find(function(x){return x.name==='icon-'+s+'.png';}).blob);
+      return '<div class="thumb"><img src="'+u+'" alt=""><div class="meta"><b>'+s+'px</b></div></div>'; }).join('')+'</div>'+
+    '<div class="field" style="margin-top:12px"><label>كود HTML</label><textarea readonly id="code" style="direction:ltr;min-height:110px">'+code.replace(/</g,'&lt;')+'</textarea></div>'+
+    '<div class="btn-row"><button class="btn btn-ghost" id="copycode">انسخ الكود</button></div>';
+  document.getElementById('copycode').addEventListener('click',function(){ S.copy(code,this); });
+  zipBtn.disabled=false; st.textContent='تم ✓ '+files.length+' ملف';
+});
+zipBtn.addEventListener('click',function(){ if(files.length) S.zip(files).then(function(z){S.download(z,'sandouq-favicon.zip');}); });
+
+</script>
+
+</body>
+</html>

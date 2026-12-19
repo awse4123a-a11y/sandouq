@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دمج ملفات PDF أونلاين مجانًا — من غير رفع | صندوق</title>
+<meta name="description" content="اجمع عدة ملفات PDF في ملف واحد أونلاين مجانًا. الدمج بيحصل في المتصفح، وملفاتك مش بتترفع على أي سيرفر.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/pdf-merge.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="دمج ملفات PDF أونلاين مجانًا — من غير رفع | صندوق">
+<meta property="og:description" content="اجمع عدة ملفات PDF في ملف واحد أونلاين مجانًا. الدمج بيحصل في المتصفح، وملفاتك مش بتترفع على أي سيرفر.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/pdf-merge.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "دمج ملفات PDF — Merge PDF", "url": "https://sandouq-taupe.vercel.app/t/pdf-merge.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اجمع عدة ملفات PDF في ملف واحد أونلاين مجانًا. الدمج بيحصل في المتصفح، وملفاتك مش بتترفع على أي سيرفر.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/pdf.html">PDF</a> <span>›</span> <span>دمج ملفات PDF</span></div>
+    <h1><span data-ar="دمج ملفات PDF" data-en="Merge PDF">دمج ملفات PDF</span></h1>
+    <p class="lead"><span data-ar="اختار ملفين أو أكتر، ورتّبهم، وهنطلعلك ملف PDF واحد — كله على جهازك." data-en="اجمع عدة ملفات PDF في ملف واحد أونلاين مجانًا. الدمج بيحصل في المتصفح، وملفاتك مش بتترفع على أي سيرفر.">اختار ملفين أو أكتر، ورتّبهم، وهنطلعلك ملف PDF واحد — كله على جهازك.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="files">اختار ملفات PDF</label>
+      <input type="file" id="files" accept="application/pdf" multiple></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">ادمج الملفات</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div><div class="result" id="out"><p class="note">النتيجة هتظهر هنا: عدد الصفحات وحجم الملف ولينك التنزيل.</p></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>كل ملف بيتقرا في المتصفح بمكتبة pdf-lib، وبننسخ صفحاته بالترتيب وبنحطها في مستند جديد.</p><p>الملف الناتج بيتنزّل على جهازك على طول. مفيش رفع ولا سيرفر، فمفيش حد بيشوف المستندات.</p><p>الترتيب هو ترتيب اختيار الملفات، وكل صفحة بتحافظ على مقاسها الأصلي.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>ملفاتي بتترفع؟</summary><p>لا. كل العملية في المتصفح، والملفات بتفضل على جهازك.</p></details><details><summary>فيه حد لعدد الملفات؟</summary><p>مفيش حد ثابت، بس الملفات الكبيرة جدًا (أكتر من ٥٠ ميجا) ممكن تتقل على الموبايل.</p></details><details><summary>الملف بيفقد جودته؟</summary><p>لا، الصفحات بتتنسخ زي ما هي من غير إعادة ضغط.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/pdf-split.html"><div class="ico">✂️</div><h3><span data-ar="تقسيم PDF" data-en="Split PDF">تقسيم PDF</span></h3><p><span data-ar="افصل صفحات PDF لملفات منفصلة أو نطاقات تختارها." data-en="افصل ملف PDF إلى صفحات منفصلة أو نطاقات مختارة. كل حاجة بتحصل في المتصفح من غير رفع.">افصل صفحات PDF لملفات منفصلة أو نطاقات تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-compress.html"><div class="ico">🗜️</div><h3><span data-ar="ضغط PDF" data-en="Compress PDF">ضغط PDF</span></h3><p><span data-ar="صغّر حجم PDF بتحويل صفحاته لصور بجودة تختارها." data-en="اضغط ملف PDF كبير في المتصفح: تحويل الصفحات لصور بجودة أقل وإعادة بناء الملف. من غير رفع.">صغّر حجم PDF بتحويل صفحاته لصور بجودة تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-to-images.html"><div class="ico">🖼️</div><h3><span data-ar="PDF إلى صور" data-en="PDF to Images">PDF إلى صور</span></h3><p><span data-ar="حوّل صفحات PDF لصور PNG أو JPG بجودة تختارها." data-en="حوّل صفحات PDF إلى صور PNG أو JPG في المتصفح. تحميل منفرد أو ZIP، من غير رفع الملف.">حوّل صفحات PDF لصور PNG أو JPG بجودة تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-rotate.html"><div class="ico">🔄</div><h3><span data-ar="لف صفحات PDF" data-en="Rotate PDF">لف صفحات PDF</span></h3><p><span data-ar="لف صفحات PDF ٩٠ أو ١٨٠ أو ٢٧٠ درجة." data-en="دوّر صفحات أي PDF بزاوية ٩٠ أو ١٨٠ أو ٢٧٠ درجة، لكل الصفحات أو صفحات محددة. في المتصفح من غير رفع.">لف صفحات PDF ٩٠ أو ١٨٠ أو ٢٧٠ درجة.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-delete-pages.html"><div class="ico">🗑️</div><h3><span data-ar="شيل صفحات من PDF" data-en="Delete PDF Pages">شيل صفحات من PDF</span></h3><p><span data-ar="احذف صفحات معينة من ملف PDF وسيب الباقي." data-en="احذف أي صفحات من ملف PDF في المتصفح: اكتب أرقام الصفحات أو نطاقات. من غير رفع.">احذف صفحات معينة من ملف PDF وسيب الباقي.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-watermark.html"><div class="ico">💧</div><h3><span data-ar="علامة مائية على PDF" data-en="PDF Watermark">علامة مائية على PDF</span></h3><p><span data-ar="حط نص مائي على كل صفحات PDF (اسمك أو «مسودة»)." data-en="ضيف علامة مائية نصية على صفحات PDF: الاسم أو «مسودة» أو أي نص، بشفافية وزاوية تختارها. في المتصفح.">حط نص مائي على كل صفحات PDF (اسمك أو «مسودة»).</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-reorder.html"><div class="ico">🔀</div><h3><span data-ar="ترتيب صفحات PDF" data-en="Reorder PDF Pages">ترتيب صفحات PDF</span></h3><p><span data-ar="اسحب الصفحات ورتّبها زي ما تحب ونزّل الملف تاني." data-en="رتّب صفحات أي PDF بالسحب أو بأسهم الترتيب، ونزّل الملف بالترتيب الجديد. كله في المتصفح بدون رفع.">اسحب الصفحات ورتّبها زي ما تحب ونزّل الملف تاني.</span></p><div class="tag">PDF</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/pdf-lib.min.js"></script>
+<script>
+
+var filesEl=document.getElementById('files'),go=document.getElementById('go'),out=document.getElementById('out'),st=document.getElementById('st');
+go.addEventListener('click',async function(){
+  if(!filesEl.files.length){st.textContent='اختار ملف واحد على الأقل.';return;}
+  if(!window.PDFLib){st.textContent='المكتبة لسه بتتحمّل، جرّب بعد ثانية.';return;}
+  go.disabled=true; st.textContent='جاري الدمج…';
+  try{
+    var merged=await PDFLib.PDFDocument.create(), total=0, names=[];
+    for(var i=0;i<filesEl.files.length;i++){
+      var f=filesEl.files[i];
+      var doc=await PDFLib.PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:true});
+      var pages=await merged.copyPages(doc, doc.getPageIndices());
+      pages.forEach(function(p){merged.addPage(p);});
+      total+=pages.length; names.push(f.name+' ('+pages.length+')');
+    }
+    var bytes=await merged.save();
+    var blob=new Blob([bytes],{type:'application/pdf'}), url=URL.createObjectURL(blob);
+    out.innerHTML='<div class="stat"><span>عدد الملفات</span><b>'+filesEl.files.length+'</b></div>'+
+      '<div class="stat"><span>عدد الصفحات</span><b>'+total+'</b></div>'+
+      '<div class="stat"><span>حجم الملف</span><b>'+S.fmtBytes(blob.size)+'</b></div>'+
+      '<p class="note">'+names.join(' · ')+'</p>'+
+      '<div class="btn-row" style="margin-top:12px"><a class="btn btn-primary" href="'+url+'" download="sandouq-merged.pdf">نزّل الملف</a></div>';
+    st.textContent='تم ✓';
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message; }
+  go.disabled=false;
+});
+
+</script>
+
+</body>
+</html>

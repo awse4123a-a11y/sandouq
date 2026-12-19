@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مؤقت أونلاين وعدّاد تنازلي بصوت | صندوق</title>
+<meta name="description" content="مؤقت تنازلي بسيط بصوت تنبيه عند النهاية. يشتغل في المتصفح من غير تسجيل ومن غير إعلانات.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/timer.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مؤقت أونلاين وعدّاد تنازلي بصوت | صندوق">
+<meta property="og:description" content="مؤقت تنازلي بسيط بصوت تنبيه عند النهاية. يشتغل في المتصفح من غير تسجيل ومن غير إعلانات.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/timer.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مؤقت وعدّاد تنازلي — Timer & Countdown", "url": "https://sandouq-taupe.vercel.app/t/timer.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "مؤقت تنازلي بسيط بصوت تنبيه عند النهاية. يشتغل في المتصفح من غير تسجيل ومن غير إعلانات.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/time.html">وقت</a> <span>›</span> <span>مؤقت وعدّاد تنازلي</span></div>
+    <h1><span data-ar="مؤقت وعدّاد تنازلي" data-en="Timer &amp; Countdown">مؤقت وعدّاد تنازلي</span></h1>
+    <p class="lead"><span data-ar="حدد الوقت، اضغط ابدأ، وهتلاقي تنبيه صوتي لما يخلص." data-en="مؤقت تنازلي بسيط بصوت تنبيه عند النهاية. يشتغل في المتصفح من غير تسجيل ومن غير إعلانات.">حدد الوقت، اضغط ابدأ، وهتلاقي تنبيه صوتي لما يخلص.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="mins">دقايق</label><input type="number" id="mins" value="5" min="0" max="600"></div>
+    <div class="field"><label for="secs">ثواني</label><input type="number" id="secs" value="0" min="0" max="59"></div>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="start">ابدأ</button>
+      <button class="btn btn-ghost" id="pause">إيقاف مؤقت</button>
+      <button class="btn btn-ghost" id="reset">تصفير</button>
+    </div>
+    <p class="note" id="st"></p>
+  </div>
+  <div class="result" style="display:grid;place-items:center">
+    <div class="big-num" id="clock" style="font-size:clamp(48px,12vw,84px)">05:00</div>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>العدّاد بيشتغل على ساعة المتصفح، والتنبيه صوت بيتولّد بـWeb Audio — مفيش ملف صوت بيتحمّل.</p><p>تقدر توقف وتكمل، أو تصفّر وتبدأ من الأول.</p><p>لو قفلت التاب، العدّاد بيكمل في الخلفية بس الصوت ممكن يتأخر حسب المتصفح.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>بيشتغل والتليفون مقفول؟</summary><p>المتصفحات بتوقف التابات في الخلفية. سيب الشاشة مفتوحة.</p></details><details><summary>الصوت بيتحمّل من النت؟</summary><p>لا، بيتولّد في المتصفح.</p></details><details><summary>أقدر أضيف أكتر من مؤقت؟</summary><p>الأداة دي مؤقت واحد. استخدم بومودورو لو عايز دورات.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/world-clock.html"><div class="ico">🌍</div><h3><span data-ar="الساعة العالمية" data-en="World Clock">الساعة العالمية</span></h3><p><span data-ar="شوف الساعة دلوقتي في أي مدينة في العالم." data-en="اعرف الوقت الحالي في أي مدينة في العالم وفرق التوقيت عن مكانك، مع تحديث لحظي.">شوف الساعة دلوقتي في أي مدينة في العالم.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/pomodoro.html"><div class="ico">🍅</div><h3><span data-ar="بومودورو" data-en="Pomodoro Timer">بومودورو</span></h3><p><span data-ar="٢٥ دقيقة شغل و٥ راحة — مؤقت بومودورو بسيط." data-en="مؤقت بومودورو بسيط: ٢٥ دقيقة شغل و٥ راحة، مع عدّاد للدورات وتنبيه صوتي. في المتصفح بدون تسجيل.">٢٥ دقيقة شغل و٥ راحة — مؤقت بومودورو بسيط.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-s.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى ثانية" data-en="Millisecond to Second">ملي ثانية إلى ثانية</span></h3><p><span data-ar="حوّل من ملي ثانية إلى ثانية فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Second instantly in your browser.">حوّل من ملي ثانية إلى ثانية فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-min.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى دقيقة" data-en="Millisecond to Minute">ملي ثانية إلى دقيقة</span></h3><p><span data-ar="حوّل من ملي ثانية إلى دقيقة فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Minute instantly in your browser.">حوّل من ملي ثانية إلى دقيقة فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-h.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى ساعة" data-en="Millisecond to Hour">ملي ثانية إلى ساعة</span></h3><p><span data-ar="حوّل من ملي ثانية إلى ساعة فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Hour instantly in your browser.">حوّل من ملي ثانية إلى ساعة فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-d.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى يوم" data-en="Millisecond to Day">ملي ثانية إلى يوم</span></h3><p><span data-ar="حوّل من ملي ثانية إلى يوم فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Day instantly in your browser.">حوّل من ملي ثانية إلى يوم فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-wk.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى أسبوع" data-en="Millisecond to Week">ملي ثانية إلى أسبوع</span></h3><p><span data-ar="حوّل من ملي ثانية إلى أسبوع فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Week instantly in your browser.">حوّل من ملي ثانية إلى أسبوع فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-mo.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى شهر (٣٠٫٤٤ يوم)" data-en="Millisecond to Month (30.44 d)">ملي ثانية إلى شهر (٣٠٫٤٤ يوم)</span></h3><p><span data-ar="حوّل من ملي ثانية إلى شهر (٣٠٫٤٤ يوم) فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Month (30.44 d) instantly in your browser.">حوّل من ملي ثانية إلى شهر (٣٠٫٤٤ يوم) فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var minsEl=document.getElementById('mins'),secsEl=document.getElementById('secs'),clock=document.getElementById('clock'),st=document.getElementById('st');
+var left=300, timer=null, running=false;
+function fmt(s){ var m=Math.floor(s/60), x=s%60; return String(m).padStart(2,'0')+':'+String(x).padStart(2,'0'); }
+function show(){ clock.textContent=fmt(Math.max(0,left)); }
+function beep(){
+  try{
+    var ctx=new (window.AudioContext||window.webkitAudioContext)();
+    [0,0.35,0.7].forEach(function(t){
+      var o=ctx.createOscillator(), g=ctx.createGain();
+      o.connect(g); g.connect(ctx.destination); o.frequency.value=880; o.type='sine';
+      g.gain.setValueAtTime(0.001,ctx.currentTime+t);
+      g.gain.exponentialRampToValueAtTime(0.3,ctx.currentTime+t+0.02);
+      g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+t+0.25);
+      o.start(ctx.currentTime+t); o.stop(ctx.currentTime+t+0.3);
+    });
+  }catch(e){}
+}
+function tick(){
+  left--; show();
+  if(left<=0){ clearInterval(timer); running=false; beep(); st.textContent='خلص الوقت ✓'; }
+}
+document.getElementById('start').addEventListener('click',function(){
+  if(running) return;
+  if(left<=0){ left=(parseInt(minsEl.value,10)||0)*60+(parseInt(secsEl.value,10)||0); }
+  if(left<=0){ st.textContent='حدد وقت أكبر من صفر.'; return; }
+  running=true; st.textContent='شغال…'; timer=setInterval(tick,1000);
+});
+document.getElementById('pause').addEventListener('click',function(){
+  clearInterval(timer); running=false; st.textContent='متوقف مؤقتًا';
+});
+document.getElementById('reset').addEventListener('click',function(){
+  clearInterval(timer); running=false;
+  left=(parseInt(minsEl.value,10)||0)*60+(parseInt(secsEl.value,10)||0);
+  st.textContent=''; show();
+});
+minsEl.addEventListener('input',function(){ if(!running){ left=(parseInt(minsEl.value,10)||0)*60+(parseInt(secsEl.value,10)||0); show(); } });
+secsEl.addEventListener('input',function(){ if(!running){ left=(parseInt(minsEl.value,10)||0)*60+(parseInt(secsEl.value,10)||0); show(); } });
+show();
+
+</script>
+
+</body>
+</html>

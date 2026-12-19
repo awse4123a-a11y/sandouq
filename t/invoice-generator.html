@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولّد فاتورة PDF — إيصال احترافي | صندوق</title>
+<meta name="description" content="اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/invoice-generator.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مولّد فاتورة PDF — إيصال احترافي | صندوق">
+<meta property="og:description" content="اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/invoice-generator.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مولّد فاتورة PDF — Invoice PDF Generator", "url": "https://sandouq-taupe.vercel.app/t/invoice-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/money.html">فلوس</a> <span>›</span> <span>مولّد فاتورة PDF</span></div>
+    <h1><span data-ar="مولّد فاتورة PDF" data-en="Invoice PDF Generator">مولّد فاتورة PDF</span></h1>
+    <p class="lead"><span data-ar="اكتب بياناتك وبنود الفاتورة، ونزّل PDF جاهز للإرسال." data-en="اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.">اكتب بياناتك وبنود الفاتورة، ونزّل PDF جاهز للإرسال.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="panel-grid">
+      <div class="field"><label for="from">من (اسمك/شركتك)</label><input type="text" id="from" value="Sandouq Studio"></div>
+      <div class="field"><label for="to">إلى (العميل)</label><input type="text" id="to" value="Client Name"></div>
+    </div>
+    <div class="panel-grid">
+      <div class="field"><label for="num">رقم الفاتورة</label><input type="text" id="num" value="INV-001" dir="ltr"></div>
+      <div class="field"><label for="date">التاريخ</label><input type="date" id="date"></div>
+    </div>
+    <div class="field"><label for="items">البنود (سطر لكل بند: الوصف | الكمية | السعر)</label>
+      <textarea id="items" style="min-height:110px;direction:ltr">Website design | 1 | 3000
+Logo animation | 1 | 800
+Extra revisions | 2 | 150</textarea></div>
+    <div class="panel-grid">
+      <div class="field"><label for="vat">الضريبة ٪</label><input type="number" id="vat" value="14"></div>
+      <div class="field"><label for="cur">العملة</label><input type="text" id="cur" value="EGP" dir="ltr"></div>
+    </div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">اعمل الفاتورة</button></div>
+    <div class="note" id="stat"></div>
+  </div>
+  <div class="result"><div id="preview" class="note">المعاينة هتظهر هنا.</div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الفاتورة بتتبني بمكتبة jsPDF وتتنزّل PDF على جهازك.</p><p>الإجمالي = مجموع (الكمية × السعر)، والضريبة بتتحسب على الإجمالي، وبعدها الخصم.</p><p>الخط الافتراضي إنجليزي، فاكتب البنود بالإنجليزي لو عايز مظهر مرتب — العربي بيطلع لكن مش موصول الحروف.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>ينفع عربي؟</summary><p>الأرقام والبنود الإنجليزية بتطلع مظبوطة. العربي محتاج خط عربي مضمّن، وده مش موجود هنا.</p></details><details><summary>فيه ترقيم فواتير؟</summary><p>لأ، انت بتكتب رقم الفاتورة.</p></details><details><summary>البيانات بتتحفظ؟</summary><p>لا.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/currency-convert.html"><div class="ico">💱</div><h3><span data-ar="محوّل العملات" data-en="Currency Converter">محوّل العملات</span></h3><p><span data-ar="حوّل بين العملات بسعر الصرف اللي تكتبه انت." data-en="حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.">حوّل بين العملات بسعر الصرف اللي تكتبه انت.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/compound-interest.html"><div class="ico">📈</div><h3><span data-ar="الفايدة المركبة" data-en="Compound Interest">الفايدة المركبة</span></h3><p><span data-ar="شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة." data-en="احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.">شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/zakat.html"><div class="ico">🕌</div><h3><span data-ar="حاسبة الزكاة" data-en="Zakat Calculator">حاسبة الزكاة</span></h3><p><span data-ar="احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪." data-en="احسب زكاة المال: النقود والدهب والفضة والأصول، مع النصاب (٨٥ جرام دهب) والزكاة ٢٫٥٪.">احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/loan-schedule.html"><div class="ico">📆</div><h3><span data-ar="جدول أقساط القرض" data-en="Loan Amortization Schedule">جدول أقساط القرض</span></h3><p><span data-ar="جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل." data-en="اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.">جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/salary-calc.html"><div class="ico">💼</div><h3><span data-ar="حاسبة مرتب مصري" data-en="Egyptian Salary Calculator">حاسبة مرتب مصري</span></h3><p><span data-ar="من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها." data-en="احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.">من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/electricity-calc.html"><div class="ico">⚡</div><h3><span data-ar="حاسبة فاتورة الكهربا" data-en="Electricity Bill Calculator">حاسبة فاتورة الكهربا</span></h3><p><span data-ar="احسب فاتورة الكهربا بشرائح تعدّلها بنفسك." data-en="احسب فاتورة الكهرباء من الاستهلاك بشرائح أسعار أنت بتعدّلها، مع رسوم ثابتة. الأرقام افتراضية.">احسب فاتورة الكهربا بشرائح تعدّلها بنفسك.</span></p><div class="tag">فلوس</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/jspdf.umd.min.js"></script>
+<script>
+
+document.getElementById('date').value=new Date().toISOString().slice(0,10);
+document.getElementById('go').addEventListener('click',function(){
+  if(!window.jspdf){ document.getElementById('stat').textContent='المكتبة لسه بتتحمل.'; return; }
+  var jsPDF=window.jspdf.jsPDF;
+  var doc=new jsPDF({unit:'pt',format:'a4'});
+  var from=document.getElementById('from').value, to=document.getElementById('to').value,
+      num=document.getElementById('num').value, date=document.getElementById('date').value,
+      vat=parseFloat(document.getElementById('vat').value)||0, cur=document.getElementById('cur').value||'EGP';
+  var items=document.getElementById('items').value.split('\n').map(function(l){
+    var p=l.split('|').map(function(s){return s.trim();});
+    return {desc:p[0]||'', qty:parseFloat(p[1])||1, price:parseFloat(p[2])||0};
+  }).filter(function(i){return i.desc;});
+  var W=595, M=48, y=60;
+  doc.setFontSize(24); doc.text('INVOICE', M, y);
+  doc.setFontSize(10); doc.text(num, W-M, y-8, {align:'right'});
+  doc.text(date, W-M, y+6, {align:'right'});
+  y+=40;
+  doc.setFontSize(11); doc.text('From: '+from, M, y);
+  doc.text('To: '+to, M, y+16);
+  y+=44;
+  doc.setDrawColor(180); doc.line(M,y,W-M,y); y+=18;
+  doc.setFontSize(10); doc.text('Description', M, y); doc.text('Qty', W-M-160, y); doc.text('Price', W-M-100, y); doc.text('Total', W-M, y, {align:'right'});
+  y+=12; doc.line(M,y,W-M,y); y+=18;
+  var subtotal=0;
+  items.forEach(function(it){
+    var total=it.qty*it.price; subtotal+=total;
+    doc.text(String(it.desc).slice(0,48), M, y);
+    doc.text(String(it.qty), W-M-160, y);
+    doc.text(it.price.toFixed(2), W-M-100, y);
+    doc.text(total.toFixed(2), W-M, y, {align:'right'});
+    y+=18;
+  });
+  y+=6; doc.line(M,y,W-M,y); y+=20;
+  var tax=subtotal*vat/100, grand=subtotal+tax;
+  doc.text('Subtotal', W-M-140, y); doc.text(subtotal.toFixed(2)+' '+cur, W-M, y, {align:'right'}); y+=16;
+  doc.text('VAT '+vat+'%', W-M-140, y); doc.text(tax.toFixed(2)+' '+cur, W-M, y, {align:'right'}); y+=18;
+  doc.setFontSize(12); doc.text('Total', W-M-140, y); doc.text(grand.toFixed(2)+' '+cur, W-M, y, {align:'right'});
+  doc.setFontSize(8); doc.text('Generated with Sandouq — sandouq-taupe.vercel.app', M, 800);
+  var blob=doc.output('blob'), url=URL.createObjectURL(blob);
+  document.getElementById('preview').innerHTML='<div class="stat"><span>البنود</span><b>'+items.length+'</b></div>'+
+    '<div class="stat"><span>قبل الضريبة</span><b>'+subtotal.toFixed(2)+' '+cur+'</b></div>'+
+    '<div class="stat"><span>الإجمالي</span><b>'+grand.toFixed(2)+' '+cur+'</b></div>'+
+    '<div class="btn-row" style="margin-top:12px"><a class="btn btn-primary" href="'+url+'" download="invoice-'+num+'.pdf">نزّل الفاتورة</a></div>';
+  document.getElementById('stat').textContent='تم ✓';
+});
+
+</script>
+
+</body>
+</html>

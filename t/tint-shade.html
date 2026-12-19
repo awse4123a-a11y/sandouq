@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تفتيح وتغميق لون — Tint &amp; Shade | صندوق</title>
+<meta name="description" content="اعمل نسخة أفتح وأغمق من لون.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/tint-shade.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تفتيح وتغميق لون — Tint &amp; Shade | صندوق">
+<meta property="og:description" content="اعمل نسخة أفتح وأغمق من لون.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/tint-shade.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/colors.html">ألوان</a> <span>›</span> <span>تفتيح وتغميق لون</span></div>
+    <h1><span data-ar="تفتيح وتغميق لون" data-en="Tint &amp; Shade">تفتيح وتغميق لون</span></h1><p class="lead"><span data-ar="اعمل نسخة أفتح وأغمق من لون." data-en="Lighter and darker versions of a color.">اعمل نسخة أفتح وأغمق من لون.</span></p>
+  </div>
+  <section class="tool-shell">
+    <div class="panel-grid">
+      <div><div id="form-fields"><div class="field"><label for="color"><span data-ar="اللون" data-en="Color">اللون</span></label><input type="color" id="color" data-field="color" value="#7c3aed" style="height:46px;padding:4px"></div><div class="field"><label for="percent"><span data-ar="النسبة ٪" data-en="Amount %">النسبة ٪</span></label><input type="number" id="percent" data-field="percent" value="20" inputmode="decimal"></div></div></div>
+      <div><div id="swatch" class="swatch" style="margin-bottom:12px;background:#7c3aed"></div><div class="result" id="out"></div></div>
+    </div>
+  </section>
+  <section class="prose"><h2><span data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</span></h2>
+    <p><span data-ar="الحساب بيتم في متصفحك بالمعادلات القياسية، والنتيجة بتتحدّث وانت بتغيّر أي رقم." data-en="Everything is computed in your browser with standard formulas; results update as you change any value.">الحساب بيتم في متصفحك بالمعادلات القياسية، والنتيجة بتتحدّث وانت بتغيّر أي رقم.</span></p>
+    <p class="note"><span data-ar="النتائج للاستخدام السريع والتقدير، مش بديل عن عقد أو استشارة متخصص." data-en="Results are for quick everyday use, not a substitute for a contract or professional advice.">النتائج للاستخدام السريع والتقدير، مش بديل عن عقد أو استشارة متخصص.</span></p>
+  </section>
+  <section class="related"><h2><span data-ar="أدوات في نفس القسم" data-en="More in this category">أدوات في نفس القسم</span></h2><div class="grid"><a class="card reveal" href="/t/hex-to-rgb.html"><div class="ico">🎨</div><h3><span data-ar="HEX إلى RGB" data-en="HEX to RGB">HEX إلى RGB</span></h3><p><span data-ar="حوّل كود اللون لأرقام RGB." data-en="Convert a hex color to RGB.">حوّل كود اللون لأرقام RGB.</span></p><div class="tag">ألوان</div></a><a class="card reveal" href="/t/rgb-to-hex.html"><div class="ico">🎨</div><h3><span data-ar="RGB إلى HEX" data-en="RGB to HEX">RGB إلى HEX</span></h3><p><span data-ar="حوّل RGB لكود HEX." data-en="Convert RGB values to hex.">حوّل RGB لكود HEX.</span></p><div class="tag">ألوان</div></a><a class="card reveal" href="/t/hex-to-hsl.html"><div class="ico">🎨</div><h3><span data-ar="HEX إلى HSL" data-en="HEX to HSL">HEX إلى HSL</span></h3><p><span data-ar="حوّل HEX لدرجة وتشبع وإضاءة." data-en="Convert hex to HSL.">حوّل HEX لدرجة وتشبع وإضاءة.</span></p><div class="tag">ألوان</div></a><a class="card reveal" href="/t/hsl-to-hex.html"><div class="ico">🎨</div><h3><span data-ar="HSL إلى HEX" data-en="HSL to HEX">HSL إلى HEX</span></h3><p><span data-ar="حوّل HSL لكود HEX." data-en="Convert HSL to hex.">حوّل HSL لكود HEX.</span></p><div class="tag">ألوان</div></a><a class="card reveal" href="/t/contrast-check.html"><div class="ico">🎨</div><h3><span data-ar="فاحص التباين" data-en="Contrast Checker">فاحص التباين</span></h3><p><span data-ar="نسبة التباين بين لونين ومعايير WCAG." data-en="WCAG contrast ratio between two colors.">نسبة التباين بين لونين ومعايير WCAG.</span></p><div class="tag">ألوان</div></a><a class="card reveal" href="/t/gradient-css.html"><div class="ico">🎨</div><h3><span data-ar="مولّد تدرّج CSS" data-en="CSS Gradient">مولّد تدرّج CSS</span></h3><p><span data-ar="اعمل كود تدرّج جاهز للنسخ." data-en="Generate CSS gradient code.">اعمل كود تدرّج جاهز للنسخ.</span></p><div class="tag">ألوان</div></a><a class="card reveal" href="/t/palette.html"><div class="ico">🎨</div><h3><span data-ar="باليت ألوان" data-en="Color Palette">باليت ألوان</span></h3><p><span data-ar="٥ ألوان متناسقة من لون واحد." data-en="Five harmonious colors from one.">٥ ألوان متناسقة من لون واحد.</span></p><div class="tag">ألوان</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/engines.js"></script>
+<script>SDQ.initForm("tint-shade");</script>
+
+</body>
+</html>

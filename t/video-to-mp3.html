@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحويل الفيديو إلى MP3 أونلاين مجانًا | صندوق</title>
+<meta name="description" content="استخرج الصوت من أي فيديو MP4 أو WebM كملف MP3 في المتصفح. من غير رفع ولا تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/video-to-mp3.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تحويل الفيديو إلى MP3 أونلاين مجانًا | صندوق">
+<meta property="og:description" content="استخرج الصوت من أي فيديو MP4 أو WebM كملف MP3 في المتصفح. من غير رفع ولا تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/video-to-mp3.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "فيديو إلى MP3 — Video to MP3", "url": "https://sandouq-taupe.vercel.app/t/video-to-mp3.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "استخرج الصوت من أي فيديو MP4 أو WebM كملف MP3 في المتصفح. من غير رفع ولا تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/video.html">فيديو</a> <span>›</span> <span>فيديو إلى MP3</span></div>
+    <h1><span data-ar="تحويل الفيديو إلى MP3" data-en="Video to MP3">تحويل الفيديو إلى MP3</span></h1>
+    <p class="lead"><span data-ar="اختار فيديو، وهنطلّع منه صوت MP3 — من غير رفع ولا برامج." data-en="استخرج الصوت من أي فيديو MP4 أو WebM كملف MP3 في المتصفح. من غير رفع ولا تسجيل.">اختار فيديو، وهنطلّع منه صوت MP3 — من غير رفع ولا برامج.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="file">اختار فيديو</label><input type="file" id="file" accept="video/*"></div>
+    <div class="field"><label for="kbps">الجودة</label>
+      <select id="kbps"><option value="128">١٢٨ كيلوبت (أصغر)</option><option value="192" selected>١٩٢ كيلوبت</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go" disabled>طلّع MP3</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div class="result"><div id="info" class="note">النتيجة هتظهر هنا.</div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنفك مسار الصوت من الفيديو بمحرك الصوت في المتصفح (Web Audio).</p><p>بعد كده بنشفّر الصوت MP3 بمكتبة lame اللي بتشتغل جوه الصفحة.</p><p>تقدر تختار جودة الملف: ١٢٨ أو ١٩٢ كيلوبت.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الفيديو بيترفع؟</summary><p>لا، كله على جهازك.</p></details><details><summary>أقصى مدة؟</summary><p>مفيش حد، بس الفيديوهات الطويلة محتاجة وقت وذاكرة.</p></details><details><summary>بيطلع بجودة عالية؟</summary><p>MP3 ١٩٢ كيلوبت كفاية جدًا للاستماع.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/video-to-gif.html"><div class="ico">🎞️</div><h3><span data-ar="فيديو إلى GIF" data-en="Video to GIF">فيديو إلى GIF</span></h3><p><span data-ar="حوّل جزء من فيديو لصورة متحركة GIF جاهزة للواتساب." data-en="حوّل أي فيديو إلى صورة GIF متحركة في المتصفح: تحدد البداية والمدة والمقاس والإطارات. من غير رفع ولا تسجيل.">حوّل جزء من فيديو لصورة متحركة GIF جاهزة للواتساب.</span></p><div class="tag">فيديو</div></a><a class="card reveal" href="/t/video-trim.html"><div class="ico">✂️</div><h3><span data-ar="قص الفيديو" data-en="Trim Video">قص الفيديو</span></h3><p><span data-ar="اقصص جزء من فيديو ونزّله WebM." data-en="اقتطع أي جزء من فيديو في المتصفح ونزّله WebM بجودة تختارها. من غير رفع ولا تسجيل.">اقصص جزء من فيديو ونزّله WebM.</span></p><div class="tag">فيديو</div></a><a class="card reveal" href="/t/video-compress.html"><div class="ico">📉</div><h3><span data-ar="ضغط الفيديو" data-en="Compress Video">ضغط الفيديو</span></h3><p><span data-ar="صغّر حجم فيديو بجودة أقل ونزّله WebM." data-en="اضغط أي فيديو في المتصفح: تصغير المقاس وتقليل البِت ريت ونزّله WebM. من غير رفع ولا برامج.">صغّر حجم فيديو بجودة أقل ونزّله WebM.</span></p><div class="tag">فيديو</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/lame.min.js"></script>
+<script>
+
+var fileEl=document.getElementById('file'),go=document.getElementById('go'),st=document.getElementById('st'),info=document.getElementById('info');
+fileEl.addEventListener('change',function(){ go.disabled=!fileEl.files.length; });
+go.addEventListener('click',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  if(!window.lamejs){ st.textContent='المكتبة لسه بتتحمّل.'; return; }
+  go.disabled=true; st.textContent='جاري فك الصوت…';
+  try{
+    var ctx=new (window.AudioContext||window.webkitAudioContext)();
+    var buf=await ctx.decodeAudioData(await f.arrayBuffer());
+    st.textContent='جاري تحويل MP3… يتيمه شوية.';
+    var ch=buf.numberOfChannels===2?2:1;
+    var enc=new lamejs.Mp3Encoder(ch, buf.sampleRate, parseInt(document.getElementById('kbps').value,10));
+    function to16(f32){ var a=new Int16Array(f32.length); for(var i=0;i<f32.length;i++){ var s=Math.max(-1,Math.min(1,f32[i])); a[i]=s<0?s*0x8000:s*0x7FFF; } return a; }
+    var L=to16(buf.getChannelData(0)), R=ch===2?to16(buf.getChannelData(1)):null;
+    var out=[], step=1152;
+    for(var i=0;i<L.length;i+=step){
+      var l=L.subarray(i,i+step), r=R?R.subarray(i,i+step):null;
+      var b=ch===2?enc.encodeBuffer(l,r):enc.encodeBuffer(l);
+      if(b.length) out.push(new Uint8Array(b));
+    }
+    var end=enc.flush(); if(end.length) out.push(new Uint8Array(end));
+    var blob=new Blob(out,{type:'audio/mpeg'}), url=URL.createObjectURL(blob);
+    info.innerHTML='<div class="stat"><span>المدة</span><b>'+buf.duration.toFixed(1)+' ثانية</b></div>'+
+      '<div class="stat"><span>الحجم</span><b>'+S.fmtBytes(blob.size)+'</b></div>'+
+      '<div class="btn-row" style="margin-top:12px"><a class="btn btn-primary" href="'+url+'" download="sandouq.mp3">نزّل MP3</a></div>';
+    st.textContent='تم ✓';
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message+' — جرّب MP4 أو WebM.'; }
+  go.disabled=false;
+});
+
+</script>
+
+</body>
+</html>

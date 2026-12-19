@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استخراج الصوت من الفيديو — MP4 إلى WAV | صندوق</title>
+<meta name="description" content="استخرج الصوت من أي فيديو MP4 أو WebM في المتصفح ونزّله WAV. من غير رفع ولا تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/video-to-audio.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="استخراج الصوت من الفيديو — MP4 إلى WAV | صندوق">
+<meta property="og:description" content="استخرج الصوت من أي فيديو MP4 أو WebM في المتصفح ونزّله WAV. من غير رفع ولا تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/video-to-audio.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "سحب الصوت من فيديو — Video to Audio", "url": "https://sandouq-taupe.vercel.app/t/video-to-audio.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "استخرج الصوت من أي فيديو MP4 أو WebM في المتصفح ونزّله WAV. من غير رفع ولا تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/audio.html">صوت</a> <span>›</span> <span>سحب الصوت من فيديو</span></div>
+    <h1><span data-ar="سحب الصوت من الفيديو" data-en="Video to Audio">سحب الصوت من الفيديو</span></h1>
+    <p class="lead"><span data-ar="اختار فيديو، وهنطلّع منه الصوت كملف WAV — من غير رفع ولا برامج." data-en="استخرج الصوت من أي فيديو MP4 أو WebM في المتصفح ونزّله WAV. من غير رفع ولا تسجيل.">اختار فيديو، وهنطلّع منه الصوت كملف WAV — من غير رفع ولا برامج.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="field"><label for="file">اختار فيديو</label><input type="file" id="file" accept="video/*"></div>
+<div class="btn-row"><button class="btn btn-primary" id="go" disabled>طلّع الصوت</button></div>
+<div class="note" id="st"></div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>المتصفح بيفك مسار الصوت من الفيديو مباشرة (Web Audio)، من غير ما يحوّل الصورة.</p><p>بنكتب الصوت WAV 16-بت بنفس معدل العينات الأصلي.</p><p>لو الفيديو مش فيه مسار صوت، الصفحة بتقولك.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الفيديو لازم يكون صغير؟</summary><p>الأحسن أقل من ١٠٠ ميجا. الفيديوهات الطويلة محتاجة وقت وذاكرة.</p></details><details><summary>بيطلع MP3؟</summary><p>لأ، WAV. MP3 محتاج مشفّر خارجي.</p></details><details><summary>الفيديو بيترفع؟</summary><p>لا، كله على جهازك.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/audio-trim.html"><div class="ico">🎧</div><h3><span data-ar="قص الصوت" data-en="Trim Audio">قص الصوت</span></h3><p><span data-ar="اقصص أي جزء من ملف صوتي ونزّله WAV." data-en="اقصص أي ملف صوتي من غير برامج: حدد البداية والنهاية ونزّل WAV. كل الحساب في المتصفح من غير رفع.">اقصص أي جزء من ملف صوتي ونزّله WAV.</span></p><div class="tag">صوت</div></a><a class="card reveal" href="/t/audio-convert.html"><div class="ico">🎵</div><h3><span data-ar="تحويل صيغ الصوت" data-en="Audio Format Converter">تحويل صيغ الصوت</span></h3><p><span data-ar="حوّل بين MP3 وWAV وOGG جوه المتصفح." data-en="حوّل ملفات الصوت بين MP3 وWAV وOGG في المتصفح. الملف مش بيترفع على أي سيرفر، والنتيجة تنزيل مباشر.">حوّل بين MP3 وWAV وOGG جوه المتصفح.</span></p><div class="tag">صوت</div></a><a class="card reveal" href="/t/audio-merge.html"><div class="ico">🎚️</div><h3><span data-ar="دمج ملفات صوت" data-en="Merge Audio Files">دمج ملفات صوت</span></h3><p><span data-ar="اجمع أكتر من ملف صوت في ملف واحد." data-en="ادمج عدة ملفات صوت في ملف واحد في المتصفح، بترتيب تختاره. بدون رفع وبدون تسجيل.">اجمع أكتر من ملف صوت في ملف واحد.</span></p><div class="tag">صوت</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var fileEl=document.getElementById('file'),go=document.getElementById('go'),st=document.getElementById('st');
+fileEl.addEventListener('change',function(){ go.disabled=!fileEl.files.length; });
+go.addEventListener('click',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  go.disabled=true; st.textContent='جاري استخراج الصوت… يتيمه شوية.';
+  try{
+    var ctx=new (window.AudioContext||window.webkitAudioContext)();
+    var buf=await ctx.decodeAudioData(await f.arrayBuffer());
+    var ch=buf.numberOfChannels, sr=buf.sampleRate, len=buf.length;
+    var out=new ArrayBuffer(44+len*ch*2), v=new DataView(out);
+    function str(o,s){ for(var i=0;i<s.length;i++) v.setUint8(o+i,s.charCodeAt(i)); }
+    str(0,'RIFF'); v.setUint32(4,36+len*ch*2,true); str(8,'WAVE'); str(12,'fmt ');
+    v.setUint32(16,16,true); v.setUint16(20,1,true); v.setUint16(22,ch,true);
+    v.setUint32(24,sr,true); v.setUint32(28,sr*ch*2,true); v.setUint16(32,ch*2,true); v.setUint16(34,16,true);
+    str(36,'data'); v.setUint32(40,len*ch*2,true);
+    var off=44;
+    for(var i=0;i<len;i++){ for(var c=0;c<ch;c++){
+      var s=Math.max(-1,Math.min(1,buf.getChannelData(c)[i]));
+      v.setInt16(off, s<0?s*0x8000:s*0x7FFF, true); off+=2; } }
+    var blob=new Blob([out],{type:'audio/wav'});
+    S.download(blob,'sandouq-audio.wav');
+    st.textContent='تم ✓ '+buf.duration.toFixed(1)+' ثانية · '+S.fmtBytes(blob.size);
+  }catch(e){ st.textContent='مقدرتش أطلّع الصوت: '+e.message+' — جرّب MP4 أو WebM.'; }
+  go.disabled=false;
+});
+
+</script>
+
+</body>
+</html>

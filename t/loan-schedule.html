@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جدول أقساط القرض — جدول استهلاك كامل | صندوق</title>
+<meta name="description" content="اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/loan-schedule.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="جدول أقساط القرض — جدول استهلاك كامل | صندوق">
+<meta property="og:description" content="اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/loan-schedule.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "جدول أقساط القرض — Loan Amortization Schedule", "url": "https://sandouq-taupe.vercel.app/t/loan-schedule.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/money.html">فلوس</a> <span>›</span> <span>جدول أقساط القرض</span></div>
+    <h1><span data-ar="جدول أقساط القرض" data-en="Loan Amortization Schedule">جدول أقساط القرض</span></h1>
+    <p class="lead"><span data-ar="اكتب المبلغ والفايدة والمدة، وخد جدول كل شهر — وتنزّله CSV." data-en="اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.">اكتب المبلغ والفايدة والمدة، وخد جدول كل شهر — وتنزّله CSV.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="amount">المبلغ</label><input type="number" id="amount" value="100000" inputmode="decimal"></div>
+    <div class="field"><label for="rate">الفايدة السنوية ٪</label><input type="number" id="rate" value="21" step="0.5" inputmode="decimal"></div>
+    <div class="field"><label for="months">المدة بالشهور</label><input type="number" id="months" value="36" inputmode="numeric"></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">اعمل الجدول</button></div>
+    <div class="note" id="stat"></div>
+  </div>
+  <div class="result" style="max-height:420px;overflow:auto"><div id="out"><p class="note">الجدول هيظهر هنا.</p></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>القسط بيتحسب بمعادلة الأقساط المتساوية، وبعدين كل شهر: الفايدة = الرصيد × الفايدة الشهرية، والأصل = القسط − الفايدة.</p><p>الرصيد بينقص كل شهر، فالفايدة بتقل والأصل بيكبر.</p><p>الجدول بيظهر أول ٢٤ شهر على الشاشة، والملف فيه كل الشهور.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>النتيجة نهائية؟</summary><p>تقريبية — البنك بيضيف مصاريف وتأمين.</p></details><details><summary>بينفع لتمويل عقاري؟</summary><p>أيوه بنفس المعادلة.</p></details><details><summary>فيه زيادة أقساط؟</summary><p>لأ، الأداة بتفترض قسط ثابت.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/currency-convert.html"><div class="ico">💱</div><h3><span data-ar="محوّل العملات" data-en="Currency Converter">محوّل العملات</span></h3><p><span data-ar="حوّل بين العملات بسعر الصرف اللي تكتبه انت." data-en="حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.">حوّل بين العملات بسعر الصرف اللي تكتبه انت.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/compound-interest.html"><div class="ico">📈</div><h3><span data-ar="الفايدة المركبة" data-en="Compound Interest">الفايدة المركبة</span></h3><p><span data-ar="شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة." data-en="احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.">شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/zakat.html"><div class="ico">🕌</div><h3><span data-ar="حاسبة الزكاة" data-en="Zakat Calculator">حاسبة الزكاة</span></h3><p><span data-ar="احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪." data-en="احسب زكاة المال: النقود والدهب والفضة والأصول، مع النصاب (٨٥ جرام دهب) والزكاة ٢٫٥٪.">احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/invoice-generator.html"><div class="ico">🧾</div><h3><span data-ar="مولّد فاتورة PDF" data-en="Invoice PDF Generator">مولّد فاتورة PDF</span></h3><p><span data-ar="اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة." data-en="اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.">اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/salary-calc.html"><div class="ico">💼</div><h3><span data-ar="حاسبة مرتب مصري" data-en="Egyptian Salary Calculator">حاسبة مرتب مصري</span></h3><p><span data-ar="من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها." data-en="احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.">من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/electricity-calc.html"><div class="ico">⚡</div><h3><span data-ar="حاسبة فاتورة الكهربا" data-en="Electricity Bill Calculator">حاسبة فاتورة الكهربا</span></h3><p><span data-ar="احسب فاتورة الكهربا بشرائح تعدّلها بنفسك." data-en="احسب فاتورة الكهرباء من الاستهلاك بشرائح أسعار أنت بتعدّلها، مع رسوم ثابتة. الأرقام افتراضية.">احسب فاتورة الكهربا بشرائح تعدّلها بنفسك.</span></p><div class="tag">فلوس</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var out=document.getElementById('out'),stat=document.getElementById('stat'),rows=[];
+function money(v){ return v.toLocaleString('en-US',{maximumFractionDigits:2}); }
+document.getElementById('go').addEventListener('click',function(){
+  var P=parseFloat(document.getElementById('amount').value)||0;
+  var annual=parseFloat(document.getElementById('rate').value)||0;
+  var n=parseInt(document.getElementById('months').value,10)||0;
+  if(!P||!n){ stat.textContent='اكتب المبلغ والمدة.'; return; }
+  var r=annual/100/12, pay=r>0?P*r/(1-Math.pow(1+r,-n)):P/n;
+  var bal=P, totalInt=0; rows=[['الشهر','القسط','الفايدة','من الأصل','الرصيد']];
+  var html='<table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr>'+
+    ['شهر','القسط','فايدة','أصل','الرصيد'].map(function(h){return '<th style="text-align:right;padding:6px;border-bottom:1px solid rgba(196,164,255,.2)">'+h+'</th>';}).join('')+'</tr></thead><tbody>';
+  for(var i=1;i<=n;i++){
+    var interest=bal*r, principal=pay-interest;
+    if(i===n) principal=bal, pay=principal+interest;
+    bal-=principal; totalInt+=interest;
+    rows.push([i,pay.toFixed(2),interest.toFixed(2),principal.toFixed(2),Math.max(0,bal).toFixed(2)]);
+    if(i<=24) html+='<tr><td style="padding:5px">'+i+'</td><td style="padding:5px">'+money(pay)+'</td><td style="padding:5px">'+money(interest)+'</td><td style="padding:5px">'+money(principal)+'</td><td style="padding:5px">'+money(Math.max(0,bal))+'</td></tr>';
+  }
+  html+='</tbody></table>';
+  out.innerHTML='<div class="stat"><span>القسط الشهري</span><b>'+money(pay)+'</b></div>'+
+    '<div class="stat"><span>إجمالي الفوايد</span><b>'+money(totalInt)+'</b></div>'+
+    '<div class="btn-row" style="margin:10px 0"><button class="btn btn-ghost" id="csv">نزّل CSV</button></div>'+html;
+  stat.textContent=n+' شهر';
+  document.getElementById('csv').addEventListener('click',function(){
+    var csv=rows.map(function(r){return r.join(',');}).join('\n');
+    S.download(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}),'sandouq-schedule.csv');
+  });
+});
+document.getElementById('go').click();
+
+</script>
+
+</body>
+</html>

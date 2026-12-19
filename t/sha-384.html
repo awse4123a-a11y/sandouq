@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>هاش SHA-384 — SHA-384 Hash | صندوق</title>
+<meta name="description" content="احسب بصمة SHA-384.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/sha-384.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="هاش SHA-384 — SHA-384 Hash | صندوق">
+<meta property="og:description" content="احسب بصمة SHA-384.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/sha-384.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/hash.html">بصمات Hash</a> <span>›</span> <span>هاش SHA-384</span></div>
+    <h1><span data-ar="هاش SHA-384" data-en="SHA-384 Hash">هاش SHA-384</span></h1><p class="lead"><span data-ar="احسب بصمة SHA-384." data-en="SHA-384 digest.">احسب بصمة SHA-384.</span></p>
+  </div>
+  <section class="tool-shell">
+    <div class="panel-grid">
+      <div class="field"><label for="in"><span data-ar="النص" data-en="Input text">النص</span></label><textarea id="in" spellcheck="false">صندوق — أدوات مجانية</textarea></div>
+      <div class="field"><label for="out-text"><span data-ar="البصمة (hex)" data-en="Digest (hex)">البصمة (hex)</span></label><textarea id="out-text" readonly spellcheck="false" style="font-family:ui-monospace,Menlo,monospace;direction:ltr"></textarea></div>
+    </div>
+    <div class="btn-row"><button class="btn btn-primary" id="copy"><span data-ar="انسخ" data-en="Copy">انسخ</span></button></div>
+  </section>
+  <section class="prose"><h2><span data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</span></h2>
+    <p><span data-ar="البصمة بتتحسب بمحرك التشفير المدمج في المتصفح (Web Crypto)، مش بجافاسكريبت مكتوب بإيدنا — يعني نفس النتيجة اللي أي أداة تانية هتطلعها." data-en="The digest is computed by the browser&#x27;s built-in Web Crypto engine, so it matches any other SHA implementation.">البصمة بتتحسب بمحرك التشفير المدمج في المتصفح (Web Crypto)، مش بجافاسكريبت مكتوب بإيدنا — يعني نفس النتيجة اللي أي أداة تانية هتطلعها.</span></p>
+    <p class="note"><span data-ar="الهاش أحادي الاتجاه: مينفعش ترجع النص الأصلي منه. مفيد للمقارنة والتحقق مش للتخزين." data-en="Hashing is one-way: you cannot recover the text. It is for comparison and verification, not storage.">الهاش أحادي الاتجاه: مينفعش ترجع النص الأصلي منه. مفيد للمقارنة والتحقق مش للتخزين.</span></p>
+  </section>
+  <section class="related"><h2><span data-ar="أدوات ترميز وتشفير" data-en="More encoding tools">أدوات ترميز وتشفير</span></h2><div class="grid"><a class="card reveal" href="/t/slugify.html"><div class="ico">🔐</div><h3><span data-ar="تحويل لنص للروابط" data-en="Slugify">تحويل لنص للروابط</span></h3><p><span data-ar="حوّل العنوان لرابط نظيف — بيفضل الحروف العربية." data-en="Turn a title into a clean URL slug — Arabic letters are kept.">حوّل العنوان لرابط نظيف — بيفضل الحروف العربية.</span></p><div class="tag">ترميز وتشفير</div></a><a class="card reveal" href="/t/camel-case.html"><div class="ico">🔐</div><h3><span data-ar="Camel Case" data-en="camelCase">Camel Case</span></h3><p><span data-ar="حوّل الكلمات لصيغة camelCase." data-en="Convert to camelCase.">حوّل الكلمات لصيغة camelCase.</span></p><div class="tag">ترميز وتشفير</div></a><a class="card reveal" href="/t/snake-case.html"><div class="ico">🔐</div><h3><span data-ar="Snake Case" data-en="snake_case">Snake Case</span></h3><p><span data-ar="حوّل الكلمات لصيغة snake_case." data-en="Convert to snake_case.">حوّل الكلمات لصيغة snake_case.</span></p><div class="tag">ترميز وتشفير</div></a><a class="card reveal" href="/t/kebab-case.html"><div class="ico">🔐</div><h3><span data-ar="Kebab Case" data-en="kebab-case">Kebab Case</span></h3><p><span data-ar="حوّل الكلمات لصيغة kebab-case." data-en="Convert to kebab-case.">حوّل الكلمات لصيغة kebab-case.</span></p><div class="tag">ترميز وتشفير</div></a><a class="card reveal" href="/t/base64-encode.html"><div class="ico">🔐</div><h3><span data-ar="ترميز Base64" data-en="Base64 Encode">ترميز Base64</span></h3><p><span data-ar="حوّل النص لـBase64 (يدعم العربي)." data-en="Encode text as Base64 (UTF-8 safe).">حوّل النص لـBase64 (يدعم العربي).</span></p><div class="tag">ترميز وتشفير</div></a><a class="card reveal" href="/t/base64-decode.html"><div class="ico">🔐</div><h3><span data-ar="فك Base64" data-en="Base64 Decode">فك Base64</span></h3><p><span data-ar="فك ترميز Base64 لنص عادي." data-en="Decode Base64 back to text.">فك ترميز Base64 لنص عادي.</span></p><div class="tag">ترميز وتشفير</div></a><a class="card reveal" href="/t/url-encode.html"><div class="ico">🔐</div><h3><span data-ar="ترميز URL" data-en="URL Encode">ترميز URL</span></h3><p><span data-ar="حوّل النص لصيغة آمنة في الروابط." data-en="Percent-encode text for URLs.">حوّل النص لصيغة آمنة في الروابط.</span></p><div class="tag">ترميز وتشفير</div></a><a class="card reveal" href="/t/url-decode.html"><div class="ico">🔐</div><h3><span data-ar="فك ترميز URL" data-en="URL Decode">فك ترميز URL</span></h3><p><span data-ar="فك ترميز الروابط لنص عادي." data-en="Decode a percent-encoded string.">فك ترميز الروابط لنص عادي.</span></p><div class="tag">ترميز وتشفير</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/engines.js"></script>
+<script>SDQ.initHash("SHA384");</script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحويل الصور إلى WebP أونلاين — تصغير الحجم | صندوق</title>
+<meta name="description" content="حوّل JPG وPNG إلى WebP بجودة تختارها. ملفات أخف بنفس الوضوح، والتحويل في المتصفح من غير رفع.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/image-to-webp.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تحويل الصور إلى WebP أونلاين — تصغير الحجم | صندوق">
+<meta property="og:description" content="حوّل JPG وPNG إلى WebP بجودة تختارها. ملفات أخف بنفس الوضوح، والتحويل في المتصفح من غير رفع.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/image-to-webp.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "تحويل إلى WebP — Convert to WebP", "url": "https://sandouq-taupe.vercel.app/t/image-to-webp.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل JPG وPNG إلى WebP بجودة تختارها. ملفات أخف بنفس الوضوح، والتحويل في المتصفح من غير رفع.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/images.html">صور وملفات</a> <span>›</span> <span>تحويل إلى WebP</span></div>
+    <h1><span data-ar="تحويل الصور إلى WebP" data-en="Convert to WebP">تحويل الصور إلى WebP</span></h1>
+    <p class="lead"><span data-ar="ارفع صورك، اختار الجودة، ونزّل نسخ WebP أخف — كل ده في المتصفح." data-en="حوّل JPG وPNG إلى WebP بجودة تختارها. ملفات أخف بنفس الوضوح، والتحويل في المتصفح من غير رفع.">ارفع صورك، اختار الجودة، ونزّل نسخ WebP أخف — كل ده في المتصفح.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="files">اختار الصور</label><input type="file" id="files" accept="image/*" multiple></div>
+    <div class="field"><label for="q">الجودة: <b id="qv">80%</b></label><input type="range" id="q" min="40" max="95" value="80" step="5"></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">حوّل</button>
+      <button class="btn btn-ghost" id="zip" disabled>حمّل الكل ZIP</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div><div class="result" id="out"><p class="note">النتيجة هتظهر هنا.</p></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>WebP بيدّي حجم أقل من JPG بنفس الجودة في معظم الصور، خصوصًا اللي فيها تدرجات.</p><p>التحويل بيتم على canvas، والمتصفح هو اللي بيشفّر الصيغة الجديدة.</p><p>لو الصورة فيها شفافية، WebP بيحافظ عليها.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>كل الأجهزة بتقرا WebP؟</summary><p>المتصفحات الحديثة كلها. بعض البرامج القديمة لأ.</p></details><details><summary>الجودة ٨٠ كفاية؟</summary><p>للمعظم أيوه. للصور اللي فيها نص صغير استخدم ٩٠.</p></details><details><summary>الصور بتترفع؟</summary><p>لا.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/image-compress.html"><div class="ico">🗜️</div><h3><span data-ar="ضغط الصور" data-en="Image Compressor">ضغط الصور</span></h3><p><span data-ar="صغّر حجم الصور من غير ما تخسر جودة، ونزّلها كلها مرة واحدة." data-en="اضغط صور JPG وPNG وWebP أونلاين مجانًا. الضغط بيحصل جوه المتصفح، وصورك مش بتترفع على أي سيرفر.">صغّر حجم الصور من غير ما تخسر جودة، ونزّلها كلها مرة واحدة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-convert.html"><div class="ico">🔄</div><h3><span data-ar="تحويل صيغ الصور" data-en="Image Format Converter">تحويل صيغ الصور</span></h3><p><span data-ar="حوّل من JPG لـPNG لـWebP وغيّر المقاس، لأكتر من صورة مرة واحدة." data-en="حوّل صور JPG إلى PNG أو WebP والعكس أونلاين مجانًا، وغيّر مقاس الصورة. كل حاجة بتحصل جوه المتصفح.">حوّل من JPG لـPNG لـWebP وغيّر المقاس، لأكتر من صورة مرة واحدة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/images-to-pdf.html"><div class="ico">📄</div><h3><span data-ar="صور إلى PDF" data-en="Images to PDF">صور إلى PDF</span></h3><p><span data-ar="حوّل صورك لملف PDF واحد مرتّب، كل صورة في صفحة." data-en="حوّل صور JPG وPNG إلى ملف PDF واحد أونلاين. الترتيب بمزاجك، والملف بيتعمل جوه المتصفح من غير رفع.">حوّل صورك لملف PDF واحد مرتّب، كل صورة في صفحة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-crop.html"><div class="ico">✂️</div><h3><span data-ar="قص الصور" data-en="Crop Image">قص الصور</span></h3><p><span data-ar="اقصص أي جزء من الصورة بالسحب، أو بمقاس جاهز ١:١ و١٦:٩." data-en="اقصص أي صورة بالسحب أو بنسبة جاهزة (١:١، ١٦:٩، ٤:٥). القص بيحصل في المتصفح من غير رفع.">اقصص أي جزء من الصورة بالسحب، أو بمقاس جاهز ١:١ و١٦:٩.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-resize.html"><div class="ico">📐</div><h3><span data-ar="تصغير الصور" data-en="Resize Image">تصغير الصور</span></h3><p><span data-ar="غيّر مقاس أي صورة بالبكسل أو بالنسبة، مع الحفاظ على الأبعاد." data-en="غيّر مقاس أي صورة بالبكسل أو بالنسبة المئوية مع الحفاظ على النسبة. التعديل في المتصفح من غير رفع.">غيّر مقاس أي صورة بالبكسل أو بالنسبة، مع الحفاظ على الأبعاد.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/favicon.html"><div class="ico">⭐</div><h3><span data-ar="مولّد فافيكون" data-en="Favicon Generator">مولّد فافيكون</span></h3><p><span data-ar="اعمل favicon.ico وكل مقاسات الأيقونات من صورة واحدة." data-en="اعمل favicon.ico وأيقونات PNG لكل المقاسات من صورة واحدة، مع كود HTML جاهز. كله في المتصفح.">اعمل favicon.ico وكل مقاسات الأيقونات من صورة واحدة.</span></p><div class="tag">صور وملفات</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var filesEl=document.getElementById('files'),qEl=document.getElementById('q'),qv=document.getElementById('qv'),
+    go=document.getElementById('go'),zipBtn=document.getElementById('zip'),out=document.getElementById('out'),st=document.getElementById('st');
+var results=[];
+qEl.addEventListener('input',function(){qv.textContent=qEl.value+'%';});
+go.addEventListener('click',async function(){
+  if(!filesEl.files.length){st.textContent='اختار صور الأول.';return;}
+  go.disabled=true; zipBtn.disabled=true; results=[]; out.innerHTML=''; st.textContent='جاري التحويل…';
+  var before=0, after=0;
+  for(var i=0;i<filesEl.files.length;i++){
+    var f=filesEl.files[i];
+    try{
+      var bmp=await createImageBitmap(f);
+      var cv=document.createElement('canvas'); cv.width=bmp.width; cv.height=bmp.height;
+      cv.getContext('2d').drawImage(bmp,0,0);
+      var blob=await new Promise(function(r){cv.toBlob(r,'image/webp',parseInt(qEl.value,10)/100);});
+      if(!blob) throw new Error('المتصفح مش بيدعم WebP');
+      var name=f.name.replace(/\.[^.]+$/,'')+'.webp';
+      results.push({name:name,blob:blob}); before+=f.size; after+=blob.size;
+    }catch(e){ st.textContent='صورة فشلت: '+e.message; }
+  }
+  if(!results.length){go.disabled=false;st.textContent='مفيش صور اتحولت.';return;}
+  var pct=before?Math.round((1-after/before)*100):0;
+  var html='<div class="stat"><span>عدد الصور</span><b>'+results.length+'</b></div>'+
+    '<div class="stat"><span>قبل</span><b>'+S.fmtBytes(before)+'</b></div>'+
+    '<div class="stat"><span>بعد</span><b>'+S.fmtBytes(after)+'</b></div>'+
+    '<div class="stat"><span>وفّرت</span><b class="ok">'+pct+'%</b></div><div class="thumbs">';
+  results.forEach(function(r){ var u=URL.createObjectURL(r.blob);
+    html+='<div class="thumb"><img src="'+u+'" alt=""><div class="meta">'+S.fmtBytes(r.blob.size)+'<br><a href="'+u+'" download="'+r.name+'">تنزيل</a></div></div>'; });
+  out.innerHTML=html+'</div>';
+  zipBtn.disabled=false; go.disabled=false; st.textContent='تم ✓';
+});
+zipBtn.addEventListener('click',function(){ if(results.length) S.zip(results).then(function(z){S.download(z,'sandouq-webp.zip');}); });
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحويل الوحدات — طول ووزن وحرارة وبيانات | صندوق</title>
+<meta name="description" content="حوّل بين وحدات الطول والوزن والحجم والمساحة والحرارة والسرعة والبيانات بسرعة، من غير تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/units.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تحويل الوحدات — طول ووزن وحرارة وبيانات | صندوق">
+<meta property="og:description" content="حوّل بين وحدات الطول والوزن والحجم والمساحة والحرارة والسرعة والبيانات بسرعة، من غير تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/units.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "تحويل الوحدات — Multi-Unit Converter", "url": "https://sandouq-taupe.vercel.app/t/units.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل بين وحدات الطول والوزن والحجم والمساحة والحرارة والسرعة والبيانات بسرعة، من غير تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/utilities.html">أدوات عامة</a> <span>›</span> <span>تحويل الوحدات</span></div>
+    <h1><span data-ar="تحويل الوحدات" data-en="Multi-Unit Converter">تحويل الوحدات</span></h1>
+    <p class="lead"><span data-ar="اختار النوع، اكتب الرقم، وهتشوف الناتج في كل الوحدات التانية مرة واحدة." data-en="حوّل بين وحدات الطول والوزن والحجم والمساحة والحرارة والسرعة والبيانات بسرعة، من غير تسجيل.">اختار النوع، اكتب الرقم، وهتشوف الناتج في كل الوحدات التانية مرة واحدة.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="field"><label for="cat">نوع الوحدة</label>
+  <select id="cat">
+    <option value="len">طول</option><option value="mass">وزن</option><option value="vol">حجم</option>
+    <option value="area">مساحة</option><option value="temp">حرارة</option><option value="speed">سرعة</option>
+    <option value="data">بيانات</option>
+  </select></div>
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="val">الرقم</label><input type="number" id="val" value="1" inputmode="decimal"></div>
+    <div class="field"><label for="from">من وحدة</label><select id="from"></select></div>
+  </div>
+  <div class="result" id="out"></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>كل وحدة ليها معامل ثابت بالنسبة للوحدة الأساسية (متر، كيلوجرام، لتر…)، والتحويل ضرب وقسمة بسيطة.</p><p>الحرارة ليها معادلة خاصة لأنها مش بتبدأ من صفر مطلق بنفس الطريقة.</p><p>النتيجة بتظهر لكل الوحدات مرة واحدة عشان تقارن بسهولة.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>النتيجة دقيقة؟</summary><p>المعاملات قياسية، والتقريب لخانتين عشريتين.</p></details><details><summary>فيه وحدات تانية؟</summary><p>السبعة الأساسيين اللي بيحتاجهم معظم الناس. لو محتاج حاجة معيّنة قول لنا.</p></details><details><summary>بيحفظ الرقم؟</summary><p>لا.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/tafqeet.html"><div class="ico">🧾</div><h3><span data-ar="تفقيط الأرقام" data-en="Numbers to Arabic Words">تفقيط الأرقام</span></h3><p><span data-ar="حوّل رقم المبلغ لكلمات عربية جاهزة للفواتير والشيكات." data-en="حوّل أي رقم إلى كلمات عربية (تفقيط) للمبالغ والفواتير والشيكات، مع الجنيه والقرش. مجاني وبدون تسجيل.">حوّل رقم المبلغ لكلمات عربية جاهزة للفواتير والشيكات.</span></p><div class="tag">أدوات عامة</div></a><a class="card reveal" href="/t/tts.html"><div class="ico">🔊</div><h3><span data-ar="تحويل النص لصوت" data-en="Text to Speech">تحويل النص لصوت</span></h3><p><span data-ar="خلي المتصفح يقرا النص بصوت عربي، وتقدر تتحكم في السرعة." data-en="حوّل النص إلى صوت عربي باستخدام إمكانيات المتصفح، مع اختيار الصوت والسرعة. مجاني وبدون تسجيل.">خلي المتصفح يقرا النص بصوت عربي، وتقدر تتحكم في السرعة.</span></p><div class="tag">أدوات عامة</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var U={
+  len:{base:'متر',units:{'مليمتر':0.001,'سنتيمتر':0.01,'متر':1,'كيلومتر':1000,'إنش':0.0254,'قدم':0.3048,'ياردة':0.9144,'ميل':1609.344}},
+  mass:{base:'كيلوجرام',units:{'جرام':0.001,'كيلوجرام':1,'طن':1000,'أوقية':0.0283495,'باوند':0.453592}},
+  vol:{base:'لتر',units:{'ملليلتر':0.001,'لتر':1,'متر مكعب':1000,'جالون أمريكي':3.78541}},
+  area:{base:'متر مربع',units:{'سنتيمتر مربع':0.0001,'متر مربع':1,'كيلومتر مربع':1000000,'هكتار':10000,'فدان':4200.83}},
+  speed:{base:'كم/ساعة',units:{'متر/ثانية':3.6,'كم/ساعة':1,'ميل/ساعة':1.60934}},
+  data:{base:'بايت',units:{'بايت':1,'كيلوبايت':1024,'ميجابايت':1048576,'جيجابايت':1073741824,'تيرابايت':1099511627776}},
+  temp:{base:'مئوي',units:{'مئوي':1,'فهرنهايت':1,'كلفن':1}}
+};
+var catEl=document.getElementById('cat'), fromEl=document.getElementById('from'),
+    valEl=document.getElementById('val'), out=document.getElementById('out');
+var DEF={len:'متر',mass:'كيلوجرام',vol:'لتر',area:'متر مربع',speed:'كم/ساعة',data:'بايت',temp:'مئوي'};
+function fill(){
+  var c=catEl.value, u=U[c].units;
+  fromEl.innerHTML=Object.keys(u).map(function(k){return '<option>'+k+'</option>';}).join('');
+  fromEl.value=DEF[c]||Object.keys(u)[0];
+  calc();
+}
+function toC(v,unit){ if(unit==='فهرنهايت') return (v-32)*5/9; if(unit==='كلفن') return v-273.15; return v; }
+function fromC(c,unit){ if(unit==='فهرنهايت') return c*9/5+32; if(unit==='كلفن') return c+273.15; return c; }
+function calc(){
+  var c=catEl.value, v=parseFloat(valEl.value);
+  if(isNaN(v)){out.innerHTML='';return;}
+  var html='';
+  if(c==='temp'){
+    var base=toC(v,fromEl.value);
+    ['مئوي','فهرنهايت','كلفن'].forEach(function(u){
+      html+='<div class="stat"><span>'+u+'</span><b>'+fromC(base,u).toFixed(2)+'</b></div>';
+    });
+  } else {
+    var factor=U[c].units[fromEl.value], inBase=v*factor;
+    Object.keys(U[c].units).forEach(function(u){
+      var r=inBase/U[c].units[u];
+      var shown=Math.abs(r)>=0.0001?Number(r.toPrecision(6)).toLocaleString('en-US',{maximumFractionDigits:6}):r.toExponential(3);
+      html+='<div class="stat"><span>'+u+'</span><b>'+shown+'</b></div>';
+    });
+  }
+  out.innerHTML=html;
+}
+catEl.addEventListener('change',fill);
+fromEl.addEventListener('change',calc);
+valEl.addEventListener('input',calc);
+fill();
+
+</script>
+
+</body>
+</html>

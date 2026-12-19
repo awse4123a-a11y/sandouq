@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محوّل العملات — بسعر الصرف اللي تحدده | صندوق</title>
+<meta name="description" content="حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/currency-convert.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="محوّل العملات — بسعر الصرف اللي تحدده | صندوق">
+<meta property="og:description" content="حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/currency-convert.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "محوّل العملات — Currency Converter", "url": "https://sandouq-taupe.vercel.app/t/currency-convert.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/money.html">فلوس</a> <span>›</span> <span>محوّل العملات</span></div>
+    <h1><span data-ar="محوّل العملات" data-en="Currency Converter">محوّل العملات</span></h1>
+    <p class="lead"><span data-ar="اختار العملتين، اكتب سعر الصرف النهارده، وهنحسبلك المبلغ." data-en="حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.">اختار العملتين، اكتب سعر الصرف النهارده، وهنحسبلك المبلغ.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="amount">المبلغ</label><input type="number" id="amount" value="1000" inputmode="decimal"></div>
+    <div class="field"><label for="from">من عملة</label><select id="from"></select></div>
+    <div class="field"><label for="to">إلى عملة</label><select id="to"></select></div>
+    <div class="field"><label for="rate">سعر الصرف (١ من الأولى = كام من التانية؟)</label>
+      <input type="number" id="rate" value="0.02" step="0.0001" inputmode="decimal">
+      <span class="hint">اكتب السعر النهارده من بنكك أو جوجل — الأداة مش بتجيب أسعار لحظية.</span></div>
+    <div class="btn-row"><button class="btn btn-ghost" id="swap">اعكس العملتين</button></div>
+  </div>
+  <div class="result" id="out"></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الموقع مش بيجيب أسعار لحظية — مفيش اتصال بأي مصدر أسعار. انت بتكتب السعر، والأداة بتحسب.</p><p>ده مقصود: سعر الصرف بيتغير كل دقيقة، ورقم قديم بيبقى مضلل. اكتب سعرك من البنك أو جوجل.</p><p>الحساب: المبلغ × سعر الصرف = الناتج.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>ليه مفيش أسعار تلقائية؟</summary><p>لأن الأسعار اللحظية محتاجة مصدر بيانات مدفوع أو API خارجي، والموقع كله شغال من غير سيرفر.</p></details><details><summary>أجيب السعر منين؟</summary><p>من بنكك أو جوجل أو أي تطبيق تحويل، واكتبه هنا.</p></details><details><summary>بيحفظ السعر؟</summary><p>لأ، بيتحسب في الصفحة بس.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/compound-interest.html"><div class="ico">📈</div><h3><span data-ar="الفايدة المركبة" data-en="Compound Interest">الفايدة المركبة</span></h3><p><span data-ar="شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة." data-en="احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.">شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/zakat.html"><div class="ico">🕌</div><h3><span data-ar="حاسبة الزكاة" data-en="Zakat Calculator">حاسبة الزكاة</span></h3><p><span data-ar="احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪." data-en="احسب زكاة المال: النقود والدهب والفضة والأصول، مع النصاب (٨٥ جرام دهب) والزكاة ٢٫٥٪.">احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/loan-schedule.html"><div class="ico">📆</div><h3><span data-ar="جدول أقساط القرض" data-en="Loan Amortization Schedule">جدول أقساط القرض</span></h3><p><span data-ar="جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل." data-en="اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.">جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/invoice-generator.html"><div class="ico">🧾</div><h3><span data-ar="مولّد فاتورة PDF" data-en="Invoice PDF Generator">مولّد فاتورة PDF</span></h3><p><span data-ar="اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة." data-en="اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.">اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/salary-calc.html"><div class="ico">💼</div><h3><span data-ar="حاسبة مرتب مصري" data-en="Egyptian Salary Calculator">حاسبة مرتب مصري</span></h3><p><span data-ar="من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها." data-en="احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.">من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/electricity-calc.html"><div class="ico">⚡</div><h3><span data-ar="حاسبة فاتورة الكهربا" data-en="Electricity Bill Calculator">حاسبة فاتورة الكهربا</span></h3><p><span data-ar="احسب فاتورة الكهربا بشرائح تعدّلها بنفسك." data-en="احسب فاتورة الكهرباء من الاستهلاك بشرائح أسعار أنت بتعدّلها، مع رسوم ثابتة. الأرقام افتراضية.">احسب فاتورة الكهربا بشرائح تعدّلها بنفسك.</span></p><div class="tag">فلوس</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var CUR=[['EGP','جنيه مصري','Egyptian Pound'],['USD','دولار أمريكي','US Dollar'],['SAR','ريال سعودي','Saudi Riyal'],
+ ['AED','درهم إماراتي','UAE Dirham'],['KWD','دينار كويتي','Kuwaiti Dinar'],['QAR','ريال قطري','Qatari Riyal'],
+ ['BHD','دينار بحريني','Bahraini Dinar'],['OMR','ريال عماني','Omani Rial'],['JOD','دينار أردني','Jordanian Dinar'],
+ ['EUR','يورو','Euro'],['GBP','جنيه إسترليني','British Pound'],['TRY','ليرة تركية','Turkish Lira'],['INR','روبية هندية','Indian Rupee']];
+var fromEl=document.getElementById('from'),toEl=document.getElementById('to'),amountEl=document.getElementById('amount'),
+    rateEl=document.getElementById('rate'),out=document.getElementById('out');
+function opts(sel,def){ sel.innerHTML=CUR.map(function(c){return '<option value="'+c[0]+'"'+(c[0]===def?' selected':'')+'>'+c[0]+' — '+c[1]+'</option>';}).join(''); }
+opts(fromEl,'EGP'); opts(toEl,'USD');
+function calc(){
+  var a=parseFloat(amountEl.value)||0, r=parseFloat(rateEl.value)||0;
+  var res=a*r;
+  out.innerHTML='<div class="big-num">'+res.toLocaleString('en-US',{maximumFractionDigits:2})+' '+toEl.value+'</div>'+
+    '<div class="stat"><span>المبلغ</span><b>'+a.toLocaleString('en-US')+' '+fromEl.value+'</b></div>'+
+    '<div class="stat"><span>سعر الصرف المستخدم</span><b>1 '+fromEl.value+' = '+r+' '+toEl.value+'</b></div>'+
+    '<p class="note">الرقم محسوب على السعر اللي كتبته انت — مش سعر لحظي.</p>';
+}
+['amount','rate'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+fromEl.addEventListener('change',calc); toEl.addEventListener('change',calc);
+document.getElementById('swap').addEventListener('click',function(){
+  var a=fromEl.value; fromEl.value=toEl.value; toEl.value=a;
+  var r=parseFloat(rateEl.value)||0; if(r) rateEl.value=(1/r).toFixed(6);
+  calc();
+});
+calc();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تصغير الصور وتغيير المقاس أونلاين | صندوق</title>
+<meta name="description" content="غيّر مقاس أي صورة بالبكسل أو بالنسبة المئوية مع الحفاظ على النسبة. التعديل في المتصفح من غير رفع.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/image-resize.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تصغير الصور وتغيير المقاس أونلاين | صندوق">
+<meta property="og:description" content="غيّر مقاس أي صورة بالبكسل أو بالنسبة المئوية مع الحفاظ على النسبة. التعديل في المتصفح من غير رفع.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/image-resize.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "تصغير الصور — Resize Image", "url": "https://sandouq-taupe.vercel.app/t/image-resize.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "غيّر مقاس أي صورة بالبكسل أو بالنسبة المئوية مع الحفاظ على النسبة. التعديل في المتصفح من غير رفع.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/images.html">صور وملفات</a> <span>›</span> <span>تصغير الصور</span></div>
+    <h1><span data-ar="تصغير وتكبير الصور" data-en="Resize Image">تصغير وتكبير الصور</span></h1>
+    <p class="lead"><span data-ar="اكتب العرض أو النسبة، والارتفاع بيتحسب تلقائيًا، ونزّل الصورة بالمقاس الجديد." data-en="غيّر مقاس أي صورة بالبكسل أو بالنسبة المئوية مع الحفاظ على النسبة. التعديل في المتصفح من غير رفع.">اكتب العرض أو النسبة، والارتفاع بيتحسب تلقائيًا، ونزّل الصورة بالمقاس الجديد.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="file">اختار صورة</label><input type="file" id="file" accept="image/*"></div>
+    <div class="field"><label for="w">العرض (بكسل)</label><input type="number" id="w" min="1" max="8000"></div>
+    <div class="field"><label for="h">الارتفاع (بكسل)</label><input type="number" id="h" min="1" max="8000"></div>
+    <div class="field"><label><input type="checkbox" id="lock" checked> حافظ على النسبة</label></div>
+    <div class="field"><label for="pct">أو نسبة من الأصل ٪</label><input type="number" id="pct" placeholder="مثال: 50"></div>
+    <div class="field"><label for="fmt">الصيغة</label>
+      <select id="fmt"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go" disabled>غيّر المقاس</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div class="result"><img id="prev" alt="" style="display:none;border-radius:12px;max-height:320px;margin:auto">
+    <div class="note" id="info"></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الصورة بتترسم على canvas بالمقاس الجديد، وبعدين بتتصدّر بالصيغة اللي تختارها.</p><p>قفل النسبة بيمنع التمدد: بتغيّر العرض والارتفاع بيتحسب.</p><p>التصغير بيدّي حجم أصغر، والتكبير مش بيضيف تفاصيل مش موجودة أصلًا.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>التكبير بيحسّن الصورة؟</summary><p>لا. التكبير بيكبّر البكسلات، وأي تفاصيل مش موجودة مش هتظهر.</p></details><details><summary>أي صيغة أحسن؟</summary><p>WebP أصغر حجم، PNG للشفافية، JPG للصور الفوتوغرافية.</p></details><details><summary>الصورة بتترفع؟</summary><p>لا.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/image-compress.html"><div class="ico">🗜️</div><h3><span data-ar="ضغط الصور" data-en="Image Compressor">ضغط الصور</span></h3><p><span data-ar="صغّر حجم الصور من غير ما تخسر جودة، ونزّلها كلها مرة واحدة." data-en="اضغط صور JPG وPNG وWebP أونلاين مجانًا. الضغط بيحصل جوه المتصفح، وصورك مش بتترفع على أي سيرفر.">صغّر حجم الصور من غير ما تخسر جودة، ونزّلها كلها مرة واحدة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-convert.html"><div class="ico">🔄</div><h3><span data-ar="تحويل صيغ الصور" data-en="Image Format Converter">تحويل صيغ الصور</span></h3><p><span data-ar="حوّل من JPG لـPNG لـWebP وغيّر المقاس، لأكتر من صورة مرة واحدة." data-en="حوّل صور JPG إلى PNG أو WebP والعكس أونلاين مجانًا، وغيّر مقاس الصورة. كل حاجة بتحصل جوه المتصفح.">حوّل من JPG لـPNG لـWebP وغيّر المقاس، لأكتر من صورة مرة واحدة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/images-to-pdf.html"><div class="ico">📄</div><h3><span data-ar="صور إلى PDF" data-en="Images to PDF">صور إلى PDF</span></h3><p><span data-ar="حوّل صورك لملف PDF واحد مرتّب، كل صورة في صفحة." data-en="حوّل صور JPG وPNG إلى ملف PDF واحد أونلاين. الترتيب بمزاجك، والملف بيتعمل جوه المتصفح من غير رفع.">حوّل صورك لملف PDF واحد مرتّب، كل صورة في صفحة.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-crop.html"><div class="ico">✂️</div><h3><span data-ar="قص الصور" data-en="Crop Image">قص الصور</span></h3><p><span data-ar="اقصص أي جزء من الصورة بالسحب، أو بمقاس جاهز ١:١ و١٦:٩." data-en="اقصص أي صورة بالسحب أو بنسبة جاهزة (١:١، ١٦:٩، ٤:٥). القص بيحصل في المتصفح من غير رفع.">اقصص أي جزء من الصورة بالسحب، أو بمقاس جاهز ١:١ و١٦:٩.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/image-to-webp.html"><div class="ico">🌐</div><h3><span data-ar="تحويل إلى WebP" data-en="Convert to WebP">تحويل إلى WebP</span></h3><p><span data-ar="حوّل صور JPG وPNG لـWebP بحجم أصغر وبنفس الوضوح." data-en="حوّل JPG وPNG إلى WebP بجودة تختارها. ملفات أخف بنفس الوضوح، والتحويل في المتصفح من غير رفع.">حوّل صور JPG وPNG لـWebP بحجم أصغر وبنفس الوضوح.</span></p><div class="tag">صور وملفات</div></a><a class="card reveal" href="/t/favicon.html"><div class="ico">⭐</div><h3><span data-ar="مولّد فافيكون" data-en="Favicon Generator">مولّد فافيكون</span></h3><p><span data-ar="اعمل favicon.ico وكل مقاسات الأيقونات من صورة واحدة." data-en="اعمل favicon.ico وأيقونات PNG لكل المقاسات من صورة واحدة، مع كود HTML جاهز. كله في المتصفح.">اعمل favicon.ico وكل مقاسات الأيقونات من صورة واحدة.</span></p><div class="tag">صور وملفات</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var fileEl=document.getElementById('file'),wEl=document.getElementById('w'),hEl=document.getElementById('h'),
+    lockEl=document.getElementById('lock'),pctEl=document.getElementById('pct'),fmtEl=document.getElementById('fmt'),
+    go=document.getElementById('go'),st=document.getElementById('st'),prev=document.getElementById('prev'),info=document.getElementById('info');
+var orig=null;
+fileEl.addEventListener('change',function(){
+  var f=fileEl.files[0]; if(!f) return;
+  var im=new Image();
+  im.onload=function(){ orig=im; wEl.value=im.naturalWidth; hEl.value=im.naturalHeight;
+    prev.src=im.src; prev.style.display='block';
+    info.textContent='الأصل: '+im.naturalWidth+'×'+im.naturalHeight+' · '+S.fmtBytes(f.size);
+    go.disabled=false; };
+  im.src=URL.createObjectURL(f);
+});
+wEl.addEventListener('input',function(){ if(lockEl.checked&&orig){ hEl.value=Math.round(wEl.value*orig.naturalHeight/orig.naturalWidth); } });
+hEl.addEventListener('input',function(){ if(lockEl.checked&&orig){ wEl.value=Math.round(hEl.value*orig.naturalWidth/orig.naturalHeight); } });
+pctEl.addEventListener('input',function(){ if(!orig) return; var p=parseFloat(pctEl.value); if(!p) return;
+  wEl.value=Math.round(orig.naturalWidth*p/100); hEl.value=Math.round(orig.naturalHeight*p/100); });
+go.addEventListener('click',function(){
+  if(!orig) return;
+  var w=parseInt(wEl.value,10)||orig.naturalWidth, h=parseInt(hEl.value,10)||orig.naturalHeight;
+  var cv=document.createElement('canvas'); cv.width=w; cv.height=h;
+  var ctx=cv.getContext('2d');
+  if(fmtEl.value==='image/jpeg'){ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);}
+  ctx.drawImage(orig,0,0,w,h);
+  cv.toBlob(function(b){
+    var ext=fmtEl.value==='image/png'?'png':(fmtEl.value==='image/webp'?'webp':'jpg');
+    S.download(b,'sandouq-'+w+'x'+h+'.'+ext);
+    st.textContent='تم ✓ '+w+'×'+h+' · '+S.fmtBytes(b.size);
+  },fmtEl.value,0.92);
+});
+
+</script>
+
+</body>
+</html>

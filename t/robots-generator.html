@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولّد robots.txt — قواعد الفهرسة | صندوق</title>
+<meta name="description" content="اعمل ملف robots.txt لأي موقع: السماح والمنع لجوجل بوت، وإشارة خريطة الموقع. جاهز للنسخ.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/robots-generator.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مولّد robots.txt — قواعد الفهرسة | صندوق">
+<meta property="og:description" content="اعمل ملف robots.txt لأي موقع: السماح والمنع لجوجل بوت، وإشارة خريطة الموقع. جاهز للنسخ.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/robots-generator.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مولّد robots.txt — robots.txt Generator", "url": "https://sandouq-taupe.vercel.app/t/robots-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل ملف robots.txt لأي موقع: السماح والمنع لجوجل بوت، وإشارة خريطة الموقع. جاهز للنسخ.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/seo.html">سيو</a> <span>›</span> <span>مولّد robots.txt</span></div>
+    <h1><span data-ar="مولّد ملف robots.txt" data-en="robots.txt Generator">مولّد ملف robots.txt</span></h1>
+    <p class="lead"><span data-ar="حدد المسارات المسموحة والممنوعة، وخد ملف robots.txt جاهز." data-en="اعمل ملف robots.txt لأي موقع: السماح والمنع لجوجل بوت، وإشارة خريطة الموقع. جاهز للنسخ.">حدد المسارات المسموحة والممنوعة، وخد ملف robots.txt جاهز.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="allow">المسارات المسموحة (سطر لكل واحد)</label><textarea id="allow" style="min-height:80px" dir="ltr">/</textarea></div>
+    <div class="field"><label for="disallow">المسارات الممنوعة (سطر لكل واحد)</label><textarea id="disallow" style="min-height:100px" dir="ltr">/admin/
+/cart/
+/search?</textarea></div>
+    <div class="field"><label for="sitemap">لينك خريطة الموقع</label><input type="text" id="sitemap" value="https://example.com/sitemap.xml" dir="ltr"></div>
+    <div class="field"><label for="delay">تأخير الزحف (ثواني) — اختياري</label><input type="number" id="delay" min="0" max="60" placeholder="اتركه فاضي"></div>
+    <div class="btn-row"><button class="btn btn-primary" id="copy">انسخ</button></div>
+  </div>
+  <div class="result"><textarea id="out-text" readonly style="min-height:300px;direction:ltr;font-family:ui-monospace,Menlo,monospace"></textarea></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>robots.txt ملف في جذر الموقع بيقول لمحركات البحث إيه اللي تزوره وإيه اللي تمنعه.</p><p>المسار / معناه الموقع كله، و/admin/ معناه فولدر معين.</p><p>سطر Sitemap بيساعد جوجل يلاقي خريطة الموقع بسرعة.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>لو مسحت الموقع كله؟</summary><p>Disallow: / بتمنع كل حاجة — استخدمها بحذر.</p></details><details><summary>بيشتغل على كل المحركات؟</summary><p>جوجل وبنج وكل المحركات الرئيسية بتحترمه.</p></details><details><summary>لازم أرفعه فين؟</summary><p>جذر الموقع: example.com/robots.txt</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/sitemap-generator.html"><div class="ico">🗺️</div><h3><span data-ar="مولّد sitemap" data-en="Sitemap Generator">مولّد sitemap</span></h3><p><span data-ar="اعمل ملف sitemap.xml من قايمة لينكات موقعك." data-en="اعمل ملف sitemap.xml من قائمة روابط موقعك مع تاريخ التحديث والأولوية. جاهز للرفع على جذر الموقع.">اعمل ملف sitemap.xml من قايمة لينكات موقعك.</span></p><div class="tag">سيو</div></a><a class="card reveal" href="/t/serp-preview.html"><div class="ico">👁️</div><h3><span data-ar="معاينة نتيجة جوجل" data-en="Google Result Preview">معاينة نتيجة جوجل</span></h3><p><span data-ar="شوف شكل صفحتك في نتايج جوجل قبل ما تنشر." data-en="اعرف شكل صفحتك في نتايج البحث: طول العنوان والوصف، والمعاينة زي جوجل. بدون تسجيل.">شوف شكل صفحتك في نتايج جوجل قبل ما تنشر.</span></p><div class="tag">سيو</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var out=document.getElementById('out-text');
+function lines(id){ return document.getElementById(id).value.split('\n').map(function(s){return s.trim();}).filter(Boolean); }
+function build(){
+  var L=['User-agent: *'];
+  lines('allow').forEach(function(p){ L.push('Allow: '+p); });
+  lines('disallow').forEach(function(p){ L.push('Disallow: '+p); });
+  var d=document.getElementById('delay').value.trim();
+  if(d) L.push('Crawl-delay: '+d);
+  var s=document.getElementById('sitemap').value.trim();
+  if(s) { L.push(''); L.push('Sitemap: '+s); }
+  return L.join('\n')+'\n';
+}
+['allow','disallow','sitemap','delay'].forEach(function(id){ document.getElementById(id).addEventListener('input',function(){ out.value=build(); }); });
+document.getElementById('copy').addEventListener('click',function(){ S.copy(out.value,this); });
+out.value=build();
+
+</script>
+
+</body>
+</html>

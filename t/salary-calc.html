@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة المرتب المصري — صافي الراتب | صندوق</title>
+<meta name="description" content="احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/salary-calc.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="حاسبة المرتب المصري — صافي الراتب | صندوق">
+<meta property="og:description" content="احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/salary-calc.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة مرتب مصري — Egyptian Salary Calculator", "url": "https://sandouq-taupe.vercel.app/t/salary-calc.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/money.html">فلوس</a> <span>›</span> <span>حاسبة مرتب مصري</span></div>
+    <h1><span data-ar="حاسبة المرتب المصري" data-en="Egyptian Salary Calculator">حاسبة المرتب المصري</span></h1>
+    <p class="lead"><span data-ar="احسب الصافي من الإجمالي: تأمينات وضريبة شرائح — وكل الأرقام قابلة للتعديل." data-en="احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.">احسب الصافي من الإجمالي: تأمينات وضريبة شرائح — وكل الأرقام قابلة للتعديل.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="gross">الراتب الإجمالي الشهري</label><input type="number" id="gross" value="15000" inputmode="decimal"></div>
+    <div class="panel-grid">
+      <div class="field"><label for="ins">نسبة التأمينات ٪</label><input type="number" id="ins" value="11" step="0.5"></div>
+      <div class="field"><label for="exempt">الإعفاء الشخصي السنوي</label><input type="number" id="exempt" value="20000"></div>
+    </div>
+    <div class="field"><label>شرائح الضريبة (حتى مبلغ / نسبة ٪)</label>
+      <div id="brackets"></div>
+      <div class="btn-row" style="margin-top:8px"><button class="btn btn-ghost" id="addb">ضيف شريحة</button></div>
+    </div>
+    <div class="note" style="border:1px solid rgba(255,200,87,.5);background:rgba(255,200,87,.08);padding:10px;border-radius:10px">الأرقام هنا <b>افتراضية</b> للتوضيح — عدّلها بالأرقام الرسمية أو بأرقام شركتك.</div>
+  </div>
+  <div class="result"><div id="out"></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الشرائح والنسب هنا افتراضية — عدّلها بالأرقام الرسمية أو بأرقام شركتك.</p><p>الحساب: الإجمالي − التأمينات = الوعاء، وبعد خصم الإعفاء الشخصي بتتطبق الشرائح.</p><p>كل خانة قابلة للتعديل، والنتيجة بتتحدّث على طول.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الأرقام دي رسمية؟</summary><p>لا. دي قيم افتراضية للتوضيح، وبتعدّلها بنفسك حسب القانون أو شركتك.</p></details><details><summary>بيحسب ضريبة سنوية ولا شهرية؟</summary><p>الشرائح بتتطبق سنويًا وبعدها بنقسم على ١٢.</p></details><details><summary>فيه إعفاء شخصي؟</summary><p>أيوه، وخانته قابلة للتعديل.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/currency-convert.html"><div class="ico">💱</div><h3><span data-ar="محوّل العملات" data-en="Currency Converter">محوّل العملات</span></h3><p><span data-ar="حوّل بين العملات بسعر الصرف اللي تكتبه انت." data-en="حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.">حوّل بين العملات بسعر الصرف اللي تكتبه انت.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/compound-interest.html"><div class="ico">📈</div><h3><span data-ar="الفايدة المركبة" data-en="Compound Interest">الفايدة المركبة</span></h3><p><span data-ar="شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة." data-en="احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.">شوف فلوسك هتبقى كام بعد سنين بالفايدة المركبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/zakat.html"><div class="ico">🕌</div><h3><span data-ar="حاسبة الزكاة" data-en="Zakat Calculator">حاسبة الزكاة</span></h3><p><span data-ar="احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪." data-en="احسب زكاة المال: النقود والدهب والفضة والأصول، مع النصاب (٨٥ جرام دهب) والزكاة ٢٫٥٪.">احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/loan-schedule.html"><div class="ico">📆</div><h3><span data-ar="جدول أقساط القرض" data-en="Loan Amortization Schedule">جدول أقساط القرض</span></h3><p><span data-ar="جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل." data-en="اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.">جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/invoice-generator.html"><div class="ico">🧾</div><h3><span data-ar="مولّد فاتورة PDF" data-en="Invoice PDF Generator">مولّد فاتورة PDF</span></h3><p><span data-ar="اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة." data-en="اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.">اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/electricity-calc.html"><div class="ico">⚡</div><h3><span data-ar="حاسبة فاتورة الكهربا" data-en="Electricity Bill Calculator">حاسبة فاتورة الكهربا</span></h3><p><span data-ar="احسب فاتورة الكهربا بشرائح تعدّلها بنفسك." data-en="احسب فاتورة الكهرباء من الاستهلاك بشرائح أسعار أنت بتعدّلها، مع رسوم ثابتة. الأرقام افتراضية.">احسب فاتورة الكهربا بشرائح تعدّلها بنفسك.</span></p><div class="tag">فلوس</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var DEF=[[40000,0],[55000,10],[70000,15],[200000,20],[400000,22.5],[999999999,25]];
+function mkRow(limit,rate){
+  var d=document.createElement('div');
+  d.style.cssText='display:flex;gap:8px;margin-bottom:6px';
+  d.innerHTML='<input type="number" class="bl" value="'+limit+'" placeholder="حتى"><input type="number" class="br" value="'+rate+'" placeholder="٪" step="0.5">';
+  document.getElementById('brackets').appendChild(d);
+  Array.prototype.forEach.call(d.querySelectorAll('input'),function(i){ i.addEventListener('input',calc); });
+}
+function readRows(){
+  var out=[];
+  Array.prototype.forEach.call(document.querySelectorAll('#brackets > div'),function(d){
+    var l=parseFloat(d.querySelector('.bl').value), r=parseFloat(d.querySelector('.br').value);
+    if(!isNaN(l)&&!isNaN(r)) out.push([l,r]);
+  });
+  out.sort(function(a,b){ return a[0]-b[0]; });
+  return out;
+}
+function money(v){ return v.toLocaleString('en-US',{maximumFractionDigits:0}); }
+function calc(){
+  var gross=parseFloat(document.getElementById('gross').value)||0;
+  var insPct=parseFloat(document.getElementById('ins').value)||0;
+  var exempt=parseFloat(document.getElementById('exempt').value)||0;
+  var insM=gross*insPct/100;
+  var taxableYear=Math.max(0,(gross-insM)*12-exempt);
+  var brs=readRows(), prev=0, tax=0;
+  brs.forEach(function(b){
+    var width=b[0]-prev;
+    if(width>0){
+      var part=Math.min(Math.max(taxableYear-prev,0),width);
+      if(part>0){ tax+=part*b[1]/100; }
+    }
+    prev=b[0];
+  });
+  var taxM=tax/12, net=gross-insM-taxM;
+  document.getElementById('out').innerHTML=
+    '<div class="stat"><span>الإجمالي</span><b>'+money(gross)+'</b></div>'+
+    '<div class="stat"><span>التأمينات ('+insPct+'٪)</span><b>-'+money(insM)+'</b></div>'+
+    '<div class="stat"><span>الضريبة الشهرية</span><b>-'+money(taxM)+'</b></div>'+
+    '<div class="stat"><span>الصافي</span><b style="font-size:22px">'+money(net)+'</b></div>'+
+    '<div class="note">الوعاء السنوي الخاضع: '+money(taxableYear)+' · الضريبة السنوية: '+money(tax)+'</div>';
+}
+DEF.forEach(function(b){ mkRow(b[0],b[1]); });
+['gross','ins','exempt'].forEach(function(id){ document.getElementById(id).addEventListener('input',calc); });
+document.getElementById('addb').addEventListener('click',function(){ mkRow(1000000,25); calc(); });
+calc();
+
+</script>
+
+</body>
+</html>

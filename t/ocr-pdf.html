@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استخراج النص من PDF ممسوح — OCR عربي | صندوق</title>
+<meta name="description" content="حوّل PDF ممسوح ضوئيًا إلى نص بالعربي والإنجليزي. كل حاجة في المتصفح، والملف مش بيترفع.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/ocr-pdf.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="استخراج النص من PDF ممسوح — OCR عربي | صندوق">
+<meta property="og:description" content="حوّل PDF ممسوح ضوئيًا إلى نص بالعربي والإنجليزي. كل حاجة في المتصفح، والملف مش بيترفع.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/ocr-pdf.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "استخراج نص من PDF — Scanned PDF to Text", "url": "https://sandouq-taupe.vercel.app/t/ocr-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل PDF ممسوح ضوئيًا إلى نص بالعربي والإنجليزي. كل حاجة في المتصفح، والملف مش بيترفع.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/ocr.html">OCR ونصوص من ملفات</a> <span>›</span> <span>استخراج نص من PDF</span></div>
+    <h1><span data-ar="استخراج النص من PDF (OCR)" data-en="Scanned PDF to Text">استخراج النص من PDF (OCR)</span></h1>
+    <p class="lead"><span data-ar="لو الـPDF صور ممسوحة ومش بتقدر تنسخ منه، الأداة دي بتحوّل كل صفحة لنص." data-en="حوّل PDF ممسوح ضوئيًا إلى نص بالعربي والإنجليزي. كل حاجة في المتصفح، والملف مش بيترفع.">لو الـPDF صور ممسوحة ومش بتقدر تنسخ منه، الأداة دي بتحوّل كل صفحة لنص.</span></p>
+  </div>
+  <section class="tool-shell">
+
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="file">ملف PDF</label><input type="file" id="file" accept="application/pdf"></div>
+    <div class="field"><label for="pages">الصفحات (سيبه فاضي للكل)</label><input type="text" id="pages" placeholder="مثال: 1-3,5" dir="ltr"></div>
+    <div class="field"><label for="lang">اللغة</label>
+      <select id="lang"><option value="ara" selected>عربي</option><option value="eng">إنجليزي</option><option value="ara+eng">عربي + إنجليزي</option></select><div class="note">لو الصورة فيها عربي وإنجليزي مع بعض، جرّب «عربي + إنجليزي»، ولو النتيجة ضعيفة شغّل الأداة مرتين: مرة عربي ومرة إنجليزي.</div></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go" disabled>استخرج النص</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div>
+    <div class="field"><label for="out-text">النص</label><textarea id="out-text" style="min-height:260px"></textarea></div>
+    <div class="btn-row"><button class="btn btn-ghost" id="copy">انسخ</button><button class="btn btn-ghost" id="dl">نزّل TXT</button></div>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنرسم كل صفحة من الـPDF على canvas بدقة عالية، وبعدين بنمرّرها على محرّك OCR.</p><p>تقدر تختار صفحات معينة عشان توفّر الوقت لو الملف كبير.</p><p>لو الـPDF أصلاً فيه نص (مش صورة)، استخدم أداة قراءة النص المباشرة بدل دي.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الملف بيترفع؟</summary><p>لا. التحويل كله على جهازك.</p></details><details><summary>ملف ٥٠ صفحة بياخد وقت؟</summary><p>أيوه، تقريبًا ٣-٦ ثواني للصفحة على الموبايل. ابدأ بصفحات قليلة.</p></details><details><summary>النص بيطلع مرتب؟</summary><p>بيطلع بأسطر تقريبية حسب تخطيط الصفحة. التنسيق مش بيتحفظ.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/ocr-image.html"><div class="ico">🔍</div><h3><span data-ar="استخراج نص من صورة" data-en="Image to Text (OCR)">استخراج نص من صورة</span></h3><p><span data-ar="صوّر ورقة وطلّع نصها — عربي وإنجليزي، في المتصفح." data-en="حوّل صورة إلى نص قابل للنسخ (OCR) بالعربي والإنجليزي. محرّك Tesseract بيشتغل في المتصفح، والصورة مش بتترفع.">صوّر ورقة وطلّع نصها — عربي وإنجليزي، في المتصفح.</span></p><div class="tag">OCR ونصوص من ملفات</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/pdf.min.js"></script>
+<script>
+
+function loadScript(src){ return new Promise(function(res,rej){ var s=document.createElement('script'); s.src=src; s.onload=res; s.onerror=function(){rej(new Error('فشل تحميل '+src));}; document.head.appendChild(s); }); }
+var OCR_CDN={ workerPath:'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/worker.min.js',
+  corePath:'https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1',
+  langPath:'https://tessdata.projectnaptha.com/4.0.0' };
+var OCR_LOCAL={ workerPath:'/assets/vendor/tess/worker.min.js', corePath:'/assets/vendor/tess/', langPath:'/assets/vendor/tess/lang' };
+async function ocrWorker(lang, onProgress){
+  if(!window.Tesseract) await loadScript('/assets/vendor/tess/tesseract.min.js');
+  function opts(src){
+    return { workerPath:src.workerPath, corePath:src.corePath, langPath:src.langPath, gzip:true,
+      logger:function(m){ if(onProgress) onProgress(m); } };
+  }
+  try{
+    return await Tesseract.createWorker(lang, 1, opts(OCR_CDN));
+  }catch(e){
+    if(onProgress) onProgress({status:'المحرّك مش راضي يتحمّل من المصدر الأول — بنجرب مصدر تاني…',progress:0});
+    return await Tesseract.createWorker(lang, 1, opts(OCR_LOCAL));
+  }
+}
+
+var fileEl=document.getElementById('file'),go=document.getElementById('go'),st=document.getElementById('st'),out=document.getElementById('out-text');
+if(window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc='/assets/vendor/pdf.worker.min.js';
+fileEl.addEventListener('change',function(){ go.disabled=!fileEl.files.length; });
+function pick(total,spec){
+  spec=(spec||'').trim(); if(!spec){var a=[];for(var i=1;i<=total;i++)a.push(i);return a;}
+  var o=[]; spec.split(',').forEach(function(p){p=p.trim(); var m=p.match(/^(\d+)\s*-\s*(\d+)$/);
+    if(m){for(var i=+m[1];i<=Math.min(total,+m[2]);i++)o.push(i);} else if(/^\d+$/.test(p)&&+p<=total)o.push(+p);});
+  return o;
+}
+go.addEventListener('click',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  go.disabled=true; out.value=''; st.textContent='جاري تحميل المحرّك…';
+  try{
+    if(!window.pdfjsLib) await new Promise(function(res,rej){var s=document.createElement('script');s.src='/assets/vendor/pdf.min.js';s.onload=res;s.onerror=rej;document.head.appendChild(s);});
+    pdfjsLib.GlobalWorkerOptions.workerSrc='/assets/vendor/pdf.worker.min.js';
+    var worker=await ocrWorker(document.getElementById('lang').value,function(m){ if(m.status==='recognizing text') st.textContent='جاري القراءة… '+Math.round((m.progress||0)*100)+'%'; });
+    var pdf=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise;
+    var list=pick(pdf.numPages,document.getElementById('pages').value);
+    var all=[];
+    for(var k=0;k<list.length;k++){
+      st.textContent='صفحة '+list[k]+' من '+list.length+'…';
+      var page=await pdf.getPage(list[k]);
+      var vp=page.getViewport({scale:2});
+      var cv=document.createElement('canvas'); cv.width=Math.round(vp.width); cv.height=Math.round(vp.height);
+      var ctx=cv.getContext('2d'); ctx.fillStyle='#fff'; ctx.fillRect(0,0,cv.width,cv.height);
+      await page.render({canvasContext:ctx,viewport:vp}).promise;
+      var res=await worker.recognize(cv);
+      all.push('— صفحة '+list[k]+' —\n'+(res.data.text||'').trim());
+    }
+    out.value=all.join('\n\n');
+    st.textContent='تم ✓ '+list.length+' صفحة';
+    await worker.terminate();
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message; }
+  go.disabled=false;
+});
+document.getElementById('copy').addEventListener('click',function(){S.copy(out.value,this);});
+document.getElementById('dl').addEventListener('click',function(){ S.download(new Blob([out.value],{type:'text/plain;charset=utf-8'}),'sandouq-ocr.txt'); });
+
+</script>
+
+</body>
+</html>

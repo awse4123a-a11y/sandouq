@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>واط ساعة إلى جول (Watt-hour to Joule) — تحويل وحدات | صندوق</title>
+<meta name="description" content="حوّل من واط ساعة إلى جول فورًا — الحساب في متصفحك.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/energy-wh-to-j.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="واط ساعة إلى جول (Watt-hour to Joule) — تحويل وحدات | صندوق">
+<meta property="og:description" content="حوّل من واط ساعة إلى جول فورًا — الحساب في متصفحك.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/energy-wh-to-j.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "واط ساعة إلى جول — Watt-hour to Joule", "url": "https://sandouq-taupe.vercel.app/t/energy-wh-to-j.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل من واط ساعة إلى جول فورًا — الحساب في متصفحك.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/energy.html">تحويل الطاقة</a> <span>›</span> <span>واط ساعة إلى جول</span></div>
+    <h1><span data-ar="واط ساعة إلى جول" data-en="Watt-hour to Joule">واط ساعة إلى جول</span></h1>
+    <p class="lead"><span data-ar="حوّل من واط ساعة إلى جول فورًا — الحساب في متصفحك." data-en="Convert Watt-hour to Joule instantly in your browser.">حوّل من واط ساعة إلى جول فورًا — الحساب في متصفحك.</span></p>
+  </div>
+  <section class="tool-shell">
+    <div class="panel-grid">
+      <div>
+        <div class="field"><label for="in"><span data-ar="القيمة بـواط ساعة" data-en="Value in Watt-hour">القيمة بـواط ساعة</span></label>
+          <input type="number" id="in" value="1" inputmode="decimal" step="any"></div>
+        <div class="btn-row"><button class="btn btn-ghost" id="swap" data-href="/t/energy-j-to-wh.html"><span data-ar="اعكس الاتجاه" data-en="Swap units">اعكس الاتجاه</span></button></div>
+        <p class="note"><span data-ar="النتيجة بتتحدّث وانت بتكتب. مفيش رفع ولا إرسال." data-en="The result updates as you type. No upload, no server.">النتيجة بتتحدّث وانت بتكتب. مفيش رفع ولا إرسال.</span></p>
+        <p class="note"><a href="/t/energy-j-to-wh.html"><span data-ar="التحويل العكسي: جول إلى واط ساعة" data-en="Reverse: Joule to Watt-hour">التحويل العكسي: جول إلى واط ساعة</span></a></p>
+      </div>
+      <div class="result">
+        <div class="big-num"><span id="big">1</span> <span id="unit-label" style="font-size:.55em">جول</span></div>
+        <div class="note"><span data-ar="١ واط ساعة = 3600 جول" data-en="1 Watt-hour = 3600 Joule">١ واط ساعة = 3600 جول</span></div>
+        <div id="table" style="margin-top:14px"></div>
+      </div>
+    </div>
+  </section>
+  <section class="prose">
+    <h2><span data-ar="إزاي التحويل بيتم" data-en="How the conversion works">إزاي التحويل بيتم</span></h2>
+    <p><span data-ar="التحويل بيضرب القيمة في معامل الوحدة الأولى ويقسم على معامل الوحدة التانية، عشان كده النتيجة دقيقة لأي رقم." data-en="The value is multiplied by the first unit&#x27;s factor and divided by the second&#x27;s, so any number converts exactly.">التحويل بيضرب القيمة في معامل الوحدة الأولى ويقسم على معامل الوحدة التانية، عشان كده النتيجة دقيقة لأي رقم.</span></p>
+    <p><span data-ar="المعاملات قياسية (النظام الدولي والوحدات العرفية الأمريكية/البريطانية). الأرقام بتتعرض بتقريب بسيط للقراءة بس." data-en="Factors are standard (SI and US/UK customary). Numbers are rounded only for display.">المعاملات قياسية (النظام الدولي والوحدات العرفية الأمريكية/البريطانية). الأرقام بتتعرض بتقريب بسيط للقراءة بس.</span></p>
+  </section>
+  <section class="related">
+    <h2><span data-ar="تحويلات تانية في نفس القسم" data-en="More conversions in this category">تحويلات تانية في نفس القسم</span></h2>
+    <div class="grid"><a class="card" href="/t/energy-j-to-kj.html"><h3><span data-ar="جول إلى كيلوجول" data-en="Joule to Kilojoule">جول إلى كيلوجول</span></h3><div class="tag">تحويل الطاقة</div></a><a class="card" href="/t/energy-j-to-cal.html"><h3><span data-ar="جول إلى كالوري" data-en="Joule to Calorie">جول إلى كالوري</span></h3><div class="tag">تحويل الطاقة</div></a><a class="card" href="/t/energy-j-to-kcal.html"><h3><span data-ar="جول إلى كيلوكالوري" data-en="Joule to Kilocalorie">جول إلى كيلوكالوري</span></h3><div class="tag">تحويل الطاقة</div></a><a class="card" href="/t/energy-j-to-wh.html"><h3><span data-ar="جول إلى واط ساعة" data-en="Joule to Watt-hour">جول إلى واط ساعة</span></h3><div class="tag">تحويل الطاقة</div></a><a class="card" href="/t/energy-j-to-kwh.html"><h3><span data-ar="جول إلى كيلوواط ساعة" data-en="Joule to Kilowatt-hour">جول إلى كيلوواط ساعة</span></h3><div class="tag">تحويل الطاقة</div></a><a class="card" href="/t/energy-j-to-btu.html"><h3><span data-ar="جول إلى BTU" data-en="Joule to BTU">جول إلى BTU</span></h3><div class="tag">تحويل الطاقة</div></a><a class="card" href="/t/energy-kj-to-j.html"><h3><span data-ar="كيلوجول إلى جول" data-en="Kilojoule to Joule">كيلوجول إلى جول</span></h3><div class="tag">تحويل الطاقة</div></a><a class="card" href="/t/energy-kj-to-cal.html"><h3><span data-ar="كيلوجول إلى كالوري" data-en="Kilojoule to Calorie">كيلوجول إلى كالوري</span></h3><div class="tag">تحويل الطاقة</div></a></div>
+  </section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>window.SDQ_UNITS={"energy": [["j", "جول", "Joule", 1], ["kj", "كيلوجول", "Kilojoule", 1000], ["cal", "كالوري", "Calorie", 4.184], ["kcal", "كيلوكالوري", "Kilocalorie", 4184], ["wh", "واط ساعة", "Watt-hour", 3600], ["kwh", "كيلوواط ساعة", "Kilowatt-hour", 3600000], ["btu", "BTU", "BTU", 1055.05585262]]};</script>
+<script src="/assets/engines.js"></script>
+<script>SDQ.initUnit("energy","wh","j");</script>
+
+</body>
+</html>

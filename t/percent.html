@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة النسبة المئوية والخصم والضريبة | صندوق</title>
+<meta name="description" content="احسب النسبة المئوية، الخصم، ضريبة القيمة المضافة 14%، والزيادة أو النقصان — نتائج فورية من غير تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/percent.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="حاسبة النسبة المئوية والخصم والضريبة | صندوق">
+<meta property="og:description" content="احسب النسبة المئوية، الخصم، ضريبة القيمة المضافة 14%، والزيادة أو النقصان — نتائج فورية من غير تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/percent.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة النسبة والخصم — Percentage & Discount", "url": "https://sandouq-taupe.vercel.app/t/percent.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "احسب النسبة المئوية، الخصم، ضريبة القيمة المضافة 14%، والزيادة أو النقصان — نتائج فورية من غير تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/calcs.html">حاسبات</a> <span>›</span> <span>حاسبة النسبة والخصم</span></div>
+    <h1><span data-ar="حاسبة النسبة المئوية والخصم" data-en="Percentage &amp; Discount">حاسبة النسبة المئوية والخصم</span></h1>
+    <p class="lead"><span data-ar="أربع حاسبات في صفحة واحدة: نسبة من رقم، رقم كام في المية من رقم، زيادة ونقصان، وخصم مع ضريبة." data-en="احسب النسبة المئوية، الخصم، ضريبة القيمة المضافة 14%، والزيادة أو النقصان — نتائج فورية من غير تسجيل.">أربع حاسبات في صفحة واحدة: نسبة من رقم، رقم كام في المية من رقم، زيادة ونقصان، وخصم مع ضريبة.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div class="result">
+    <h3 style="margin:0 0 12px">نسبة من رقم</h3>
+    <div class="field"><label>النسبة ٪</label><input type="number" id="p1a" value="15" inputmode="decimal"></div>
+    <div class="field"><label>من الرقم</label><input type="number" id="p1b" value="2000" inputmode="decimal"></div>
+    <div class="stat"><span>الناتج</span><b id="p1o">—</b></div>
+  </div>
+  <div class="result">
+    <h3 style="margin:0 0 12px">رقم كام في المية من رقم؟</h3>
+    <div class="field"><label>الرقم</label><input type="number" id="p2a" value="300" inputmode="decimal"></div>
+    <div class="field"><label>من إجمالي</label><input type="number" id="p2b" value="1200" inputmode="decimal"></div>
+    <div class="stat"><span>النسبة</span><b id="p2o">—</b></div>
+  </div>
+  <div class="result">
+    <h3 style="margin:0 0 12px">خصم + ضريبة</h3>
+    <div class="field"><label>السعر</label><input type="number" id="p3a" value="1000" inputmode="decimal"></div>
+    <div class="field"><label>الخصم ٪</label><input type="number" id="p3b" value="20" inputmode="decimal"></div>
+    <div class="field"><label>الضريبة ٪</label><input type="number" id="p3c" value="14" inputmode="decimal"></div>
+    <div class="stat"><span>بعد الخصم</span><b id="p3o1">—</b></div>
+    <div class="stat"><span>الضريبة</span><b id="p3o2">—</b></div>
+    <div class="stat"><span>الإجمالي</span><b id="p3o3">—</b></div>
+  </div>
+  <div class="result">
+    <h3 style="margin:0 0 12px">زيادة / نقصان</h3>
+    <div class="field"><label>الرقم</label><input type="number" id="p4a" value="500" inputmode="decimal"></div>
+    <div class="field"><label>التغيير ٪ (سالب للنقصان)</label><input type="number" id="p4b" value="10" inputmode="decimal"></div>
+    <div class="stat"><span>الناتج</span><b id="p4o">—</b></div>
+    <div class="stat"><span>الفرق</span><b id="p4d">—</b></div>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>كل الحاسبات بتشتغل بمعادلات مباشرة وبتحدّث النتيجة وانت بتكتب، من غير زرار.</p><p>خصم ثم ضريبة: السعر بعد الخصم = السعر × (١ − نسبة الخصم). الضريبة بتتحسب على الناتج.</p><p>عشان تشيل الضريبة من سعر شامل: السعر ÷ ١٫١٤.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>نسبة الضريبة في مصر؟</summary><p>ضريبة القيمة المضافة ١٤٪ على معظم السلع والخدمات. الحاسبة بتسمحلك تغيّر النسبة لأي رقم.</p></details><details><summary>النتيجة بتتقرّب؟</summary><p>بنعرض خانتين عشريتين، والتقريب للعرض بس.</p></details><details><summary>بيتحفظ حاجة؟</summary><p>لا. مفيش أي تخزين ولا إرسال.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/loan.html"><div class="ico">💳</div><h3><span data-ar="حاسبة التقسيط" data-en="Loan &amp; Installment">حاسبة التقسيط</span></h3><p><span data-ar="اعرف القسط الشهري وإجمالي الفوايد قبل ما تاخد قرض أو تقسيط." data-en="احسب القسط الشهري لأي تقسيط أو قرض، وإجمالي الفوايد وإجمالي السداد. حاسبة فورية مجانية.">اعرف القسط الشهري وإجمالي الفوايد قبل ما تاخد قرض أو تقسيط.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/bmi.html"><div class="ico">⚖️</div><h3><span data-ar="حاسبة كتلة الجسم" data-en="BMI Calculator">حاسبة كتلة الجسم</span></h3><p><span data-ar="اعرف الـBMI ووزنك المثالي حسب طولك." data-en="احسب مؤشر كتلة الجسم (BMI) من وزنك وطولك، واعرف المدى الصحي لوزنك. حاسبة مجانية تعمل في المتصفح.">اعرف الـBMI ووزنك المثالي حسب طولك.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/discount-calc.html"><div class="ico">🧮</div><h3><span data-ar="حاسبة الخصم" data-en="Discount Calculator">حاسبة الخصم</span></h3><p><span data-ar="احسب السعر بعد الخصم وقد إيه وفّرت." data-en="Work out the final price and how much you save.">احسب السعر بعد الخصم وقد إيه وفّرت.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/vat-add.html"><div class="ico">🧮</div><h3><span data-ar="إضافة ضريبة القيمة المضافة" data-en="Add VAT">إضافة ضريبة القيمة المضافة</span></h3><p><span data-ar="ضيف ١٤٪ (أو أي نسبة) على مبلغ." data-en="Add VAT to an amount.">ضيف ١٤٪ (أو أي نسبة) على مبلغ.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/vat-remove.html"><div class="ico">🧮</div><h3><span data-ar="إزالة ضريبة القيمة المضافة" data-en="Remove VAT">إزالة ضريبة القيمة المضافة</span></h3><p><span data-ar="اعرف السعر قبل الضريبة من سعر شامل." data-en="Find the price before VAT.">اعرف السعر قبل الضريبة من سعر شامل.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/tip-calc.html"><div class="ico">🧮</div><h3><span data-ar="حاسبة البقشيش" data-en="Tip Calculator">حاسبة البقشيش</span></h3><p><span data-ar="احسب البقشيش والنصيب لكل فرد." data-en="Tip and per-person share.">احسب البقشيش والنصيب لكل فرد.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/split-bill.html"><div class="ico">🧮</div><h3><span data-ar="تقسيم الحساب" data-en="Split the Bill">تقسيم الحساب</span></h3><p><span data-ar="اقسم أي مبلغ على عدد الأفراد." data-en="Split an amount between people.">اقسم أي مبلغ على عدد الأفراد.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/percent-change.html"><div class="ico">🧮</div><h3><span data-ar="نسبة التغيير" data-en="Percentage Change">نسبة التغيير</span></h3><p><span data-ar="اعرف نسبة الزيادة أو النقصان بين رقمين." data-en="Percent increase or decrease between two numbers.">اعرف نسبة الزيادة أو النقصان بين رقمين.</span></p><div class="tag">حاسبات</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?null:v;}
+function money(v){return v.toLocaleString('en-US',{maximumFractionDigits:2})+' ج.م';}
+function pct(v){return v.toLocaleString('en-US',{maximumFractionDigits:2})+'٪';}
+function calc(){
+  var a=num('p1a'),b=num('p1b');
+  document.getElementById('p1o').textContent=(a!=null&&b!=null)?money(a/100*b):'—';
+  var c=num('p2a'),d=num('p2b');
+  document.getElementById('p2o').textContent=(c!=null&&d)?pct(c/d*100):'—';
+  var s=num('p3a'),disc=num('p3b'),tax=num('p3c');
+  if(s!=null){
+    disc=disc||0;tax=tax||0;
+    var after=s*(1-disc/100), t=after*tax/100;
+    document.getElementById('p3o1').textContent=money(after);
+    document.getElementById('p3o2').textContent=money(t);
+    document.getElementById('p3o3').textContent=money(after+t);
+  }
+  var e=num('p4a'),f=num('p4b');
+  if(e!=null&&f!=null){
+    var out=e*(1+f/100);
+    document.getElementById('p4o').textContent=money(out);
+    document.getElementById('p4d').textContent=money(out-e);
+  }
+}
+['p1a','p1b','p2a','p2b','p3a','p3b','p3c','p4a','p4b'].forEach(function(id){
+  document.getElementById(id).addEventListener('input',calc);
+});
+calc();
+
+</script>
+
+</body>
+</html>

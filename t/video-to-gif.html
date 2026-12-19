@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحويل فيديو إلى GIF أونلاين — من غير رفع | صندوق</title>
+<meta name="description" content="حوّل أي فيديو إلى صورة GIF متحركة في المتصفح: تحدد البداية والمدة والمقاس والإطارات. من غير رفع ولا تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/video-to-gif.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تحويل فيديو إلى GIF أونلاين — من غير رفع | صندوق">
+<meta property="og:description" content="حوّل أي فيديو إلى صورة GIF متحركة في المتصفح: تحدد البداية والمدة والمقاس والإطارات. من غير رفع ولا تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/video-to-gif.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "فيديو إلى GIF — Video to GIF", "url": "https://sandouq-taupe.vercel.app/t/video-to-gif.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل أي فيديو إلى صورة GIF متحركة في المتصفح: تحدد البداية والمدة والمقاس والإطارات. من غير رفع ولا تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/video.html">فيديو</a> <span>›</span> <span>فيديو إلى GIF</span></div>
+    <h1><span data-ar="تحويل الفيديو إلى GIF" data-en="Video to GIF">تحويل الفيديو إلى GIF</span></h1>
+    <p class="lead"><span data-ar="اختار فيديو، حدد المدة والمقاس، وهنطلعلك GIF — كله في المتصفح." data-en="حوّل أي فيديو إلى صورة GIF متحركة في المتصفح: تحدد البداية والمدة والمقاس والإطارات. من غير رفع ولا تسجيل.">اختار فيديو، حدد المدة والمقاس، وهنطلعلك GIF — كله في المتصفح.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="file">اختار فيديو</label><input type="file" id="file" accept="video/*"></div>
+    <div class="panel-grid">
+      <div class="field"><label for="start">البداية (ثانية)</label><input type="number" id="start" value="0" step="0.5" min="0"></div>
+      <div class="field"><label for="dur">المدة (ثانية)</label><input type="number" id="dur" value="3" step="0.5" min="0.5" max="15"></div>
+    </div>
+    <div class="field"><label for="fps">الإطارات في الثانية</label>
+      <select id="fps"><option value="8">٨ (أخف)</option><option value="10" selected>١٠</option><option value="15">١٥ (أنعم)</option></select></div>
+    <div class="field"><label for="width">العرض</label>
+      <select id="width"><option value="320">320 بكسل</option><option value="480" selected>480 بكسل</option><option value="640">640 بكسل</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go" disabled>حوّل لـGIF</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div class="result" style="display:grid;place-items:center;gap:10px">
+    <img id="prev" alt="" style="display:none;max-width:100%;border-radius:12px">
+    <div class="note" id="info"></div>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنشغّل الفيديو في المتصفح ونلتقط إطارات بمعدل تختاره (١٠-٢٠ إطار/ثانية) على canvas.</p><p>الإطارات بتتجمع في ملف GIF بمكتبة gif.js اللي بتشتغل في worker منفصل عشان الصفحة متتعلّقش.</p><p>GIF حجمه بيكبر بسرعة — قلّل المقاس أو عدد الإطارات أو المدة لو الملف كبير.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الفيديو بيترفع؟</summary><p>لا، كله على جهازك.</p></details><details><summary>أقصى مدة؟</summary><p>حاول تخليها ٥-١٠ ثواني. أكتر من كده الملف بيبقى ضخم.</p></details><details><summary>الصوت بيتحول؟</summary><p>GIF ملهوش صوت أصلًا.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/video-to-mp3.html"><div class="ico">🎵</div><h3><span data-ar="فيديو إلى MP3" data-en="Video to MP3">فيديو إلى MP3</span></h3><p><span data-ar="طلّع الصوت من فيديو كملف MP3 جاهز." data-en="استخرج الصوت من أي فيديو MP4 أو WebM كملف MP3 في المتصفح. من غير رفع ولا تسجيل.">طلّع الصوت من فيديو كملف MP3 جاهز.</span></p><div class="tag">فيديو</div></a><a class="card reveal" href="/t/video-trim.html"><div class="ico">✂️</div><h3><span data-ar="قص الفيديو" data-en="Trim Video">قص الفيديو</span></h3><p><span data-ar="اقصص جزء من فيديو ونزّله WebM." data-en="اقتطع أي جزء من فيديو في المتصفح ونزّله WebM بجودة تختارها. من غير رفع ولا تسجيل.">اقصص جزء من فيديو ونزّله WebM.</span></p><div class="tag">فيديو</div></a><a class="card reveal" href="/t/video-compress.html"><div class="ico">📉</div><h3><span data-ar="ضغط الفيديو" data-en="Compress Video">ضغط الفيديو</span></h3><p><span data-ar="صغّر حجم فيديو بجودة أقل ونزّله WebM." data-en="اضغط أي فيديو في المتصفح: تصغير المقاس وتقليل البِت ريت ونزّله WebM. من غير رفع ولا برامج.">صغّر حجم فيديو بجودة أقل ونزّله WebM.</span></p><div class="tag">فيديو</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/gif.js"></script>
+<script>
+
+function loadVideo(f){ return new Promise(function(res,rej){
+  var v=document.createElement('video'); v.muted=true; v.playsInline=true; v.preload='auto';
+  v.style.cssText='position:fixed;left:-9999px;top:0;width:2px;height:2px;opacity:0';
+  document.body.appendChild(v);
+  var done=false;
+  function fin(ok){ if(done) return; done=true; if(ok){ res(v); } else { rej(new Error('مقدرتش أفتح الفيديو')); } }
+  v.addEventListener('loadedmetadata',function(){ fin(true); },{once:true});
+  v.addEventListener('error',function(){ fin(false); },{once:true});
+  v.src=URL.createObjectURL(f); v.load();
+  setTimeout(function(){ fin(v.readyState>=1); },12000);
+}); }
+var fileEl=document.getElementById('file'),go=document.getElementById('go'),st=document.getElementById('st'),
+    prev=document.getElementById('prev'),info=document.getElementById('info');
+fileEl.addEventListener('change',function(){ go.disabled=!fileEl.files.length; });
+go.addEventListener('click',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  if(!window.GIF){ st.textContent='المكتبة لسه بتتحمّل، جرّب تاني.'; return; }
+  go.disabled=true; st.textContent='جاري التحويل… يتيمه شوية.';
+  var v=null;
+  try{
+    v=await loadVideo(f);
+    var vdur=isFinite(v.duration)?v.duration:0;
+    if(!vdur){ st.textContent='مقدرتش أقرا مدة الفيديو — جرّب ملف تاني.'; go.disabled=false; if(v.remove) v.remove(); return; }
+    var W=parseInt(document.getElementById('width').value,10)||320;
+    var H=Math.round(W*(v.videoHeight||240)/(v.videoWidth||320));
+    var fps=parseInt(document.getElementById('fps').value,10)||10;
+    var start=Math.min(parseFloat(document.getElementById('start').value)||0, Math.max(0,vdur-0.5));
+    var dur=Math.min(parseFloat(document.getElementById('dur').value)||3, vdur-start, 15);
+    var cv=document.createElement('canvas'); cv.width=W; cv.height=H;
+    var ctx=cv.getContext('2d',{willReadFrequently:true});
+    var gif=new GIF({workers:2,quality:8,width:W,height:H,workerScript:'/assets/vendor/gif.worker.js'});
+    var frames=Math.max(2,Math.min(200,Math.round(dur*fps)||2));
+    st.textContent='تحضير '+frames+' إطار…';
+    for(var i=0;i<frames;i++){
+      var t=start+i/fps;
+      if(Math.abs(v.currentTime-t)>0.01){
+        await new Promise(function(res){ var done=false; var fin=function(){ if(!done){ done=true; res(); } };
+          v.onseeked=fin; try{ v.currentTime=t; }catch(e){ fin(); } setTimeout(fin,3000); });
+      }
+      ctx.drawImage(v,0,0,W,H);
+      gif.addFrame(ctx,{delay:1000/fps,copy:true});
+      st.textContent='إطار '+(i+1)+' من '+frames+'…';
+    }
+    gif.on('finished',function(blob){
+      var url=URL.createObjectURL(blob);
+      prev.src=url; prev.style.display='block';
+      info.innerHTML='<b>'+S.fmtBytes(blob.size)+'</b> · '+W+'×'+H+' · '+frames+' إطار<br><a href="'+url+'" download="sandouq.gif">تنزيل GIF</a>';
+      st.textContent='تم ✓'; go.disabled=false;
+      if(v&&v.remove) v.remove();
+    });
+    gif.render();
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message; go.disabled=false; if(v&&v.remove) v.remove(); }
+});
+
+</script>
+
+</body>
+</html>

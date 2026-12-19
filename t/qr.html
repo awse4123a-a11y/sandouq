@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولّد QR كود مجانًا — من غير تسجيل، وتحميل PNG | صندوق</title>
+<meta name="description" content="اعمل كود QR لأي لينك أو نص مجانًا. الكود بيتولّد في المتصفح، وبيتنزّل صورة PNG عالية الجودة.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/qr.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مولّد QR كود مجانًا — من غير تسجيل، وتحميل PNG | صندوق">
+<meta property="og:description" content="اعمل كود QR لأي لينك أو نص مجانًا. الكود بيتولّد في المتصفح، وبيتنزّل صورة PNG عالية الجودة.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/qr.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مولّد QR — QR Code Generator", "url": "https://sandouq-taupe.vercel.app/t/qr.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل كود QR لأي لينك أو نص مجانًا. الكود بيتولّد في المتصفح، وبيتنزّل صورة PNG عالية الجودة.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/generators.html">مولّدات</a> <span>›</span> <span>مولّد QR</span></div>
+    <h1><span data-ar="مولّد كود QR" data-en="QR Code Generator">مولّد كود QR</span></h1>
+    <p class="lead"><span data-ar="اكتب اللينك أو النص، والكود بيتولّد في متصفحك — وبنتأكد إنه مقروء قبل ما تنزّله." data-en="اعمل كود QR لأي لينك أو نص مجانًا. الكود بيتولّد في المتصفح، وبيتنزّل صورة PNG عالية الجودة.">اكتب اللينك أو النص، والكود بيتولّد في متصفحك — وبنتأكد إنه مقروء قبل ما تنزّله.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="text">اللينك أو النص</label>
+      <input type="text" id="text" placeholder="https://daftar-uni.surge.sh" value="https://daftar-uni.surge.sh"></div>
+    <div class="field"><label for="ec">مستوى التصحيح</label>
+      <select id="ec"><option value="L">L — أقل حجم</option><option value="M" selected>M — متوازن</option><option value="Q">Q — مقاوم للخدش</option><option value="H">H — الأقوى</option></select></div>
+    <div class="field"><label for="size">المقاس (بكسل)</label>
+      <select id="size"><option value="300">300</option><option value="512" selected>512</option><option value="800">800</option><option value="1024">1024</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">ولّد الكود</button>
+      <button class="btn btn-ghost" id="dl" disabled>نزّل PNG</button></div>
+    <div class="note" id="status"></div>
+  </div>
+  <div class="result" style="display:grid;place-items:center;gap:10px">
+    <img id="preview" alt="كود QR" style="width:min(300px,100%);border-radius:14px;background:#fff;padding:10px;display:none">
+    <div id="verdict" class="note"></div>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الكود بيتولّد بمكتبة qrcode-generator مفتوحة المصدر، وبتتحوّل لصورة على canvas.</p><p>بعد التوليد، المكتبة jsQR بتقرا الكود من الصورة نفسها وتقارن النص — لو مطابق بيظهر «تم التحقق».</p><p>لو الكود كبير أو فيه حروف عربية كتير، جرّب تقصّر النص أو ترفع مستوى التصحيح لـH.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الكود بيشتغل من غير نت؟</summary><p>أيوه. الكود بيتولّد في المتصفح ومحتواه ثابت، وبيتقري على طول من أي موبايل.</p></details><details><summary>أقصى طول للنص؟</summary><p>حسب مستوى التصحيح، بس عمليًا لحد ~١٠٠٠ حرف. للينك عادي جدًا.</p></details><details><summary>ليه بيقول «تم التحقق»؟</summary><p>لأننا بنقرا الكود بعد توليده وبنقارن النص. لو القراءة مش مطابقة، مش بنقول تم.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/password.html"><div class="ico">🔑</div><h3><span data-ar="مولّد كلمات السر" data-en="Password Generator">مولّد كلمات السر</span></h3><p><span data-ar="كلمة سر قوية بتتولد على جهازك، ومش بتتبعت لأي مكان." data-en="ولّد كلمة سر قوية عشوائية بطول تختاره، مع قياس القوة. التوليد بيحصل على جهازك من غير إرسال.">كلمة سر قوية بتتولد على جهازك، ومش بتتبعت لأي مكان.</span></p><div class="tag">مولّدات</div></a><a class="card reveal" href="/t/uuid-gen.html"><div class="ico">🎲</div><h3><span data-ar="مولّد UUID" data-en="UUID Generator">مولّد UUID</span></h3><p><span data-ar="ولّد معرّف فريد (v4)." data-en="Generate a random UUID v4.">ولّد معرّف فريد (v4).</span></p><div class="tag">مولّدات</div></a><a class="card reveal" href="/t/uuid-bulk.html"><div class="ico">🎲</div><h3><span data-ar="مولّد UUID بالجملة" data-en="UUID Bulk">مولّد UUID بالجملة</span></h3><p><span data-ar="ولّد لحد ٥٠ معرّف مرة واحدة." data-en="Generate up to 50 UUIDs at once.">ولّد لحد ٥٠ معرّف مرة واحدة.</span></p><div class="tag">مولّدات</div></a><a class="card reveal" href="/t/random-number.html"><div class="ico">🎲</div><h3><span data-ar="مولّد أرقام عشوائية" data-en="Random Number">مولّد أرقام عشوائية</span></h3><p><span data-ar="رقم عشوائي بين حدين." data-en="Random numbers between two limits.">رقم عشوائي بين حدين.</span></p><div class="tag">مولّدات</div></a><a class="card reveal" href="/t/random-string.html"><div class="ico">🎲</div><h3><span data-ar="مولّد نص عشوائي" data-en="Random String">مولّد نص عشوائي</span></h3><p><span data-ar="نص عشوائي بطول تختاره." data-en="Random string of a chosen length.">نص عشوائي بطول تختاره.</span></p><div class="tag">مولّدات</div></a><a class="card reveal" href="/t/pin-code.html"><div class="ico">🎲</div><h3><span data-ar="مولّد PIN" data-en="PIN Generator">مولّد PIN</span></h3><p><span data-ar="كود أرقام عشوائي." data-en="Random numeric PIN.">كود أرقام عشوائي.</span></p><div class="tag">مولّدات</div></a><a class="card reveal" href="/t/passphrase.html"><div class="ico">🎲</div><h3><span data-ar="مولّد عبارة سرية" data-en="Passphrase">مولّد عبارة سرية</span></h3><p><span data-ar="٤ كلمات عربية عشوائية كلمة سر." data-en="Random Arabic passphrase.">٤ كلمات عربية عشوائية كلمة سر.</span></p><div class="tag">مولّدات</div></a><a class="card reveal" href="/t/dice-roll.html"><div class="ico">🎲</div><h3><span data-ar="رمي الزهر" data-en="Dice Roll">رمي الزهر</span></h3><p><span data-ar="ارمي زهر برقم أوجه تختاره." data-en="Roll dice with any number of sides.">ارمي زهر برقم أوجه تختاره.</span></p><div class="tag">مولّدات</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/qrcode.js"></script>
+<script src="/assets/vendor/jsqr.js"></script>
+<script>
+
+var textEl=document.getElementById('text'), ecEl=document.getElementById('ec'), sizeEl=document.getElementById('size'),
+    go=document.getElementById('go'), dl=document.getElementById('dl'), st=document.getElementById('status'),
+    preview=document.getElementById('preview'), verdict=document.getElementById('verdict');
+var current=null;
+go.addEventListener('click',function(){
+  var txt=textEl.value.trim();
+  if(!txt){st.textContent='اكتب حاجة الأول.';return;}
+  if(!window.qrcode){st.textContent='المكتبة لسه بتتحمّل.';return;}
+  try{
+    var qr=qrcode(0,ecEl.value);
+    qr.addData(txt);
+    qr.make();
+    var dataUrl=qr.createDataURL(12,4);
+    var size=parseInt(sizeEl.value,10);
+    var im=new Image();
+    im.onload=function(){
+      var cv=document.createElement('canvas');cv.width=size;cv.height=size;
+      var ctx=cv.getContext('2d');
+      ctx.imageSmoothingEnabled=false;
+      ctx.fillStyle='#fff';ctx.fillRect(0,0,size,size);
+      ctx.drawImage(im,0,0,size,size);
+      cv.toBlob(function(blob){
+        current={blob:blob,url:URL.createObjectURL(blob),text:txt};
+        preview.src=current.url; preview.style.display='block';
+        dl.disabled=false;
+        // self-check: decode the rendered QR
+        try{
+          var id=ctx.getImageData(0,0,size,size);
+
+          var res=window.jsQR?jsQR(id.data,size,size):null;
+          if(res&&res.data===txt){verdict.innerHTML='<span class="ok">تم التحقق ✓ الكود بيقرا النص صح</span>';}
+          else if(res){verdict.innerHTML='<span class="warn">الكود اتقرا بنص مختلف — جرّب تقصّر النص.</span>';}
+          else {verdict.textContent='اتولّد، بس مقدرناش نقراه آليًا للتحقق.';}
+        }catch(e){ verdict.textContent='اتولّد.'; }
+        st.textContent='تم التوليد.';
+      },'image/png');
+    };
+    im.src=dataUrl;
+  }catch(e){ st.textContent='مقدرتش أولّد: '+e.message; }
+});
+dl.addEventListener('click',function(){
+  if(current) S.download(current.blob,'sandouq-qr.png');
+});
+
+</script>
+
+</body>
+</html>

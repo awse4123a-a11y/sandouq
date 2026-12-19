@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تفقيط الأرقام — تحويل المبلغ إلى كلمات عربية | صندوق</title>
+<meta name="description" content="حوّل أي رقم إلى كلمات عربية (تفقيط) للمبالغ والفواتير والشيكات، مع الجنيه والقرش. مجاني وبدون تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/tafqeet.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تفقيط الأرقام — تحويل المبلغ إلى كلمات عربية | صندوق">
+<meta property="og:description" content="حوّل أي رقم إلى كلمات عربية (تفقيط) للمبالغ والفواتير والشيكات، مع الجنيه والقرش. مجاني وبدون تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/tafqeet.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "تفقيط الأرقام — Numbers to Arabic Words", "url": "https://sandouq-taupe.vercel.app/t/tafqeet.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل أي رقم إلى كلمات عربية (تفقيط) للمبالغ والفواتير والشيكات، مع الجنيه والقرش. مجاني وبدون تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/utilities.html">أدوات عامة</a> <span>›</span> <span>تفقيط الأرقام</span></div>
+    <h1><span data-ar="تفقيط الأرقام بالعربي" data-en="Numbers to Arabic Words">تفقيط الأرقام بالعربي</span></h1>
+    <p class="lead"><span data-ar="اكتب المبلغ، وهنكتبه بالحروف جاهز للفاتورة أو الشيك — مع القروش." data-en="حوّل أي رقم إلى كلمات عربية (تفقيط) للمبالغ والفواتير والشيكات، مع الجنيه والقرش. مجاني وبدون تسجيل.">اكتب المبلغ، وهنكتبه بالحروف جاهز للفاتورة أو الشيك — مع القروش.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="amount">المبلغ بالجنيه</label>
+      <input type="text" id="amount" value="1250.50" inputmode="decimal">
+      <span class="hint">ينفع فيه كسور (قروش)، ومفيش فاصلة آلاف.</span></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">حوّل لكلام</button>
+      <button class="btn btn-ghost" id="copy">انسخ</button></div>
+  </div>
+  <div class="result">
+    <p id="out" style="font-size:19px;line-height:1.9;margin:0">اكتب المبلغ واضغط «حوّل لكلام».</p>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>التفقيط بيقسّم الرقم لمجموعات من تلات خانات (آحاد، آلاف، ملايين، مليارات) وبيحوّل كل مجموعة لكلمات.</p><p>الجنيه بيتكتب بالمفرد أو المثنى أو الجمع الصح: «جنيه واحد»، «جنيهان»، «ثلاثة جنيهات»، وبعد كده «جنيهًا».</p><p>القروش بتتحوّل بنفس الطريقة، وبنختم بـ«لا غير» زي صيغة الفواتير المعتادة.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>بيشتغل للدولار؟</summary><p>الصيغة الحالية بالجنيه المصري والقرش. لو محتاج عملة تانية قول لنا.</p></details><details><summary>بيدعم أرقام كبيرة؟</summary><p>لحد التريليون.</p></details><details><summary>الكلمات بتتكتب صح في الشيك؟</summary><p>الصيغة اللي بتطلع هي المتعارف عليها في الفواتير المصرية. راجعها قبل الطباعة لو المبلغ كبير.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/units.html"><div class="ico">📐</div><h3><span data-ar="تحويل الوحدات" data-en="Multi-Unit Converter">تحويل الوحدات</span></h3><p><span data-ar="طول، وزن، حجم، مساحة، حرارة، سرعة، وبيانات — تحويل فوري." data-en="حوّل بين وحدات الطول والوزن والحجم والمساحة والحرارة والسرعة والبيانات بسرعة، من غير تسجيل.">طول، وزن، حجم، مساحة، حرارة، سرعة، وبيانات — تحويل فوري.</span></p><div class="tag">أدوات عامة</div></a><a class="card reveal" href="/t/tts.html"><div class="ico">🔊</div><h3><span data-ar="تحويل النص لصوت" data-en="Text to Speech">تحويل النص لصوت</span></h3><p><span data-ar="خلي المتصفح يقرا النص بصوت عربي، وتقدر تتحكم في السرعة." data-en="حوّل النص إلى صوت عربي باستخدام إمكانيات المتصفح، مع اختيار الصوت والسرعة. مجاني وبدون تسجيل.">خلي المتصفح يقرا النص بصوت عربي، وتقدر تتحكم في السرعة.</span></p><div class="tag">أدوات عامة</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var ONES=['','واحد','اثنان','ثلاثة','أربعة','خمسة','ستة','سبعة','ثمانية','تسعة'];
+var TEENS=['عشرة','أحد عشر','اثنا عشر','ثلاثة عشر','أربعة عشر','خمسة عشر','ستة عشر','سبعة عشر','ثمانية عشر','تسعة عشر'];
+var TENS=['','','عشرون','ثلاثون','أربعون','خمسون','ستون','سبعون','ثمانون','تسعون'];
+var HUND=['','مئة','مئتان','ثلاثمئة','أربعمئة','خمسمئة','ستمئة','سبعمئة','ثمانمئة','تسعمئة'];
+function three(n){
+  var parts=[],h=Math.floor(n/100),r=n%100;
+  if(h) parts.push(HUND[h]);
+  if(r){
+    if(r<10) parts.push(ONES[r]);
+    else if(r<20) parts.push(TEENS[r-10]);
+    else{
+      var t=Math.floor(r/10),o=r%10;
+      parts.push(o?ONES[o]+' و'+TENS[t]:TENS[t]);
+    }
+  }
+  return parts.join(' و');
+}
+var GROUPS=[
+  {one:'',two:'',few:'',many:''},
+  {one:'ألف',two:'ألفان',few:'آلاف',many:'ألفًا'},
+  {one:'مليون',two:'مليونان',few:'ملايين',many:'مليونًا'},
+  {one:'مليار',two:'ملياران',few:'مليارات',many:'مليارًا'},
+  {one:'تريليون',two:'تريليونان',few:'تريليونات',many:'تريليونًا'}
+];
+function groupWords(n,i){
+  if(!n) return '';
+  var g=GROUPS[i];
+  if(i===0) return three(n);
+  if(n===1) return g.one;
+  if(n===2) return g.two;
+  if(n>=3&&n<=10) return three(n)+' '+g.few;
+  return three(n)+' '+g.many;
+}
+function intWords(n){
+  if(n===0) return 'صفر';
+  var groups=[],i=0;
+  while(n>0){ groups.push(n%1000); n=Math.floor(n/1000); i++; }
+  var parts=[];
+  for(var k=groups.length-1;k>=0;k--){
+    if(groups[k]) parts.push(groupWords(groups[k],k));
+  }
+  return parts.join(' و');
+}
+function isDualScale(n){
+  if(n<2000) return false;
+  var p=1000;
+  while(p<n){p*=1000;}
+  return n===p/1000*2;
+}
+function currency(n,one,two,few,many){
+  if(n===0) return '';
+  if(n===1) return one;
+  if(n===2) return two;
+  if(n>=3&&n<=10) return intWords(n)+' '+few;
+  return intWords(n)+' '+many;
+}
+function tafqeet(v){
+  var x=Math.abs(v);
+  var pounds=Math.floor(x);
+  var piasters=Math.round((x-pounds)*100);
+  if(piasters===100){pounds++;piasters=0;}
+  var dual=isDualScale(pounds);
+  var out='فقط ';
+  if(dual){
+    out+=intWords(pounds)+' من الجنيهات المصرية';
+  } else if(pounds===2){
+    out+='جنيهان مصريان';
+  } else {
+    var pw=currency(pounds,'جنيه واحد','جنيهان','جنيهات','جنيهًا');
+    out+=(pw||'صفر جنيه');
+  }
+  if(piasters){
+    var cw=currency(piasters,'قرش واحد','قرشان','قروش','قرشًا');
+    out+=' و'+cw;
+  }
+  out+= (dual||pounds===2)?' لا غير':' مصريًا لا غير';
+  return out;
+}
+var out=document.getElementById('out');
+function run(){
+  var raw=document.getElementById('amount').value.replace(/[,\s]/g,'').replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);});
+  var v=parseFloat(raw);
+  if(isNaN(v)){out.textContent='اكتب رقم صحيح.';return;}
+  if(v>=1e15){out.textContent='الرقم كبير جدًا.';return;}
+  out.textContent=tafqeet(v);
+}
+document.getElementById('go').addEventListener('click',run);
+document.getElementById('copy').addEventListener('click',function(){S.copy(out.textContent,this);});
+document.getElementById('amount').addEventListener('input',run);
+run();
+
+</script>
+
+</body>
+</html>

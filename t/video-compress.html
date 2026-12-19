@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ضغط الفيديو أونلاين — تصغير الحجم | صندوق</title>
+<meta name="description" content="اضغط أي فيديو في المتصفح: تصغير المقاس وتقليل البِت ريت ونزّله WebM. من غير رفع ولا برامج.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/video-compress.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="ضغط الفيديو أونلاين — تصغير الحجم | صندوق">
+<meta property="og:description" content="اضغط أي فيديو في المتصفح: تصغير المقاس وتقليل البِت ريت ونزّله WebM. من غير رفع ولا برامج.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/video-compress.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ضغط الفيديو — Compress Video", "url": "https://sandouq-taupe.vercel.app/t/video-compress.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اضغط أي فيديو في المتصفح: تصغير المقاس وتقليل البِت ريت ونزّله WebM. من غير رفع ولا برامج.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/video.html">فيديو</a> <span>›</span> <span>ضغط الفيديو</span></div>
+    <h1><span data-ar="ضغط الفيديو" data-en="Compress Video">ضغط الفيديو</span></h1>
+    <p class="lead"><span data-ar="اختار فيديو، حدد الجودة والمقاس، وهنطلعلك نسخة أخف — كل ده في المتصفح." data-en="اضغط أي فيديو في المتصفح: تصغير المقاس وتقليل البِت ريت ونزّله WebM. من غير رفع ولا برامج.">اختار فيديو، حدد الجودة والمقاس، وهنطلعلك نسخة أخف — كل ده في المتصفح.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="file">اختار فيديو</label><input type="file" id="file" accept="video/*"></div>
+    <div class="field"><label for="width">العرض</label>
+      <select id="width"><option value="480">480 بكسل (أخف)</option><option value="720" selected>720 بكسل</option><option value="1080">1080 بكسل</option></select></div>
+    <div class="field"><label for="bitrate">الجودة</label>
+      <select id="bitrate"><option value="700000">٧٠٠ كيلوبت — واتساب</option><option value="1500000" selected>١٥٠٠ كيلوبت — سوشيال</option><option value="3000000">٣٠٠٠ كيلوبت — أوضح</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go" disabled>اضغط</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div class="result"><div id="info" class="note">النتيجة هتظهر هنا.</div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الفيديو بيترسم على canvas بمقاس أصغر، وبنلتقط الصورة والصوت بـMediaRecorder ببِت ريت أقل.</p><p>الضغط بيحصل في وقت حقيقي، ففيديو دقيقة بياخد دقيقة.</p><p>الجودة ٧٠٠ كيلوبت مناسبة للواتساب، و١٥٠٠ أوضح للسوشيال.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>بيطلع MP4؟</summary><p>لأ WebM — MP4 محتاج مشفّر خارجي.</p></details><details><summary>الفيديو بيترفع؟</summary><p>لا.</p></details><details><summary>ليه بياخد وقت؟</summary><p>لأن التسجيل بيحصل في وقت حقيقي، مفيش طريقة أسرع من غير سيرفر.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/video-to-gif.html"><div class="ico">🎞️</div><h3><span data-ar="فيديو إلى GIF" data-en="Video to GIF">فيديو إلى GIF</span></h3><p><span data-ar="حوّل جزء من فيديو لصورة متحركة GIF جاهزة للواتساب." data-en="حوّل أي فيديو إلى صورة GIF متحركة في المتصفح: تحدد البداية والمدة والمقاس والإطارات. من غير رفع ولا تسجيل.">حوّل جزء من فيديو لصورة متحركة GIF جاهزة للواتساب.</span></p><div class="tag">فيديو</div></a><a class="card reveal" href="/t/video-to-mp3.html"><div class="ico">🎵</div><h3><span data-ar="فيديو إلى MP3" data-en="Video to MP3">فيديو إلى MP3</span></h3><p><span data-ar="طلّع الصوت من فيديو كملف MP3 جاهز." data-en="استخرج الصوت من أي فيديو MP4 أو WebM كملف MP3 في المتصفح. من غير رفع ولا تسجيل.">طلّع الصوت من فيديو كملف MP3 جاهز.</span></p><div class="tag">فيديو</div></a><a class="card reveal" href="/t/video-trim.html"><div class="ico">✂️</div><h3><span data-ar="قص الفيديو" data-en="Trim Video">قص الفيديو</span></h3><p><span data-ar="اقصص جزء من فيديو ونزّله WebM." data-en="اقتطع أي جزء من فيديو في المتصفح ونزّله WebM بجودة تختارها. من غير رفع ولا تسجيل.">اقصص جزء من فيديو ونزّله WebM.</span></p><div class="tag">فيديو</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+function loadVideo(f){ return new Promise(function(res,rej){
+  var v=document.createElement('video'); v.muted=true; v.playsInline=true; v.preload='auto';
+  v.style.cssText='position:fixed;left:-9999px;top:0;width:2px;height:2px;opacity:0';
+  document.body.appendChild(v);
+  var done=false;
+  function fin(ok){ if(done) return; done=true; if(ok){ res(v); } else { rej(new Error('مقدرتش أفتح الفيديو')); } }
+  v.addEventListener('loadedmetadata',function(){ fin(true); },{once:true});
+  v.addEventListener('error',function(){ fin(false); },{once:true});
+  v.src=URL.createObjectURL(f); v.load();
+  setTimeout(function(){ fin(v.readyState>=1); },12000);
+}); }
+var fileEl=document.getElementById('file'),go=document.getElementById('go'),st=document.getElementById('st'),info=document.getElementById('info');
+var meta={dur:0,w:0,h:0,size:0};
+fileEl.addEventListener('change',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  try{
+    var v=await loadVideo(f);
+    meta={dur:isFinite(v.duration)?v.duration:0,w:v.videoWidth||0,h:v.videoHeight||0,size:f.size};
+    if(v.remove) v.remove();
+    st.textContent='المدة '+meta.dur.toFixed(1)+' ثانية · '+meta.w+'×'+meta.h+' · '+S.fmtBytes(meta.size);
+    go.disabled=false;
+  }catch(err){ st.textContent='حصلت مشكلة: '+err.message; }
+});
+go.addEventListener('click',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  go.disabled=true; st.textContent='جاري الضغط… يتيمه شوية.';
+  var v=null;
+  try{
+    v=await loadVideo(f);
+    var vw=v.videoWidth||meta.w||1280, vh=v.videoHeight||meta.h||720;
+    var W=Math.min(parseInt(document.getElementById('width').value,10)||720, vw);
+    var H=Math.round(W*vh/vw);
+    var cv=document.createElement('canvas'); cv.width=W; cv.height=H;
+    var ctx=cv.getContext('2d');
+    var cs=cv.captureStream(30);
+    try{ var vs=v.captureStream? v.captureStream() : v.mozCaptureStream();
+      vs.getAudioTracks().forEach(function(t){ cs.addTrack(t); }); }catch(ae){}
+    var mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus')?'video/webm;codecs=vp9,opus':'video/webm';
+    var rec=new MediaRecorder(cs,{mimeType:mime,videoBitsPerSecond:parseInt(document.getElementById('bitrate').value,10)||1500000});
+    var chunks=[];
+    rec.ondataavailable=function(e){ if(e.data.size) chunks.push(e.data); };
+    rec.onstop=function(){
+      var blob=new Blob(chunks,{type:'video/webm'}), url=URL.createObjectURL(blob);
+      var pct=meta.size?Math.round((1-blob.size/meta.size)*100):0;
+      info.innerHTML='<div class="stat"><span>قبل</span><b>'+S.fmtBytes(meta.size)+'</b></div>'+
+        '<div class="stat"><span>بعد</span><b>'+S.fmtBytes(blob.size)+'</b></div>'+
+        '<div class="stat"><span>الفرق</span><b class="'+(pct>0?'ok':'warn')+'">'+pct+'%</b></div>'+
+        '<div class="btn-row" style="margin-top:12px"><a class="btn btn-primary" href="'+url+'" download="sandouq-compressed.webm">نزّل الفيديو</a></div>';
+      st.textContent='تم ✓'; go.disabled=false;
+      if(v&&v.remove) v.remove();
+    };
+    var drawing=true;
+    var loop=function(){ if(!drawing) return; try{ ctx.drawImage(v,0,0,W,H); }catch(x){} requestAnimationFrame(loop); };
+    loop();
+    rec.start();
+    v.muted=false;
+    try{ await v.play(); }catch(perr){ v.muted=true; try{ await v.play(); }catch(e4){} }
+    var check=setInterval(function(){
+      if(v.ended||v.currentTime>=meta.dur){ clearInterval(check); drawing=false; if(rec.state!=='inactive'){ rec.stop(); } }
+    },120);
+    setTimeout(function(){ clearInterval(check); drawing=false; if(rec.state!=='inactive'){ rec.stop(); } },Math.max(4000,meta.dur*1000+5000));
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message; go.disabled=false; if(v&&v.remove) v.remove(); }
+});
+
+</script>
+
+</body>
+</html>

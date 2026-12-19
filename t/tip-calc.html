@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة البقشيش — Tip Calculator | صندوق</title>
+<meta name="description" content="احسب البقشيش والنصيب لكل فرد.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/tip-calc.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="حاسبة البقشيش — Tip Calculator | صندوق">
+<meta property="og:description" content="احسب البقشيش والنصيب لكل فرد.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/tip-calc.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/calcs.html">حاسبات</a> <span>›</span> <span>حاسبة البقشيش</span></div>
+    <h1><span data-ar="حاسبة البقشيش" data-en="Tip Calculator">حاسبة البقشيش</span></h1><p class="lead"><span data-ar="احسب البقشيش والنصيب لكل فرد." data-en="Tip and per-person share.">احسب البقشيش والنصيب لكل فرد.</span></p>
+  </div>
+  <section class="tool-shell">
+    <div class="panel-grid">
+      <div><div id="form-fields"><div class="field"><label for="bill"><span data-ar="الحساب" data-en="Bill">الحساب</span></label><input type="number" id="bill" data-field="bill" value="300" inputmode="decimal"></div><div class="field"><label for="tip"><span data-ar="البقشيش ٪" data-en="Tip %">البقشيش ٪</span></label><input type="number" id="tip" data-field="tip" value="12" inputmode="decimal"></div><div class="field"><label for="people"><span data-ar="عدد الأفراد" data-en="People">عدد الأفراد</span></label><input type="number" id="people" data-field="people" value="3" inputmode="decimal"></div></div></div>
+      <div><div class="result" id="out"></div></div>
+    </div>
+  </section>
+  <section class="prose"><h2><span data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</span></h2>
+    <p><span data-ar="الحساب بيتم في متصفحك بالمعادلات القياسية، والنتيجة بتتحدّث وانت بتغيّر أي رقم." data-en="Everything is computed in your browser with standard formulas; results update as you change any value.">الحساب بيتم في متصفحك بالمعادلات القياسية، والنتيجة بتتحدّث وانت بتغيّر أي رقم.</span></p>
+    <p class="note"><span data-ar="النتائج للاستخدام السريع والتقدير، مش بديل عن عقد أو استشارة متخصص." data-en="Results are for quick everyday use, not a substitute for a contract or professional advice.">النتائج للاستخدام السريع والتقدير، مش بديل عن عقد أو استشارة متخصص.</span></p>
+  </section>
+  <section class="related"><h2><span data-ar="أدوات في نفس القسم" data-en="More in this category">أدوات في نفس القسم</span></h2><div class="grid"><a class="card reveal" href="/t/percent.html"><div class="ico">％</div><h3><span data-ar="حاسبة النسبة والخصم" data-en="Percentage &amp; Discount">حاسبة النسبة والخصم</span></h3><p><span data-ar="نسبة من رقم، خصم، ضريبة قيمة مضافة — والنتيجة بتظهر وانت بتكتب." data-en="احسب النسبة المئوية، الخصم، ضريبة القيمة المضافة 14%، والزيادة أو النقصان — نتائج فورية من غير تسجيل.">نسبة من رقم، خصم، ضريبة قيمة مضافة — والنتيجة بتظهر وانت بتكتب.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/loan.html"><div class="ico">💳</div><h3><span data-ar="حاسبة التقسيط" data-en="Loan &amp; Installment">حاسبة التقسيط</span></h3><p><span data-ar="اعرف القسط الشهري وإجمالي الفوايد قبل ما تاخد قرض أو تقسيط." data-en="احسب القسط الشهري لأي تقسيط أو قرض، وإجمالي الفوايد وإجمالي السداد. حاسبة فورية مجانية.">اعرف القسط الشهري وإجمالي الفوايد قبل ما تاخد قرض أو تقسيط.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/bmi.html"><div class="ico">⚖️</div><h3><span data-ar="حاسبة كتلة الجسم" data-en="BMI Calculator">حاسبة كتلة الجسم</span></h3><p><span data-ar="اعرف الـBMI ووزنك المثالي حسب طولك." data-en="احسب مؤشر كتلة الجسم (BMI) من وزنك وطولك، واعرف المدى الصحي لوزنك. حاسبة مجانية تعمل في المتصفح.">اعرف الـBMI ووزنك المثالي حسب طولك.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/discount-calc.html"><div class="ico">🧮</div><h3><span data-ar="حاسبة الخصم" data-en="Discount Calculator">حاسبة الخصم</span></h3><p><span data-ar="احسب السعر بعد الخصم وقد إيه وفّرت." data-en="Work out the final price and how much you save.">احسب السعر بعد الخصم وقد إيه وفّرت.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/vat-add.html"><div class="ico">🧮</div><h3><span data-ar="إضافة ضريبة القيمة المضافة" data-en="Add VAT">إضافة ضريبة القيمة المضافة</span></h3><p><span data-ar="ضيف ١٤٪ (أو أي نسبة) على مبلغ." data-en="Add VAT to an amount.">ضيف ١٤٪ (أو أي نسبة) على مبلغ.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/vat-remove.html"><div class="ico">🧮</div><h3><span data-ar="إزالة ضريبة القيمة المضافة" data-en="Remove VAT">إزالة ضريبة القيمة المضافة</span></h3><p><span data-ar="اعرف السعر قبل الضريبة من سعر شامل." data-en="Find the price before VAT.">اعرف السعر قبل الضريبة من سعر شامل.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/split-bill.html"><div class="ico">🧮</div><h3><span data-ar="تقسيم الحساب" data-en="Split the Bill">تقسيم الحساب</span></h3><p><span data-ar="اقسم أي مبلغ على عدد الأفراد." data-en="Split an amount between people.">اقسم أي مبلغ على عدد الأفراد.</span></p><div class="tag">حاسبات</div></a><a class="card reveal" href="/t/percent-change.html"><div class="ico">🧮</div><h3><span data-ar="نسبة التغيير" data-en="Percentage Change">نسبة التغيير</span></h3><p><span data-ar="اعرف نسبة الزيادة أو النقصان بين رقمين." data-en="Percent increase or decrease between two numbers.">اعرف نسبة الزيادة أو النقصان بين رقمين.</span></p><div class="tag">حاسبات</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/engines.js"></script>
+<script>SDQ.initForm("tip");</script>
+
+</body>
+</html>

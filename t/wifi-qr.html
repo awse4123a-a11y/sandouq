@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولّد QR واي فاي — مشاركة الشبكة | صندوق</title>
+<meta name="description" content="اعمل كود QR لشبكة الواي فاي بتاعتك: الضيف بيصوره فيدخل على الشبكة من غير ما يكتب باسورد.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/wifi-qr.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مولّد QR واي فاي — مشاركة الشبكة | صندوق">
+<meta property="og:description" content="اعمل كود QR لشبكة الواي فاي بتاعتك: الضيف بيصوره فيدخل على الشبكة من غير ما يكتب باسورد.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/wifi-qr.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "QR واي فاي — Wi-Fi QR Code", "url": "https://sandouq-taupe.vercel.app/t/wifi-qr.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل كود QR لشبكة الواي فاي بتاعتك: الضيف بيصوره فيدخل على الشبكة من غير ما يكتب باسورد.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/barcode.html">باركود وQR</a> <span>›</span> <span>QR واي فاي</span></div>
+    <h1><span data-ar="مولّد QR للواي فاي" data-en="Wi-Fi QR Code">مولّد QR للواي فاي</span></h1>
+    <p class="lead"><span data-ar="اكتب اسم الشبكة والباسورد، وهنعمل كود يفتح الاتصال بضغطة." data-en="اعمل كود QR لشبكة الواي فاي بتاعتك: الضيف بيصوره فيدخل على الشبكة من غير ما يكتب باسورد.">اكتب اسم الشبكة والباسورد، وهنعمل كود يفتح الاتصال بضغطة.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="ssid">اسم الشبكة (SSID)</label><input type="text" id="ssid" dir="ltr"></div>
+    <div class="field"><label for="pass">الباسورد</label><input type="text" id="pass" dir="ltr"></div>
+    <div class="field"><label for="enc">الحماية</label>
+      <select id="enc"><option value="WPA" selected>WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">بدون باسورد</option></select></div>
+    <div class="field"><label><input type="checkbox" id="hidden"> شبكة مخفية</label></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">ولّد الكود</button>
+      <button class="btn btn-ghost" id="dl" disabled>نزّل PNG</button></div>
+    <div class="note" id="stat"></div>
+  </div>
+  <div class="result" style="display:grid;place-items:center">
+    <img id="prev" alt="" style="display:none;width:min(280px,100%);background:#fff;padding:10px;border-radius:14px">
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الكود بيحتوي صيغة WIFI:T:WPA;S:اسم الشبكة;P:الباسورد;; وكل الموبايلات الحديثة بتفهمها.</p><p>لو الشبكة مفتوحة، اختار «بدون باسورد» ومتكتبش كلمة سر.</p><p>الكود بيتولد في متصفحك، والباسورد مش بيتبعت لأي سيرفر.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الباسورد بيتبعت؟</summary><p>لا، الكود بيتولد محليًا.</p></details><details><summary>بيشتغل على الآيفون؟</summary><p>أيوه من iOS 11.</p></details><details><summary>لو غيّرت الباسورد؟</summary><p>لازم تولّد كود جديد.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/barcode-generator.html"><div class="ico">📊</div><h3><span data-ar="مولّد باركود" data-en="Barcode Generator">مولّد باركود</span></h3><p><span data-ar="اعمل باركود CODE128 أو EAN-13 أو UPC ونزّله صورة." data-en="اعمل باركود لأي منتج أو كود: CODE128 وEAN-13 وUPC وCODE39، وتنزيله صورة PNG. في المتصفح مجانًا.">اعمل باركود CODE128 أو EAN-13 أو UPC ونزّله صورة.</span></p><div class="tag">باركود وQR</div></a><a class="card reveal" href="/t/domain-generator.html"><div class="ico">🌐</div><h3><span data-ar="مولّد أسماء دومين" data-en="Domain Name Generator">مولّد أسماء دومين</span></h3><p><span data-ar="طلع أفكار أسماء دومين من كلماتك، وشوف المتاح منها." data-en="ولّد أفكار أسماء نطاقات من كلماتك مع امتدادات .com و.io و.app وغيرها، وانسخ اللي يعجبك.">طلع أفكار أسماء دومين من كلماتك، وشوف المتاح منها.</span></p><div class="tag">باركود وQR</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/qrcode.js"></script>
+<script>
+
+var prev=document.getElementById('prev'),stat=document.getElementById('stat'),dl=document.getElementById('dl');
+var cur=null;
+function build(){
+  var ssid=document.getElementById('ssid').value, pass=document.getElementById('pass').value,
+      enc=document.getElementById('enc').value, hidden=document.getElementById('hidden').checked;
+  if(!ssid) return '';
+  var s='WIFI:T:'+(enc==='nopass'?'nopass':enc)+';S:'+ssid.replace(/([\\;,:"])/g,'\\$1')+';';
+  if(enc!=='nopass'&&pass) s+='P:'+pass.replace(/([\\;,:"])/g,'\\$1')+';';
+  if(hidden) s+='H:true;';
+  return s+';';
+}
+document.getElementById('go').addEventListener('click',function(){
+  var txt=build();
+  if(!txt){ stat.textContent='اكتب اسم الشبكة.'; return; }
+  if(!window.qrcode){ stat.textContent='المكتبة لسه بتتحمل.'; return; }
+  var qr=qrcode(0,'M'); qr.addData(txt); qr.make();
+  var im=new Image();
+  im.onload=function(){
+    var cv=document.createElement('canvas'); cv.width=512; cv.height=512;
+    var ctx=cv.getContext('2d'); ctx.imageSmoothingEnabled=false;
+    ctx.fillStyle='#fff'; ctx.fillRect(0,0,512,512); ctx.drawImage(im,0,0,512,512);
+    cv.toBlob(function(b){ cur=b; prev.src=URL.createObjectURL(b); prev.style.display='block'; dl.disabled=false; });
+    stat.textContent='تم ✓';
+  };
+  im.src=qr.createDataURL(12,4);
+});
+dl.addEventListener('click',function(){ if(cur) S.download(cur,'sandouq-wifi.png'); });
+
+</script>
+
+</body>
+</html>

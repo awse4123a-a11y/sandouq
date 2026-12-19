@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولّد sitemap.xml للبحث | صندوق</title>
+<meta name="description" content="اعمل ملف sitemap.xml من قائمة روابط موقعك مع تاريخ التحديث والأولوية. جاهز للرفع على جذر الموقع.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/sitemap-generator.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مولّد sitemap.xml للبحث | صندوق">
+<meta property="og:description" content="اعمل ملف sitemap.xml من قائمة روابط موقعك مع تاريخ التحديث والأولوية. جاهز للرفع على جذر الموقع.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/sitemap-generator.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مولّد sitemap — Sitemap Generator", "url": "https://sandouq-taupe.vercel.app/t/sitemap-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل ملف sitemap.xml من قائمة روابط موقعك مع تاريخ التحديث والأولوية. جاهز للرفع على جذر الموقع.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/seo.html">سيو</a> <span>›</span> <span>مولّد sitemap</span></div>
+    <h1><span data-ar="مولّد خريطة الموقع sitemap.xml" data-en="Sitemap Generator">مولّد خريطة الموقع sitemap.xml</span></h1>
+    <p class="lead"><span data-ar="الصق لينكات صفحاتك، وهنطلعلك sitemap.xml صالح لجوجل." data-en="اعمل ملف sitemap.xml من قائمة روابط موقعك مع تاريخ التحديث والأولوية. جاهز للرفع على جذر الموقع.">الصق لينكات صفحاتك، وهنطلعلك sitemap.xml صالح لجوجل.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="urls">اللينكات (لينك في كل سطر)</label>
+      <textarea id="urls" style="min-height:180px;direction:ltr">https://example.com/
+https://example.com/about
+https://example.com/blog</textarea></div>
+    <div class="panel-grid">
+      <div class="field"><label for="freq">معدل التحديث</label>
+        <select id="freq"><option value="daily">يومي</option><option value="weekly" selected>أسبوعي</option><option value="monthly">شهري</option><option value="yearly">سنوي</option></select></div>
+      <div class="field"><label for="prio">الأولوية</label><input type="number" id="prio" value="0.8" step="0.1" min="0" max="1"></div>
+    </div>
+    <div class="field"><label for="lastmod">تاريخ التحديث</label><input type="date" id="lastmod"></div>
+    <div class="btn-row"><button class="btn btn-primary" id="copy">انسخ</button><button class="btn btn-ghost" id="dl">نزّل sitemap.xml</button></div>
+    <div class="note" id="stat"></div>
+  </div>
+  <div class="result"><textarea id="out-text" readonly style="min-height:320px;direction:ltr;font-family:ui-monospace,Menlo,monospace"></textarea></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>sitemap.xml بيساعد محركات البحث تعرف صفحات موقعك وتزحفها أسرع.</p><p>الحد الأقصى في الملف الواحد ٥٠ ألف لينك و٥٠ ميجا — أكتر من كده بيتقسم لملفات.</p><p>كل لينك لازم يكون كامل (بـhttps) ومتاح للزوار.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>لازم كل الصفحات؟</summary><p>المهم منها. الصفحات المكررة أو الضعيفة مش مستحسن تحطها.</p></details><details><summary>أرفعه فين؟</summary><p>جذر الموقع، وبعدين اذكر مكانه في robots.txt.</p></details><details><summary>الأولوية مهمة؟</summary><p>جوجل بتقول إنها بتتجاهلها غالبًا. سيبها 0.8 للصفحات المهمة.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/robots-generator.html"><div class="ico">🤖</div><h3><span data-ar="مولّد robots.txt" data-en="robots.txt Generator">مولّد robots.txt</span></h3><p><span data-ar="اعمل ملف robots.txt بقواعد السماح والمنع وجوجل بوت." data-en="اعمل ملف robots.txt لأي موقع: السماح والمنع لجوجل بوت، وإشارة خريطة الموقع. جاهز للنسخ.">اعمل ملف robots.txt بقواعد السماح والمنع وجوجل بوت.</span></p><div class="tag">سيو</div></a><a class="card reveal" href="/t/serp-preview.html"><div class="ico">👁️</div><h3><span data-ar="معاينة نتيجة جوجل" data-en="Google Result Preview">معاينة نتيجة جوجل</span></h3><p><span data-ar="شوف شكل صفحتك في نتايج جوجل قبل ما تنشر." data-en="اعرف شكل صفحتك في نتايج البحث: طول العنوان والوصف، والمعاينة زي جوجل. بدون تسجيل.">شوف شكل صفحتك في نتايج جوجل قبل ما تنشر.</span></p><div class="tag">سيو</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var out=document.getElementById('out-text');
+document.getElementById('lastmod').value=new Date().toISOString().slice(0,10);
+function build(){
+  var urls=document.getElementById('urls').value.split('\n').map(function(s){return s.trim();}).filter(Boolean);
+  var freq=document.getElementById('freq').value, prio=document.getElementById('prio').value, lm=document.getElementById('lastmod').value;
+  var bad=urls.filter(function(u){ return !/^https?:\/\//.test(u); });
+  var xml=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'];
+  urls.filter(function(u){return /^https?:\/\//.test(u);}).forEach(function(u){
+    xml.push('  <url>');
+    xml.push('    <loc>'+u.replace(/&/g,'&amp;')+'</loc>');
+    if(lm) xml.push('    <lastmod>'+lm+'</lastmod>');
+    xml.push('    <changefreq>'+freq+'</changefreq>');
+    xml.push('    <priority>'+prio+'</priority>');
+    xml.push('  </url>');
+  });
+  xml.push('</urlset>');
+  document.getElementById('stat').textContent = urls.length+' لينك'+(bad.length?' · '+bad.length+' لينك مش كامل (اتشال)':'');
+  return xml.join('\n')+'\n';
+}
+['urls','freq','prio','lastmod'].forEach(function(id){ document.getElementById(id).addEventListener('input',function(){ out.value=build(); }); });
+document.getElementById('copy').addEventListener('click',function(){S.copy(out.value,this);});
+document.getElementById('dl').addEventListener('click',function(){ S.download(new Blob([out.value],{type:'application/xml'}),'sitemap.xml'); });
+out.value=build();
+
+</script>
+
+</body>
+</html>

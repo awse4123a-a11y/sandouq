@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحويل PDF إلى صور JPG PNG — أونلاين | صندوق</title>
+<meta name="description" content="حوّل صفحات PDF إلى صور PNG أو JPG في المتصفح. تحميل منفرد أو ZIP، من غير رفع الملف.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/pdf-to-images.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تحويل PDF إلى صور JPG PNG — أونلاين | صندوق">
+<meta property="og:description" content="حوّل صفحات PDF إلى صور PNG أو JPG في المتصفح. تحميل منفرد أو ZIP، من غير رفع الملف.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/pdf-to-images.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF إلى صور — PDF to Images", "url": "https://sandouq-taupe.vercel.app/t/pdf-to-images.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل صفحات PDF إلى صور PNG أو JPG في المتصفح. تحميل منفرد أو ZIP، من غير رفع الملف.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/pdf.html">PDF</a> <span>›</span> <span>PDF إلى صور</span></div>
+    <h1><span data-ar="تحويل PDF إلى صور" data-en="PDF to Images">تحويل PDF إلى صور</span></h1>
+    <p class="lead"><span data-ar="كل صفحة من الملف بتتحول لصورة، وتنزّلهم واحدة واحدة أو كلهم ZIP." data-en="حوّل صفحات PDF إلى صور PNG أو JPG في المتصفح. تحميل منفرد أو ZIP، من غير رفع الملف.">كل صفحة من الملف بتتحول لصورة، وتنزّلهم واحدة واحدة أو كلهم ZIP.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="file">ملف PDF</label><input type="file" id="file" accept="application/pdf"></div>
+    <div class="field"><label for="pages">الصفحات (اختياري)</label>
+      <input type="text" id="pages" placeholder="مثال: 1-3,5" dir="ltr"></div>
+    <div class="field"><label for="fmt">الصيغة</label>
+      <select id="fmt"><option value="image/png">PNG</option><option value="image/jpeg">JPG</option></select></div>
+    <div class="field"><label for="scale">الدقة</label>
+      <select id="scale"><option value="1">1×</option><option value="1.5" selected>1.5×</option><option value="2">2×</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">حوّل</button>
+      <button class="btn btn-ghost" id="zip" disabled>حمّل الكل ZIP</button></div>
+    <div class="note" id="st"></div>
+  </div>
+  <div><div class="result" id="out"><p class="note">الصور هتظهر هنا.</p></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنرسم كل صفحة على canvas بدقة تختارها، وبعدين بنصدّرها PNG أو JPG.</p><p>الصور بتتنزّل بترتيب الصفحات، ولو عايز كلهم مرة واحدة اضغط ZIP.</p><p>الدقة الأعلى بتدي صور أوضح وحجم أكبر.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>فين بيروح الملف؟</summary><p>مفيش رفع — التحويل كله جوه المتصفح.</p></details><details><summary>فيه حد لعدد الصفحات؟</summary><p>مفيش، بس الملفات الكبيرة محتاجة وقت وذاكرة.</p></details><details><summary>أقدر أحوّل صفحة واحدة؟</summary><p>أيوه، استخدم خانة «الصفحات» واكتب رقم الصفحة.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/pdf-merge.html"><div class="ico">📑</div><h3><span data-ar="دمج ملفات PDF" data-en="Merge PDF">دمج ملفات PDF</span></h3><p><span data-ar="اجمع كذا ملف PDF في ملف واحد بترتيب اختيارك." data-en="اجمع عدة ملفات PDF في ملف واحد أونلاين مجانًا. الدمج بيحصل في المتصفح، وملفاتك مش بتترفع على أي سيرفر.">اجمع كذا ملف PDF في ملف واحد بترتيب اختيارك.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-split.html"><div class="ico">✂️</div><h3><span data-ar="تقسيم PDF" data-en="Split PDF">تقسيم PDF</span></h3><p><span data-ar="افصل صفحات PDF لملفات منفصلة أو نطاقات تختارها." data-en="افصل ملف PDF إلى صفحات منفصلة أو نطاقات مختارة. كل حاجة بتحصل في المتصفح من غير رفع.">افصل صفحات PDF لملفات منفصلة أو نطاقات تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-compress.html"><div class="ico">🗜️</div><h3><span data-ar="ضغط PDF" data-en="Compress PDF">ضغط PDF</span></h3><p><span data-ar="صغّر حجم PDF بتحويل صفحاته لصور بجودة تختارها." data-en="اضغط ملف PDF كبير في المتصفح: تحويل الصفحات لصور بجودة أقل وإعادة بناء الملف. من غير رفع.">صغّر حجم PDF بتحويل صفحاته لصور بجودة تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-rotate.html"><div class="ico">🔄</div><h3><span data-ar="لف صفحات PDF" data-en="Rotate PDF">لف صفحات PDF</span></h3><p><span data-ar="لف صفحات PDF ٩٠ أو ١٨٠ أو ٢٧٠ درجة." data-en="دوّر صفحات أي PDF بزاوية ٩٠ أو ١٨٠ أو ٢٧٠ درجة، لكل الصفحات أو صفحات محددة. في المتصفح من غير رفع.">لف صفحات PDF ٩٠ أو ١٨٠ أو ٢٧٠ درجة.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-delete-pages.html"><div class="ico">🗑️</div><h3><span data-ar="شيل صفحات من PDF" data-en="Delete PDF Pages">شيل صفحات من PDF</span></h3><p><span data-ar="احذف صفحات معينة من ملف PDF وسيب الباقي." data-en="احذف أي صفحات من ملف PDF في المتصفح: اكتب أرقام الصفحات أو نطاقات. من غير رفع.">احذف صفحات معينة من ملف PDF وسيب الباقي.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-watermark.html"><div class="ico">💧</div><h3><span data-ar="علامة مائية على PDF" data-en="PDF Watermark">علامة مائية على PDF</span></h3><p><span data-ar="حط نص مائي على كل صفحات PDF (اسمك أو «مسودة»)." data-en="ضيف علامة مائية نصية على صفحات PDF: الاسم أو «مسودة» أو أي نص، بشفافية وزاوية تختارها. في المتصفح.">حط نص مائي على كل صفحات PDF (اسمك أو «مسودة»).</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-reorder.html"><div class="ico">🔀</div><h3><span data-ar="ترتيب صفحات PDF" data-en="Reorder PDF Pages">ترتيب صفحات PDF</span></h3><p><span data-ar="اسحب الصفحات ورتّبها زي ما تحب ونزّل الملف تاني." data-en="رتّب صفحات أي PDF بالسحب أو بأسهم الترتيب، ونزّل الملف بالترتيب الجديد. كله في المتصفح بدون رفع.">اسحب الصفحات ورتّبها زي ما تحب ونزّل الملف تاني.</span></p><div class="tag">PDF</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/pdf.min.js"></script>
+<script>
+
+var fileEl=document.getElementById('file'),pagesEl=document.getElementById('pages'),fmtEl=document.getElementById('fmt'),
+    scaleEl=document.getElementById('scale'),go=document.getElementById('go'),zipBtn=document.getElementById('zip'),
+    out=document.getElementById('out'),st=document.getElementById('st');
+var results=[];
+if(window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc='/assets/vendor/pdf.worker.min.js';
+function pick(total,spec){
+  spec=(spec||'').trim(); if(!spec){var a=[];for(var i=1;i<=total;i++)a.push(i);return a;}
+  var out=[]; spec.split(',').forEach(function(p){p=p.trim();
+    var m=p.match(/^(\d+)\s*-\s*(\d+)$/);
+    if(m){for(var i=+m[1];i<=Math.min(total,+m[2]);i++)out.push(i);}
+    else if(/^\d+$/.test(p)&&+p<=total) out.push(+p);});
+  return out;
+}
+go.addEventListener('click',async function(){
+  if(!fileEl.files.length){st.textContent='اختار ملف الأول.';return;}
+  if(!window.pdfjsLib){st.textContent='المكتبة لسه بتتحمّل.';return;}
+  go.disabled=true; zipBtn.disabled=true; results=[]; out.innerHTML=''; st.textContent='جاري التحويل…';
+  try{
+    var pdf=await pdfjsLib.getDocument({data:await fileEl.files[0].arrayBuffer()}).promise;
+    var list=pick(pdf.numPages,pagesEl.value), ext=fmtEl.value==='image/png'?'png':'jpg';
+    var html='<div class="thumbs">';
+    for(var k=0;k<list.length;k++){
+      var page=await pdf.getPage(list[k]);
+      var vp=page.getViewport({scale:parseFloat(scaleEl.value)});
+      var cv=document.createElement('canvas'); cv.width=Math.round(vp.width); cv.height=Math.round(vp.height);
+      var ctx=cv.getContext('2d'); ctx.fillStyle='#fff'; ctx.fillRect(0,0,cv.width,cv.height);
+      await page.render({canvasContext:ctx,viewport:vp}).promise;
+      var blob=await new Promise(function(r){cv.toBlob(r,fmtEl.value,0.92);});
+      var name='sandouq-p'+list[k]+'.'+ext;
+      results.push({name:name,blob:blob});
+      var url=URL.createObjectURL(blob);
+      html+='<div class="thumb"><img src="'+url+'" alt=""><div class="meta"><b>صفحة '+list[k]+'</b>'+cv.width+'×'+cv.height+'<br><a href="'+url+'" download="'+name+'">تنزيل</a></div></div>';
+      st.textContent='صفحة '+list[k]+'…';
+    }
+    html+='</div>';
+    out.innerHTML='<div class="stat"><span>عدد الصور</span><b>'+results.length+'</b></div>'+html;
+    zipBtn.disabled=false; st.textContent='تم ✓';
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message; }
+  go.disabled=false;
+});
+zipBtn.addEventListener('click',function(){
+  if(!results.length) return;
+  S.zip(results).then(function(z){S.download(z,'sandouq-pdf-images.zip');});
+});
+
+</script>
+
+</body>
+</html>

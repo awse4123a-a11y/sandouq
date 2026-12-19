@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دمج ملفات صوت أونلاين | صندوق</title>
+<meta name="description" content="ادمج عدة ملفات صوت في ملف واحد في المتصفح، بترتيب تختاره. بدون رفع وبدون تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/audio-merge.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="دمج ملفات صوت أونلاين | صندوق">
+<meta property="og:description" content="ادمج عدة ملفات صوت في ملف واحد في المتصفح، بترتيب تختاره. بدون رفع وبدون تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/audio-merge.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "دمج ملفات صوت — Merge Audio Files", "url": "https://sandouq-taupe.vercel.app/t/audio-merge.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "ادمج عدة ملفات صوت في ملف واحد في المتصفح، بترتيب تختاره. بدون رفع وبدون تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/audio.html">صوت</a> <span>›</span> <span>دمج ملفات صوت</span></div>
+    <h1><span data-ar="دمج ملفات صوت" data-en="Merge Audio Files">دمج ملفات صوت</span></h1>
+    <p class="lead"><span data-ar="اختار ملفين صوت أو أكتر، ودمجهم في ملف واحد." data-en="ادمج عدة ملفات صوت في ملف واحد في المتصفح، بترتيب تختاره. بدون رفع وبدون تسجيل.">اختار ملفين صوت أو أكتر، ودمجهم في ملف واحد.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="files">اختار الملفات (بالترتيب)</label><input type="file" id="files" accept="audio/*" multiple></div>
+    <div class="field"><label for="fmt">الصيغة</label>
+      <select id="fmt"><option value="wav">WAV (بدون فقد جودة)</option><option value="mp3">MP3</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go" disabled>ادمج</button></div>
+    <div class="note" id="st">اختار ملفين على الأقل.</div>
+  </div>
+  <div class="result"><div id="info" class="note">النتيجة هتظهر هنا.</div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الملفات بتتفك ترميز وتتجمّع ورا بعض بنفس معدل العينات، وبعدها بتتصدّر WAV أو MP3.</p><p>لو الملفات بمعدلات عينات مختلفة، بتتحول لمعدل أول ملف تلقائيًا.</p><p>الترتيب هو ترتيب اختيارك للملفات.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>كام ملف؟</summary><p>من ٢ لحد ١٠ ملفات في المرة.</p></details><details><summary>بيحافظ على الجودة؟</summary><p>WAV بيحافظ على الجودة زي ما هي، MP3 بيعيد الترميز.</p></details><details><summary>ينفع أنماط مختلفة؟</summary><p>أيوه، المهم إن المتصفح يقدر يقرا الملف.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/audio-trim.html"><div class="ico">🎧</div><h3><span data-ar="قص الصوت" data-en="Trim Audio">قص الصوت</span></h3><p><span data-ar="اقصص أي جزء من ملف صوتي ونزّله WAV." data-en="اقصص أي ملف صوتي من غير برامج: حدد البداية والنهاية ونزّل WAV. كل الحساب في المتصفح من غير رفع.">اقصص أي جزء من ملف صوتي ونزّله WAV.</span></p><div class="tag">صوت</div></a><a class="card reveal" href="/t/video-to-audio.html"><div class="ico">🎬</div><h3><span data-ar="سحب الصوت من فيديو" data-en="Video to Audio">سحب الصوت من فيديو</span></h3><p><span data-ar="طلّع الصوت من فيديو MP4 أو WebM ونزّله WAV." data-en="استخرج الصوت من أي فيديو MP4 أو WebM في المتصفح ونزّله WAV. من غير رفع ولا تسجيل.">طلّع الصوت من فيديو MP4 أو WebM ونزّله WAV.</span></p><div class="tag">صوت</div></a><a class="card reveal" href="/t/audio-convert.html"><div class="ico">🎵</div><h3><span data-ar="تحويل صيغ الصوت" data-en="Audio Format Converter">تحويل صيغ الصوت</span></h3><p><span data-ar="حوّل بين MP3 وWAV وOGG جوه المتصفح." data-en="حوّل ملفات الصوت بين MP3 وWAV وOGG في المتصفح. الملف مش بيترفع على أي سيرفر، والنتيجة تنزيل مباشر.">حوّل بين MP3 وWAV وOGG جوه المتصفح.</span></p><div class="tag">صوت</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/lame.min.js"></script>
+<script>
+
+function toWav(buf){
+  var ch=buf.numberOfChannels, len=buf.length*ch*2+44;
+  var ab=new ArrayBuffer(len), v=new DataView(ab);
+  function str(o,s){for(var i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i));}
+  str(0,'RIFF'); v.setUint32(4,len-8,true); str(8,'WAVE'); str(12,'fmt ');
+  v.setUint32(16,16,true); v.setUint16(20,1,true); v.setUint16(22,ch,true);
+  v.setUint32(24,buf.sampleRate,true); v.setUint32(28,buf.sampleRate*ch*2,true);
+  v.setUint16(32,ch*2,true); v.setUint16(34,16,true); str(36,'data');
+  v.setUint32(40,buf.length*ch*2,true);
+  var d=[],o=44,c2,i;
+  for(c2=0;c2<ch;c2++) d.push(buf.getChannelData(c2));
+  for(i=0;i<buf.length;i++) for(c2=0;c2<ch;c2++){
+    var s=Math.max(-1,Math.min(1,d[c2][i]));
+    v.setInt16(o,s<0?s*0x8000:s*0x7FFF,true); o+=2;
+  }
+  return new Blob([ab],{type:'audio/wav'});
+}
+function toMp3(buf,kbps){
+  var ch=buf.numberOfChannels===2?2:1;
+  var enc=new lamejs.Mp3Encoder(ch,buf.sampleRate,kbps||128);
+  function i16(f32){ var a=new Int16Array(f32.length); for(var i=0;i<f32.length;i++){ var s=Math.max(-1,Math.min(1,f32[i])); a[i]=s<0?s*0x8000:s*0x7FFF; } return a; }
+  var L=i16(buf.getChannelData(0)), R=ch===2?i16(buf.getChannelData(1)):null;
+  var out=[], step=1152;
+  for(var i=0;i<L.length;i+=step){
+    var l=L.subarray(i,i+step), r=R?R.subarray(i,i+step):null;
+    var b=ch===2?enc.encodeBuffer(l,r):enc.encodeBuffer(l);
+    if(b.length) out.push(new Uint8Array(b));
+  }
+  var end=enc.flush(); if(end.length) out.push(new Uint8Array(end));
+  return new Blob(out,{type:'audio/mpeg'});
+}
+
+var fileEl=document.getElementById('files'),go=document.getElementById('go'),st=document.getElementById('st'),info=document.getElementById('info');
+fileEl.addEventListener('change',function(){
+  var n=fileEl.files.length;
+  st.textContent=n+' ملف'+(n>1?' — جاهز للدمج':' — اختار ملفين على الأقل');
+  go.disabled=n<2;
+});
+go.addEventListener('click',async function(){
+  var fs=Array.prototype.slice.call(fileEl.files,0,10);
+  if(fs.length<2) return;
+  var fmt=document.getElementById('fmt').value;
+  go.disabled=true; st.textContent='جاري الدمج… يتيمه شوية.';
+  try{
+    var ctx=new (window.AudioContext||window.webkitAudioContext)();
+    var bufs=[];
+    for(var i=0;i<fs.length;i++){ bufs.push(await ctx.decodeAudioData(await fs[i].arrayBuffer())); }
+    var rate=bufs[0].sampleRate, ch=1, total=0;
+    bufs.forEach(function(b){ if(b.numberOfChannels>ch) ch=b.numberOfChannels; total+=b.length; });
+    var out=ctx.createBuffer(ch, total, rate);
+    var off=0;
+    for(var k=0;k<bufs.length;k++){
+      var b=bufs[k];
+      for(var c=0;c<ch;c++){
+        var src=b.getChannelData(Math.min(c,b.numberOfChannels-1));
+        out.getChannelData(c).set(src,off);
+      }
+      off+=b.length;
+    }
+    var blob = fmt==='wav' ? toWav(out) : toMp3(out,192);
+    var url=URL.createObjectURL(blob);
+    info.innerHTML='<div class="stat"><span>عدد الملفات</span><b>'+bufs.length+'</b></div>'+
+      '<div class="stat"><span>المدة الكلية</span><b>'+out.duration.toFixed(1)+' ثانية</b></div>'+
+      '<div class="stat"><span>الحجم</span><b>'+S.fmtBytes(blob.size)+'</b></div>'+
+      '<div class="btn-row" style="margin-top:12px"><a class="btn btn-primary" href="'+url+'" download="sandouq-merged.'+fmt+'">نزّل الملف</a></div>';
+    st.textContent='تم ✓';
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message; }
+  go.disabled=false;
+});
+
+</script>
+
+</body>
+</html>

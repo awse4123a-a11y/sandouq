@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة العمر بالسنين والشهور والأيام | صندوق</title>
+<meta name="description" content="احسب عمرك بالتفصيل من تاريخ الميلاد: سنين وشهور وأيام، عدد الأيام اللي عشتها، والعد التنازلي لعيد ميلادك.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/age.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="حاسبة العمر بالسنين والشهور والأيام | صندوق">
+<meta property="og:description" content="احسب عمرك بالتفصيل من تاريخ الميلاد: سنين وشهور وأيام، عدد الأيام اللي عشتها، والعد التنازلي لعيد ميلادك.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/age.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة العمر — Age Calculator", "url": "https://sandouq-taupe.vercel.app/t/age.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "احسب عمرك بالتفصيل من تاريخ الميلاد: سنين وشهور وأيام، عدد الأيام اللي عشتها، والعد التنازلي لعيد ميلادك.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/dates.html">تواريخ ووقت</a> <span>›</span> <span>حاسبة العمر</span></div>
+    <h1><span data-ar="حاسبة العمر بالتفصيل" data-en="Age Calculator">حاسبة العمر بالتفصيل</span></h1>
+    <p class="lead"><span data-ar="اكتب تاريخ ميلادك، وهنقولك عمرك بالظبط، وإيه يوم الأسبوع اللي اتولدت فيه، وفاضل قد إيه لعيد ميلادك." data-en="احسب عمرك بالتفصيل من تاريخ الميلاد: سنين وشهور وأيام، عدد الأيام اللي عشتها، والعد التنازلي لعيد ميلادك.">اكتب تاريخ ميلادك، وهنقولك عمرك بالظبط، وإيه يوم الأسبوع اللي اتولدت فيه، وفاضل قد إيه لعيد ميلادك.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="bd">تاريخ الميلاد</label><input type="date" id="bd"></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">احسب عمري</button>
+      <button class="btn btn-ghost" id="today">النهارده</button></div>
+    <p class="note">الحساب على تاريخ جهازك: <span id="nowLbl"></span></p>
+  </div>
+  <div class="result" id="out"><p class="note">النتيجة هتظهر هنا.</p></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الحساب بيقارن تاريخ ميلادك بتاريخ النهارده في تقويم ميلادي، وبيحسب السنين والشهور والأيام بالصح.</p><p>لو عيد ميلادك النهارده بيقولك «كل سنة وأنت طيب»، ولو فات بيحسب اللي جاي.</p><p>كل الحساب بيتم في متصفحك، وتاريخ ميلادك مش بيتبعت لأي مكان.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>التقويم ميلادي ولا هجري؟</summary><p>ميلادي. التاريخ الهجري له حاسبة لوحده في الموقع.</p></details><details><summary>ليه النتيجة بتختلف يوم؟</summary><p>لأن الحساب على تاريخ جهازك. لو جهازك على تاريخ غلط، النتيجة هتكون غلط.</p></details><details><summary>بيحفظ تاريخ ميلادي؟</summary><p>لا. الصفحة مش بتخزن حاجة، ولو عملت تحديث بيرجع فاضي.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/date-diff.html"><div class="ico">📅</div><h3><span data-ar="حاسبة التواريخ" data-en="Date Difference">حاسبة التواريخ</span></h3><p><span data-ar="الفرق بين تاريخين بالأيام والشهور، وزوّد أو اطرح أيام من تاريخ." data-en="احسب الفرق بين تاريخين بالأيام والأسابيع والشهور، وزوّد أو اطرح أيام من أي تاريخ بسهولة.">الفرق بين تاريخين بالأيام والشهور، وزوّد أو اطرح أيام من تاريخ.</span></p><div class="tag">تواريخ ووقت</div></a><a class="card reveal" href="/t/hijri-date.html"><div class="ico">📅</div><h3><span data-ar="التاريخ الهجري" data-en="Hijri Date">التاريخ الهجري</span></h3><p><span data-ar="حوّل تاريخ ميلادي لهجري (أم القرى)." data-en="Convert a Gregorian date to Hijri (Umm al-Qura).">حوّل تاريخ ميلادي لهجري (أم القرى).</span></p><div class="tag">تواريخ ووقت</div></a><a class="card reveal" href="/t/week-number.html"><div class="ico">📅</div><h3><span data-ar="رقم الأسبوع" data-en="Week Number">رقم الأسبوع</span></h3><p><span data-ar="رقم الأسبوع في السنة ويوم الأسبوع." data-en="ISO week number and weekday.">رقم الأسبوع في السنة ويوم الأسبوع.</span></p><div class="tag">تواريخ ووقت</div></a><a class="card reveal" href="/t/timestamp-convert.html"><div class="ico">📅</div><h3><span data-ar="تحويل التايم ستامب" data-en="Timestamp Converter">تحويل التايم ستامب</span></h3><p><span data-ar="حوّل Unix timestamp لتاريخ والعكس." data-en="Convert a Unix timestamp to a date.">حوّل Unix timestamp لتاريخ والعكس.</span></p><div class="tag">تواريخ ووقت</div></a><a class="card reveal" href="/t/leap-year.html"><div class="ico">📅</div><h3><span data-ar="سنة كبيسة؟" data-en="Leap Year Check">سنة كبيسة؟</span></h3><p><span data-ar="اعرف لو السنة كبيسة وعدد أيام فبراير." data-en="Check if a year is a leap year.">اعرف لو السنة كبيسة وعدد أيام فبراير.</span></p><div class="tag">تواريخ ووقت</div></a><a class="card reveal" href="/t/days-until.html"><div class="ico">📅</div><h3><span data-ar="فاضل كام يوم" data-en="Days Until">فاضل كام يوم</span></h3><p><span data-ar="كم يوم فاضل على تاريخ معيّن." data-en="How many days until a date.">كم يوم فاضل على تاريخ معيّن.</span></p><div class="tag">تواريخ ووقت</div></a><a class="card reveal" href="/t/business-days.html"><div class="ico">📅</div><h3><span data-ar="أيام العمل" data-en="Business Days">أيام العمل</span></h3><p><span data-ar="عدد أيام العمل بين تاريخين (بدون الجمعة والسبت)." data-en="Working days between two dates (Fri/Sat weekend).">عدد أيام العمل بين تاريخين (بدون الجمعة والسبت).</span></p><div class="tag">تواريخ ووقت</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var bd=document.getElementById('bd'), out=document.getElementById('out');
+var days=['الأحد','الاتنين','التلات','الأربع','الخميس','الجمعة','السبت'];
+var months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+document.getElementById('nowLbl').textContent=new Date().toLocaleDateString('ar-EG');
+document.getElementById('today').addEventListener('click',function(){
+  var d=new Date(); bd.value=d.toISOString().slice(0,10); calc();
+});
+function calc(){
+  if(!bd.value){out.innerHTML='<p class="note">اختار تاريخ الميلاد الأول.</p>';return;}
+  var b=new Date(bd.value+'T00:00:00');
+  var now=new Date(); now.setHours(0,0,0,0);
+  if(b>now){out.innerHTML='<p class="warn">التاريخ في المستقبل.</p>';return;}
+  var y=now.getFullYear()-b.getFullYear();
+  var m=now.getMonth()-b.getMonth();
+  var d=now.getDate()-b.getDate();
+  if(d<0){m--;var pm=new Date(now.getFullYear(),now.getMonth(),0).getDate();d+=pm;}
+  if(m<0){y--;m+=12;}
+  var daysTotal=Math.round((now-b)/86400000);
+  var next=new Date(now.getFullYear(),b.getMonth(),b.getDate());
+  if(next<now) next=new Date(now.getFullYear()+1,b.getMonth(),b.getDate());
+  var toNext=Math.round((next-now)/86400000);
+  var turning=next.getFullYear()-b.getFullYear();
+  out.innerHTML=
+    '<div class="big-num">'+y+' سنة</div>'+
+    '<div class="stat"><span>وكمان</span><b>'+m+' شهر و '+d+' يوم</b></div>'+
+    '<div class="stat"><span>عدد الأيام اللي عشتها</span><b>'+daysTotal.toLocaleString('en-US')+'</b></div>'+
+    '<div class="stat"><span>عدد الأسابيع</span><b>'+Math.floor(daysTotal/7).toLocaleString('en-US')+'</b></div>'+
+    '<div class="stat"><span>اتولدت يوم</span><b>'+days[b.getDay()]+' '+b.getDate()+' '+months[b.getMonth()]+' '+b.getFullYear()+'</b></div>'+
+    '<div class="stat"><span>عيد ميلادك الجاي</span><b>'+(toNext===0?'النهارده 🎉':toNext+' يوم')+'</b></div>'+
+    (toNext===0?'<p class="ok">كل سنة وأنت طيب!</p>':'<p class="note">هتكمّل '+turning+' سنة يوم '+next.getDate()+' '+months[next.getMonth()]+'.</p>');
+}
+bd.addEventListener('change',calc);
+
+</script>
+
+</body>
+</html>

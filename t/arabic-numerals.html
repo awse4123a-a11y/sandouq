@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحويل الأرقام العربية إلى إنجليزية والعكس | صندوق</title>
+<meta name="description" content="حوّل الأرقام بين الصيغة العربية (٠١٢٣) والإنجليزية (0123) في أي نص، بضغطة واحدة.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/arabic-numerals.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="تحويل الأرقام العربية إلى إنجليزية والعكس | صندوق">
+<meta property="og:description" content="حوّل الأرقام بين الصيغة العربية (٠١٢٣) والإنجليزية (0123) في أي نص، بضغطة واحدة.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/arabic-numerals.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "أرقام عربية وهندية — Arabic Numerals", "url": "https://sandouq-taupe.vercel.app/t/arabic-numerals.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "حوّل الأرقام بين الصيغة العربية (٠١٢٣) والإنجليزية (0123) في أي نص، بضغطة واحدة.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/text.html">نصوص</a> <span>›</span> <span>أرقام عربية وهندية</span></div>
+    <h1><span data-ar="تحويل الأرقام العربية والهندية" data-en="Arabic Numerals">تحويل الأرقام العربية والهندية</span></h1>
+    <p class="lead"><span data-ar="حوّل ١٢٣٤٥ إلى 12345 والعكس، في أي نص." data-en="حوّل الأرقام بين الصيغة العربية (٠١٢٣) والإنجليزية (0123) في أي نص، بضغطة واحدة.">حوّل ١٢٣٤٥ إلى 12345 والعكس، في أي نص.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="field"><label for="in">النص أو الأرقام</label>
+  <textarea id="in">المجموع ١٢٣٤٥ جنيه والتاريخ ٢٠٢٦/١٢/١٩</textarea></div>
+<div class="btn-row">
+  <button class="btn btn-primary" id="toEn">عربي ← إنجليزي</button>
+  <button class="btn btn-ghost" id="toAr">إنجليزي ← عربي</button>
+  <button class="btn btn-ghost" id="copy">انسخ</button>
+</div>
+<div class="result" style="margin-top:14px"><textarea id="out-text" readonly style="min-height:110px"></textarea></div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الأرقام العربية-الهندية (٠١٢٣٤٥٦٧٨٩) والإنجليزية (0123456789) ليهم نفس القيم، والفرق في شكل الرمز بس.</p><p>بنبدّل كل رقم باللي يقابله في النص كله، والحروف والرموز بتفضل زي ما هي.</p><p>مفيد لما تنقل أرقام من ملف عربي لبرنامج بيقرا الإنجليزي بس.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>ليه في ناس بتسميها هندية؟</summary><p>لأنها وصلت للعرب من الهند. في مصر بنسميها أرقام عربية.</p></details><details><summary>بيأثر على الحساب؟</summary><p>لا، القيمة واحدة — ٥ و5 نفس الرقم.</p></details><details><summary>بيشتغل مع الفواصل؟</summary><p>أيوه، الفاصلة العشرية والآلاف بتفضل زي ما هي.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/word-counter.html"><div class="ico">🔢</div><h3><span data-ar="عداد الكلمات والحروف" data-en="Word &amp; Character Counter">عداد الكلمات والحروف</span></h3><p><span data-ar="عدد الكلمات والحروف وزمن القراءة، وحدود تويتر وانستجرام." data-en="احسب عدد الكلمات والحروف والأسطر وزمن القراءة لأي نص، مع حدود تويتر وانستجرام. مجاني وبدون تسجيل.">عدد الكلمات والحروف وزمن القراءة، وحدود تويتر وانستجرام.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/tashkeel.html"><div class="ico">✂️</div><h3><span data-ar="إزالة التشكيل" data-en="Remove Arabic Diacritics">إزالة التشكيل</span></h3><p><span data-ar="شيل التشكيل والتطويل من النص العربي، وحوّل الأرقام بضغطة." data-en="أداة مجانية لإزالة التشكيل (الفتحة والضمة والكسرة والسكون) والتطويل من النص العربي، وتحويل الأرقام.">شيل التشكيل والتطويل من النص العربي، وحوّل الأرقام بضغطة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/fancy-text.html"><div class="ico">✨</div><h3><span data-ar="زخرفة النص" data-en="Fancy Text">زخرفة النص</span></h3><p><span data-ar="نص مزخرف جاهز للبايو والبوستات، بالعربي والإنجليزي." data-en="زوّق نصك بأشكال ورموز جاهزة للبايو والبوستات. يعمل في المتصفح، ومجاني بدون تسجيل.">نص مزخرف جاهز للبايو والبوستات، بالعربي والإنجليزي.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/upper-case.html"><div class="ico">📝</div><h3><span data-ar="تحويل لأحرف كبيرة" data-en="Uppercase">تحويل لأحرف كبيرة</span></h3><p><span data-ar="حوّل كل حروف النص لأحرف كبيرة." data-en="Turn every letter into uppercase.">حوّل كل حروف النص لأحرف كبيرة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/lower-case.html"><div class="ico">📝</div><h3><span data-ar="تحويل لأحرف صغيرة" data-en="Lowercase">تحويل لأحرف صغيرة</span></h3><p><span data-ar="حوّل كل حروف النص لأحرف صغيرة." data-en="Turn every letter into lowercase.">حوّل كل حروف النص لأحرف صغيرة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/title-case.html"><div class="ico">📝</div><h3><span data-ar="كل كلمة بحرف كبير" data-en="Title Case">كل كلمة بحرف كبير</span></h3><p><span data-ar="خلّي أول حرف من كل كلمة كبير." data-en="Capitalize the first letter of every word.">خلّي أول حرف من كل كلمة كبير.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/sentence-case.html"><div class="ico">📝</div><h3><span data-ar="أول حرف كبير" data-en="Sentence Case">أول حرف كبير</span></h3><p><span data-ar="خلّي أول حرف في كل جملة كبير." data-en="Capitalize the first letter of each sentence.">خلّي أول حرف في كل جملة كبير.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/alternating-case.html"><div class="ico">📝</div><h3><span data-ar="أحرف متبادلة" data-en="Alternating Case">أحرف متبادلة</span></h3><p><span data-ar="بدّل بين الكبير والصغير حرف بحرف." data-en="Alternate upper and lower case letters.">بدّل بين الكبير والصغير حرف بحرف.</span></p><div class="tag">نصوص</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var input=document.getElementById('in'),out=document.getElementById('out-text');
+var AR='٠١٢٣٤٥٦٧٨٩';
+function toEn(s){ return s.replace(/[٠-٩]/g,function(c){ return String(AR.indexOf(c)); }).replace(/[۰-۹]/g,function(c){ return String(c.charCodeAt(0)-0x06F0); }); }
+function toAr(s){ return s.replace(/[0-9]/g,function(c){ return AR[+c]; }); }
+document.getElementById('toEn').addEventListener('click',function(){ out.value=toEn(input.value); });
+document.getElementById('toAr').addEventListener('click',function(){ out.value=toAr(input.value); });
+document.getElementById('copy').addEventListener('click',function(){S.copy(out.value,this);});
+out.value=toEn(input.value);
+
+</script>
+
+</body>
+</html>

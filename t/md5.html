@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حساب MD5 أونلاين — للنصوص والملفات | صندوق</title>
+<meta name="description" content="احسب بصمة MD5 لأي نص في المتصفح. نفس القيمة اللي بتطلعها أي أداة MD5 تانية.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/md5.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="حساب MD5 أونلاين — للنصوص والملفات | صندوق">
+<meta property="og:description" content="احسب بصمة MD5 لأي نص في المتصفح. نفس القيمة اللي بتطلعها أي أداة MD5 تانية.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/md5.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "هاش MD5 — MD5 Hash", "url": "https://sandouq-taupe.vercel.app/t/md5.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "احسب بصمة MD5 لأي نص في المتصفح. نفس القيمة اللي بتطلعها أي أداة MD5 تانية.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/security.html">أمان</a> <span>›</span> <span>هاش MD5</span></div>
+    <h1><span data-ar="حاسبة MD5" data-en="MD5 Hash">حاسبة MD5</span></h1>
+    <p class="lead"><span data-ar="اكتب النص وهتلاقي بصمة MD5 بتاعته (٣٢ حرف hex)." data-en="احسب بصمة MD5 لأي نص في المتصفح. نفس القيمة اللي بتطلعها أي أداة MD5 تانية.">اكتب النص وهتلاقي بصمة MD5 بتاعته (٣٢ حرف hex).</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div class="field"><label for="in">النص</label><textarea id="in">صندوق</textarea></div>
+  <div class="field"><label for="out-text">بصمة MD5</label>
+    <textarea id="out-text" readonly style="direction:ltr;font-family:ui-monospace,Menlo,monospace"></textarea></div>
+</div>
+<div class="btn-row"><button class="btn btn-primary" id="copy">انسخ</button></div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>MD5 بياخد النص ويطلع منه ١٢٨ بت (٣٢ حرف hex) بطريقة ثابتة.</p><p>الحساب بيتم بجافاسكريبت في المتصفح، وبنختبره على قيم معروفة عشان نتأكد إنه صح.</p><p>MD5 مش آمن للتشفير — بيستخدم للتحقق السريع مش لحماية كلمات السر.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>MD5 آمن؟</summary><p>لأ. اتكسر من زمان. استخدمه للتحقق من سلامة الملفات مش لحماية بيانات.</p></details><details><summary>بيشتغل مع العربي؟</summary><p>أيوه، النص بيتحوّل UTF-8 الأول.</p></details><details><summary>النص بيتبعت؟</summary><p>لا.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/password-strength.html"><div class="ico">🛡️</div><h3><span data-ar="فحص قوة كلمة السر" data-en="Password Strength">فحص قوة كلمة السر</span></h3><p><span data-ar="اعرف كلمة سرك قوية ولا سهلة التخمين، ومن غير ما تتبعت." data-en="اختبر قوة كلمة السر: الطول والتنوع ووقت التخمين التقديري ونصايح للتحسين. الفحص في المتصفح بدون إرسال.">اعرف كلمة سرك قوية ولا سهلة التخمين، ومن غير ما تتبعت.</span></p><div class="tag">أمان</div></a><a class="card reveal" href="/t/jwt-decode.html"><div class="ico">🔓</div><h3><span data-ar="فك JWT" data-en="JWT Decoder">فك JWT</span></h3><p><span data-ar="اعرض محتوى توكن JWT وتاريخ انتهاءه من غير ما تبعته لأي سيرفر." data-en="فك توكن JWT في المتصفح: الهيدر والحمولة وتاريخ الانتهاء. التوكن مش بيتبعت لأي سيرفر.">اعرض محتوى توكن JWT وتاريخ انتهاءه من غير ما تبعته لأي سيرفر.</span></p><div class="tag">أمان</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+function md5(str){
+  var bytes=new TextEncoder().encode(str);
+  var n=bytes.length, words=[];
+  for(var i=0;i<n;i++) words[i>>2]=(words[i>>2]||0)|(bytes[i]<<((i%4)*8));
+  words[n>>2]=(words[n>>2]||0)|(0x80<<((n%4)*8));
+  var len=n*8;
+  var total=(((n+8)>>6)+1)*16;
+  while(words.length<total) words.push(0);
+  words[total-2]=len&0xFFFFFFFF; words[total-1]=Math.floor(len/0x20000000);
+  var a0=0x67452301,b0=0xefcdab89,c0=0x98badcfe,d0=0x10325476;
+  var S=[7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,
+         4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
+  var K=[]; for(var i=0;i<64;i++) K[i]=Math.floor(Math.abs(Math.sin(i+1))*4294967296);
+  for(var off=0;off<words.length;off+=16){
+    var A=a0,B=b0,C=c0,D=d0;
+    for(var i=0;i<64;i++){
+      var F,g;
+      if(i<16){F=(B&C)|(~B&D);g=i;}
+      else if(i<32){F=(D&B)|(~D&C);g=(5*i+1)%16;}
+      else if(i<48){F=B^C^D;g=(3*i+5)%16;}
+      else {F=C^(B|~D);g=(7*i)%16;}
+      F=(F+A+K[i]+(words[off+g]||0))|0;
+      A=D; D=C; C=B;
+      B=(B+((F<<S[i])|(F>>>(32-S[i]))))|0;
+    }
+    a0=(a0+A)|0; b0=(b0+B)|0; c0=(c0+C)|0; d0=(d0+D)|0;
+  }
+  function hex(x){ var s=''; for(var i=0;i<4;i++){ s+=((x>>(i*8))&0xFF).toString(16).padStart(2,'0'); } return s; }
+  return hex(a0)+hex(b0)+hex(c0)+hex(d0);
+}
+var input=document.getElementById('in'),out=document.getElementById('out-text');
+function run(){ out.value=md5(input.value); }
+input.addEventListener('input',run);
+document.getElementById('copy').addEventListener('click',function(){S.copy(out.value,this);});
+run();
+
+</script>
+
+</body>
+</html>

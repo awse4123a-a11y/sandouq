@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ترتيب صفحات PDF — سحب وإفلات | صندوق</title>
+<meta name="description" content="رتّب صفحات أي PDF بالسحب أو بأسهم الترتيب، ونزّل الملف بالترتيب الجديد. كله في المتصفح بدون رفع.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/pdf-reorder.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="ترتيب صفحات PDF — سحب وإفلات | صندوق">
+<meta property="og:description" content="رتّب صفحات أي PDF بالسحب أو بأسهم الترتيب، ونزّل الملف بالترتيب الجديد. كله في المتصفح بدون رفع.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/pdf-reorder.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ترتيب صفحات PDF — Reorder PDF Pages", "url": "https://sandouq-taupe.vercel.app/t/pdf-reorder.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "رتّب صفحات أي PDF بالسحب أو بأسهم الترتيب، ونزّل الملف بالترتيب الجديد. كله في المتصفح بدون رفع.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/pdf.html">PDF</a> <span>›</span> <span>ترتيب صفحات PDF</span></div>
+    <h1><span data-ar="ترتيب صفحات PDF" data-en="Reorder PDF Pages">ترتيب صفحات PDF</span></h1>
+    <p class="lead"><span data-ar="ارفع PDF، رتّب الصفحات بالسحب أو بالأسهم، ونزّل الملف بترتيب جديد." data-en="رتّب صفحات أي PDF بالسحب أو بأسهم الترتيب، ونزّل الملف بالترتيب الجديد. كله في المتصفح بدون رفع.">ارفع PDF، رتّب الصفحات بالسحب أو بالأسهم، ونزّل الملف بترتيب جديد.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="file">اختار PDF</label><input type="file" id="file" accept="application/pdf"></div>
+    <div class="btn-row"><button class="btn btn-primary" id="save" disabled>نزّل بالترتيب الجديد</button>
+      <button class="btn btn-ghost" id="reset" disabled>رجّع الترتيب الأصلي</button></div>
+    <div class="note" id="st">اختار ملف الأول.</div>
+    <div id="dlholder"></div>
+  </div>
+  <div class="result"><div id="list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;max-height:520px;overflow:auto"></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الملف بيتقرا في المتصفح، وكل صفحة بتظهر مصغّرة مع رقمها.</p><p>تقدر تسحب الصفحة لترتيب مختلف، أو تستخدم الأسهم — والأسهم أسهل على الموبايل.</p><p>لما تنزّل، الصفحات بتتكتب من جديد بالترتيب اللي ظاهر.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>بيغيّر جودة الملف؟</summary><p>لا، الصفحات بتتنقل زي ما هي بدون إعادة ضغط.</p></details><details><summary>بينفع على موبايل؟</summary><p>أيوه، استخدم الأسهم لأن السحب صعب باللمس.</p></details><details><summary>فيه حد لعدد الصفحات؟</summary><p>الملفات الكبيرة أوي ممكن تبطّئ المتصفح — الأفضل تحت ١٠٠ صفحة.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/pdf-merge.html"><div class="ico">📑</div><h3><span data-ar="دمج ملفات PDF" data-en="Merge PDF">دمج ملفات PDF</span></h3><p><span data-ar="اجمع كذا ملف PDF في ملف واحد بترتيب اختيارك." data-en="اجمع عدة ملفات PDF في ملف واحد أونلاين مجانًا. الدمج بيحصل في المتصفح، وملفاتك مش بتترفع على أي سيرفر.">اجمع كذا ملف PDF في ملف واحد بترتيب اختيارك.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-split.html"><div class="ico">✂️</div><h3><span data-ar="تقسيم PDF" data-en="Split PDF">تقسيم PDF</span></h3><p><span data-ar="افصل صفحات PDF لملفات منفصلة أو نطاقات تختارها." data-en="افصل ملف PDF إلى صفحات منفصلة أو نطاقات مختارة. كل حاجة بتحصل في المتصفح من غير رفع.">افصل صفحات PDF لملفات منفصلة أو نطاقات تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-compress.html"><div class="ico">🗜️</div><h3><span data-ar="ضغط PDF" data-en="Compress PDF">ضغط PDF</span></h3><p><span data-ar="صغّر حجم PDF بتحويل صفحاته لصور بجودة تختارها." data-en="اضغط ملف PDF كبير في المتصفح: تحويل الصفحات لصور بجودة أقل وإعادة بناء الملف. من غير رفع.">صغّر حجم PDF بتحويل صفحاته لصور بجودة تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-to-images.html"><div class="ico">🖼️</div><h3><span data-ar="PDF إلى صور" data-en="PDF to Images">PDF إلى صور</span></h3><p><span data-ar="حوّل صفحات PDF لصور PNG أو JPG بجودة تختارها." data-en="حوّل صفحات PDF إلى صور PNG أو JPG في المتصفح. تحميل منفرد أو ZIP، من غير رفع الملف.">حوّل صفحات PDF لصور PNG أو JPG بجودة تختارها.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-rotate.html"><div class="ico">🔄</div><h3><span data-ar="لف صفحات PDF" data-en="Rotate PDF">لف صفحات PDF</span></h3><p><span data-ar="لف صفحات PDF ٩٠ أو ١٨٠ أو ٢٧٠ درجة." data-en="دوّر صفحات أي PDF بزاوية ٩٠ أو ١٨٠ أو ٢٧٠ درجة، لكل الصفحات أو صفحات محددة. في المتصفح من غير رفع.">لف صفحات PDF ٩٠ أو ١٨٠ أو ٢٧٠ درجة.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-delete-pages.html"><div class="ico">🗑️</div><h3><span data-ar="شيل صفحات من PDF" data-en="Delete PDF Pages">شيل صفحات من PDF</span></h3><p><span data-ar="احذف صفحات معينة من ملف PDF وسيب الباقي." data-en="احذف أي صفحات من ملف PDF في المتصفح: اكتب أرقام الصفحات أو نطاقات. من غير رفع.">احذف صفحات معينة من ملف PDF وسيب الباقي.</span></p><div class="tag">PDF</div></a><a class="card reveal" href="/t/pdf-watermark.html"><div class="ico">💧</div><h3><span data-ar="علامة مائية على PDF" data-en="PDF Watermark">علامة مائية على PDF</span></h3><p><span data-ar="حط نص مائي على كل صفحات PDF (اسمك أو «مسودة»)." data-en="ضيف علامة مائية نصية على صفحات PDF: الاسم أو «مسودة» أو أي نص، بشفافية وزاوية تختارها. في المتصفح.">حط نص مائي على كل صفحات PDF (اسمك أو «مسودة»).</span></p><div class="tag">PDF</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/pdf.min.js"></script>
+<script src="/assets/vendor/pdf-lib.min.js"></script>
+<script>
+
+var fileEl=document.getElementById('file'),st=document.getElementById('st'),listEl=document.getElementById('list');
+var bytes=null,order=[],thumbs={},total=0,busy=false;
+try{ pdfjsLib.GlobalWorkerOptions.workerSrc='/assets/vendor/pdf.worker.min.js'; }catch(e){}
+function render(){
+  listEl.innerHTML='';
+  order.forEach(function(n,idx){
+    var card=document.createElement('div');
+    card.style.cssText='background:rgba(255,255,255,.06);border:1px solid rgba(196,164,255,.25);border-radius:10px;padding:6px;text-align:center;cursor:grab';
+    card.draggable=true;
+    card.innerHTML='<img src="'+thumbs[n]+'" style="width:100%;border-radius:6px;background:#fff" alt="">'+
+      '<div style="font-size:12px;margin-top:4px">صفحة '+n+'</div>'+
+      '<div style="display:flex;gap:4px;justify-content:center;margin-top:4px">'+
+      '<button class="btn btn-ghost" data-mv="-1" style="padding:2px 8px">▲</button>'+
+      '<button class="btn btn-ghost" data-mv="1" style="padding:2px 8px">▼</button></div>';
+    card.addEventListener('dragstart',function(ev){ ev.dataTransfer.setData('text/plain',String(idx)); });
+    card.addEventListener('dragover',function(ev){ ev.preventDefault(); });
+    card.addEventListener('drop',function(ev){
+      ev.preventDefault();
+      var from=parseInt(ev.dataTransfer.getData('text/plain'),10);
+      if(isNaN(from)||from===idx) return;
+      var moved=order.splice(from,1)[0];
+      order.splice(idx,0,moved);
+      render();
+    });
+    Array.prototype.forEach.call(card.querySelectorAll('button[data-mv]'),function(b){
+      b.addEventListener('click',function(){
+        var d=parseInt(b.getAttribute('data-mv'),10), j=idx+d;
+        if(j<0||j>=order.length) return;
+        var tmp=order[idx]; order[idx]=order[j]; order[j]=tmp;
+        render();
+      });
+    });
+    listEl.appendChild(card);
+  });
+  st.textContent=order.length+' صفحة — الترتيب: '+order.join(' , ');
+}
+fileEl.addEventListener('change',async function(){
+  var f=fileEl.files[0]; if(!f) return;
+  st.textContent='جاري قراءة الملف…';
+  bytes=await f.arrayBuffer();
+  var pdf=await pdfjsLib.getDocument({data:bytes.slice(0)}).promise;
+  total=pdf.numPages; order=[]; thumbs={};
+  for(var i=1;i<=total;i++){
+    order.push(i);
+    var page=await pdf.getPage(i);
+    var vp=page.getViewport({scale:0.35});
+    var cv=document.createElement('canvas');
+    cv.width=Math.max(1,Math.round(vp.width)); cv.height=Math.max(1,Math.round(vp.height));
+    await page.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
+    thumbs[i]=cv.toDataURL('image/jpeg',0.7);
+  }
+  document.getElementById('save').disabled=false;
+  document.getElementById('reset').disabled=false;
+  render();
+});
+document.getElementById('reset').addEventListener('click',function(){
+  order=[]; for(var i=1;i<=total;i++) order.push(i); render();
+});
+document.getElementById('save').addEventListener('click',async function(){
+  if(!bytes||busy) return;
+  busy=true; st.textContent='جاري تجهيز الملف…';
+  try{
+    var src=await PDFLib.PDFDocument.load(bytes);
+    var out=await PDFLib.PDFDocument.create();
+    var pages=await out.copyPages(src, order.map(function(n){ return n-1; }));
+    pages.forEach(function(p){ out.addPage(p); });
+    var data=await out.save();
+    var blob=new Blob([data],{type:'application/pdf'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a');
+    a.href=url; a.download='sandouq-reordered.pdf'; a.className='btn btn-primary';
+    a.textContent='نزّل الملف ('+S.fmtBytes(blob.size)+')';
+    var holder=document.getElementById('dlholder');
+    holder.innerHTML=''; holder.className='btn-row'; holder.style.marginTop='10px'; holder.appendChild(a);
+    st.textContent='تم ✓ '+order.length+' صفحة بالترتيب: '+order.join(' , ');
+  }catch(e){ st.textContent='حصلت مشكلة: '+e.message; }
+  busy=false;
+});
+
+</script>
+
+</body>
+</html>

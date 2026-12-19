@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة الفايدة المركبة — قيمة الاستثمار | صندوق</title>
+<meta name="description" content="احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/compound-interest.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="حاسبة الفايدة المركبة — قيمة الاستثمار | صندوق">
+<meta property="og:description" content="احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/compound-interest.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "الفايدة المركبة — Compound Interest", "url": "https://sandouq-taupe.vercel.app/t/compound-interest.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/money.html">فلوس</a> <span>›</span> <span>الفايدة المركبة</span></div>
+    <h1><span data-ar="حاسبة الفايدة المركبة" data-en="Compound Interest">حاسبة الفايدة المركبة</span></h1>
+    <p class="lead"><span data-ar="اكتب المبلغ والفايدة والمدة، وشوف قيمة الاستثمار في الآخر وقد إيه منها فوايد." data-en="احسب نمو استثمارك بالفايدة المركبة مع إيداع شهري اختياري، وإجمالي الفوايد على مدار السنين.">اكتب المبلغ والفايدة والمدة، وشوف قيمة الاستثمار في الآخر وقد إيه منها فوايد.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="principal">المبلغ الابتدائي</label><input type="number" id="principal" value="50000" inputmode="decimal"></div>
+    <div class="field"><label for="monthly">إيداع شهري (اختياري)</label><input type="number" id="monthly" value="0" inputmode="decimal"></div>
+    <div class="field"><label for="rate">الفايدة السنوية ٪</label><input type="number" id="rate" value="18" step="0.5" inputmode="decimal"></div>
+    <div class="field"><label for="years">المدة بالسنين</label><input type="number" id="years" value="5" min="1" max="60"></div>
+    <div class="field"><label for="comp">التركيب</label>
+      <select id="comp"><option value="1">سنوي</option><option value="2">نصف سنوي</option><option value="4">ربع سنوي</option><option value="12" selected>شهري</option></select></div>
+  </div>
+  <div class="result" id="out"></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنستخدم معادلة الفايدة المركبة: القيمة = المبلغ × (١ + الفايدة ÷ عدد مرات التركيب)^(عدد المرات × السنين).</p><p>الإيداع الشهري بيتحسب كدفعات دورية بنفس المعادلة، وكل دفعة بتتراكم لآخر المدة.</p><p>النتيجة تقديرية ومش بتشمل الضرايب أو الرسوم.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>التركيب الشهري أحسن؟</summary><p>كل ما التركيب يكون أكتر، الفايدة بتبقى أعلى شوية — التركيب الشهري أعلى من السنوي.</p></details><details><summary>بيحسب التضخم؟</summary><p>لأ. النتيجة اسمية.</p></details><details><summary>النتيجة مضمونة؟</summary><p>لأ، دي حسبة رياضية على فايدة ثابتة.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/currency-convert.html"><div class="ico">💱</div><h3><span data-ar="محوّل العملات" data-en="Currency Converter">محوّل العملات</span></h3><p><span data-ar="حوّل بين العملات بسعر الصرف اللي تكتبه انت." data-en="حوّل بين الجنيه والدولار والريال والدرهم واليورو وأكتر. بتكتب سعر الصرف بنفسك، فالأرقام دايمًا بتاعتك.">حوّل بين العملات بسعر الصرف اللي تكتبه انت.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/zakat.html"><div class="ico">🕌</div><h3><span data-ar="حاسبة الزكاة" data-en="Zakat Calculator">حاسبة الزكاة</span></h3><p><span data-ar="احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪." data-en="احسب زكاة المال: النقود والدهب والفضة والأصول، مع النصاب (٨٥ جرام دهب) والزكاة ٢٫٥٪.">احسب زكاة مالك: النصاب وقيمته والزكاة المستحقة ٢٫٥٪.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/loan-schedule.html"><div class="ico">📆</div><h3><span data-ar="جدول أقساط القرض" data-en="Loan Amortization Schedule">جدول أقساط القرض</span></h3><p><span data-ar="جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل." data-en="اعمل جدول أقساط قرض كامل: القسط الشهري، الفايدة، وأصل المبلغ لكل شهر. تنزيل CSV.">جدول أقساط كامل: كل شهر كام ومنه فايدة وكام من الأصل.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/invoice-generator.html"><div class="ico">🧾</div><h3><span data-ar="مولّد فاتورة PDF" data-en="Invoice PDF Generator">مولّد فاتورة PDF</span></h3><p><span data-ar="اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة." data-en="اعمل فاتورة أو إيصال PDF ببنود وكميات وضريبة وإجمالي. تنزيل فوري من المتصفح.">اعمل فاتورة أو إيصال PDF ببنود وإجمالي وضريبة.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/salary-calc.html"><div class="ico">💼</div><h3><span data-ar="حاسبة مرتب مصري" data-en="Egyptian Salary Calculator">حاسبة مرتب مصري</span></h3><p><span data-ar="من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها." data-en="احسب صافي الراتب من الإجمالي: خصم التأمينات والضريبة بشرائح أنت بتعدّلها. الأرقام افتراضية وقابلة للتغيير.">من الراتب الإجمالي للصافي — تأمينات وضريبة بشرائح تعدّلها.</span></p><div class="tag">فلوس</div></a><a class="card reveal" href="/t/electricity-calc.html"><div class="ico">⚡</div><h3><span data-ar="حاسبة فاتورة الكهربا" data-en="Electricity Bill Calculator">حاسبة فاتورة الكهربا</span></h3><p><span data-ar="احسب فاتورة الكهربا بشرائح تعدّلها بنفسك." data-en="احسب فاتورة الكهرباء من الاستهلاك بشرائح أسعار أنت بتعدّلها، مع رسوم ثابتة. الأرقام افتراضية.">احسب فاتورة الكهربا بشرائح تعدّلها بنفسك.</span></p><div class="tag">فلوس</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var out=document.getElementById('out');
+function money(v){ return v.toLocaleString('en-US',{maximumFractionDigits:0})+' ج.م'; }
+function calc(){
+  var P=parseFloat(document.getElementById('principal').value)||0;
+  var M=parseFloat(document.getElementById('monthly').value)||0;
+  var r=(parseFloat(document.getElementById('rate').value)||0)/100;
+  var y=parseInt(document.getElementById('years').value,10)||0;
+  var n=parseInt(document.getElementById('comp').value,10)||12;
+  if(!P||!y){ out.innerHTML='<p class="note">اكتب المبلغ والمدة.</p>'; return; }
+  var fv=P*Math.pow(1+r/n,n*y);
+  var contributions=M*12*y;
+  if(M>0){
+    var months=y*12, mr=r/12;
+    fv += mr>0 ? M*((Math.pow(1+mr,months)-1)/mr) : M*months;
+  }
+  var invested=P+contributions;
+  out.innerHTML='<div class="big-num">'+money(fv)+'</div>'+
+    '<div class="stat"><span>اللي حطيته</span><b>'+money(invested)+'</b></div>'+
+    '<div class="stat"><span>الفوايد</span><b class="ok">'+money(fv-invested)+'</b></div>'+
+    '<div class="stat"><span>نسبة النمو</span><b>'+(invested?Math.round((fv-invested)/invested*100):0)+'٪</b></div>'+
+    '<p class="note">حسبة تقديرية على فايدة ثابتة، من غير رسوم أو ضرائب.</p>';
+}
+['principal','monthly','rate','years','comp'].forEach(function(id){
+  document.getElementById(id).addEventListener('input',calc);
+  document.getElementById(id).addEventListener('change',calc);
+});
+calc();
+
+</script>
+
+</body>
+</html>

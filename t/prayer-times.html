@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مواقيت الصلاة اليوم — حساب فلكي | صندوق</title>
+<meta name="description" content="مواقيت الصلاة لأي مدينة عربية أو عالمية، محسوبة فلكيًا في المتصفح بدون سيرفر. الفجر والظهر والعصر والمغرب والعشاء.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/prayer-times.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مواقيت الصلاة اليوم — حساب فلكي | صندوق">
+<meta property="og:description" content="مواقيت الصلاة لأي مدينة عربية أو عالمية، محسوبة فلكيًا في المتصفح بدون سيرفر. الفجر والظهر والعصر والمغرب والعشاء.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/prayer-times.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مواقيت الصلاة — Prayer Times", "url": "https://sandouq-taupe.vercel.app/t/prayer-times.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "مواقيت الصلاة لأي مدينة عربية أو عالمية، محسوبة فلكيًا في المتصفح بدون سيرفر. الفجر والظهر والعصر والمغرب والعشاء.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/arabic.html">أدوات عربية</a> <span>›</span> <span>مواقيت الصلاة</span></div>
+    <h1><span data-ar="مواقيت الصلاة" data-en="Prayer Times">مواقيت الصلاة</span></h1>
+    <p class="lead"><span data-ar="اختار المدينة والتاريخ، وخد مواقيت الفجر والظهر والعصر والمغرب والعشاء." data-en="مواقيت الصلاة لأي مدينة عربية أو عالمية، محسوبة فلكيًا في المتصفح بدون سيرفر. الفجر والظهر والعصر والمغرب والعشاء.">اختار المدينة والتاريخ، وخد مواقيت الفجر والظهر والعصر والمغرب والعشاء.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="city">المدينة</label><select id="city"></select></div>
+    <div class="field"><label for="date">التاريخ</label><input type="date" id="date"></div>
+    <div class="field"><label for="asr">حساب العصر</label>
+      <select id="asr"><option value="1" selected>الشافعي (ظل ١)</option><option value="2">الحنفي (ظل ٢)</option></select></div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">احسب</button></div>
+    <div class="note">حساب فلكي — يفرق دقيقة أو دقيقتين عن مسجدك، والمسجد أولى.</div>
+  </div>
+  <div class="result"><div id="out"><p class="note">المواقيت هتظهر هنا.</p></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>المواقيت بتتحسب فلكيًا من موقع الشمس وخط عرض المدينة: زاوية الفجر والعشاء ووقت الظهر الحقيقي وظل العصر.</p><p>بنستخدم طريقة الهيئة المصرية العامة للمساحة (فجر ١٩.٥° وعشاء ١٧.٥°)، والعصر على مذهب الشافعي (ظل مثل الشيء).</p><p>التوقيت بيتظبط على المنطقة الزمنية للمدينة، بما فيها التوقيت الصيفي لو مطبّق.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>دقيقة كام في الفرق عن المسجد؟</summary><p>ممكن تفرق دقيقة أو دقيقتين بسبب طريقة الحساب والاحتياط. المسجد المحلي أولى.</p></details><details><summary>بتحسب التوقيت الصيفي؟</summary><p>أيوه، بنستخدم توقيت المنطقة الرسمي لليوم المختار.</p></details><details><summary>لو مدينتي مش في القايمة؟</summary><p>اختار أقرب مدينة، أو مدينة في نفس خط العرض تقريبًا.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/ayah-image.html"><div class="ico">📖</div><h3><span data-ar="صورة آية بخط عربي" data-en="Ayah Image Maker">صورة آية بخط عربي</span></h3><p><span data-ar="اعمل صورة آية أو عبارة بخط عربي جميل ونزّلها." data-en="صمّم صورة آية قرآنية أو عبارة بخط عربي (خط أميري)، بألوان وخلفية من اختيارك، ونزّلها PNG.">اعمل صورة آية أو عبارة بخط عربي جميل ونزّلها.</span></p><div class="tag">أدوات عربية</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var CITIES=[["القاهرة",30.0444,31.2357,"Africa/Cairo"],["الإسكندرية",31.2001,29.9187,"Africa/Cairo"],["أسوان",24.0889,32.8998,"Africa/Cairo"],["المنصورة",31.0409,31.3785,"Africa/Cairo"],["أسيوط",27.1809,31.1837,"Africa/Cairo"],["مكة",21.4225,39.8262,"Asia/Riyadh"],["المدينة",24.4686,39.6142,"Asia/Riyadh"],["الرياض",24.7136,46.6753,"Asia/Riyadh"],["جدة",21.4858,39.1925,"Asia/Riyadh"],["دبي",25.2048,55.2708,"Asia/Dubai"],["أبوظبي",24.4539,54.3773,"Asia/Dubai"],["الدوحة",25.2854,51.5310,"Asia/Qatar"],["الكويت",29.3759,47.9774,"Asia/Kuwait"],["المنامة",26.2285,50.5860,"Asia/Bahrain"],["مسقط",23.5880,58.3829,"Asia/Muscat"],["عمّان",31.9539,35.9106,"Asia/Amman"],["القدس",31.7683,35.2137,"Asia/Jerusalem"],["غزة",31.5017,34.4668,"Asia/Gaza"],["بيروت",33.8938,35.5018,"Asia/Beirut"],["دمشق",33.5138,36.2765,"Asia/Damascus"],["بغداد",33.3152,44.3661,"Asia/Baghdad"],["الخرطوم",15.5007,32.5599,"Africa/Khartoum"],["طرابلس",32.8872,13.1913,"Africa/Tripoli"],["تونس",36.8065,10.1815,"Africa/Tunis"],["الجزائر",36.7538,3.0588,"Africa/Algiers"],["الدار البيضاء",33.5731,-7.5898,"Africa/Casablanca"],["نواكشوط",18.0735,-15.9582,"Africa/Nouakchott"],["إستانبول",41.0082,28.9784,"Europe/Istanbul"],["لندن",51.5074,-0.1278,"Europe/London"],["باريس",48.8566,2.3522,"Europe/Paris"],["برلين",52.5200,13.4050,"Europe/Berlin"],["نيويورك",40.7128,-74.0060,"America/New_York"],["تورونتو",43.6532,-79.3832,"America/Toronto"],["كوالالمبور",3.1390,101.6869,"Asia/Kuala_Lumpur"],["جاكرتا",-6.2088,106.8456,"Asia/Jakarta"],["كراتشي",24.8607,67.0011,"Asia/Karachi"],["دلهي",28.6139,77.2090,"Asia/Kolkata"]];
+var sel=document.getElementById('city');
+CITIES.forEach(function(c,i){ var o=document.createElement('option'); o.value=i; o.textContent=c[0]; sel.appendChild(o); });
+document.getElementById('date').value=new Date().toISOString().slice(0,10);
+var RAD=Math.PI/180, DEG=180/Math.PI;
+function sin(d){return Math.sin(d*RAD);} function cos(d){return Math.cos(d*RAD);} function tan(d){return Math.tan(d*RAD);}
+function arcsin(x){return Math.asin(x)*DEG;} function arccos(x){return Math.acos(x)*DEG;} function arctan2(y,x){return Math.atan2(y,x)*DEG;}
+function arccot(x){return Math.atan(1/x)*DEG;}
+function fix(a,b){ a=a-b*Math.floor(a/b); return a<0?a+b:a; }
+function julian(y,m,d){ if(m<=2){y-=1;m+=12;} var A=Math.floor(y/100),B=2-A+Math.floor(A/4); return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5; }
+function sunPos(jd){ var D=jd-2451545.0, g=fix(357.529+0.98560028*D,360), q=fix(280.459+0.98564736*D,360),
+  L=fix(q+1.915*sin(g)+0.020*sin(2*g),360), e=23.439-0.00000036*D,
+  RA=fix(arctan2(cos(e)*sin(L),cos(L))/15,24), eqt=q/15-RA, decl=arcsin(sin(e)*sin(L)); return {decl:decl,eqt:eqt}; }
+function compute(lat,lng,fajrAngle,ishaAngle,asrFactor,y,m,d){
+  var jd=julian(y,m,d)-lng/(15*24), pos=sunPos(jd), decl=pos.decl, eqt=pos.eqt, noon=12-eqt;
+  function angleTime(angle,dir){ var t=1/15*arccos((-sin(angle)-sin(decl)*sin(lat))/(cos(decl)*cos(lat))); return noon+(dir==='ccw'?-t:t); }
+  var asrAngle=-arccot(asrFactor+tan(Math.abs(lat-decl)));
+  var off=lng/15; // من التوقيت الشمسي المحلي إلى UTC
+  return {
+    fajr: angleTime(fajrAngle,'ccw')-off,
+    sunrise: angleTime(0.833,'ccw')-off,
+    dhuhr: noon+(1/15)-off, // دقيقة احتياط بعد الزوال
+    asr: angleTime(asrAngle,'cw')-off,
+    maghrib: angleTime(0.833,'cw')-off,
+    isha: angleTime(ishaAngle,'cw')-off
+  };
+}
+function fmt(utcHours,tz,y,m,d){
+  var t=new Date(Date.UTC(y,m-1,d,0,0,0)+utcHours*3600000);
+  try{ return new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:tz}).format(t); }
+  catch(e){ return t.toISOString().slice(11,16); }
+}
+document.getElementById('go').addEventListener('click',function(){
+  var c=CITIES[parseInt(sel.value,10)], parts=document.getElementById('date').value.split('-').map(Number);
+  var y=parts[0],m=parts[1],d=parts[2];
+  var asr=parseFloat(document.getElementById('asr').value);
+  var t=compute(c[1],c[2],19.5,17.5,asr,y,m,d);
+  var names=[['الفجر','fajr'],['الشروق','sunrise'],['الظهر','dhuhr'],['العصر','asr'],['المغرب','maghrib'],['العشاء','isha']];
+  var html='<div class="stat"><span>'+c[0]+' — '+document.getElementById('date').value+'</span><b>التوقيت المحلي</b></div>';
+  names.forEach(function(n){
+    var v=t[n[1]]; if(isNaN(v)) { html+='<div class="stat"><span>'+n[0]+'</span><b>—</b></div>'; return; }
+    html+='<div class="stat"><span>'+n[0]+'</span><b style="font-size:20px">'+fmt(v,c[3],y,m,d)+'</b></div>';
+  });
+  document.getElementById('out').innerHTML=html;
+});
+document.getElementById('go').click();
+
+</script>
+
+</body>
+</html>

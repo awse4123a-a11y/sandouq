@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خلط الأسطر — Shuffle Lines | صندوق</title>
+<meta name="description" content="اخلط ترتيب الأسطر عشوائيًا.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/shuffle-lines.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="خلط الأسطر — Shuffle Lines | صندوق">
+<meta property="og:description" content="اخلط ترتيب الأسطر عشوائيًا.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/shuffle-lines.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "خلط الأسطر — Shuffle Lines", "url": "https://sandouq-taupe.vercel.app/t/shuffle-lines.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اخلط ترتيب الأسطر عشوائيًا.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/text.html">نصوص</a> <span>›</span> <span>خلط الأسطر</span></div>
+    <h1><span data-ar="خلط الأسطر" data-en="Shuffle Lines">خلط الأسطر</span></h1>
+    <p class="lead"><span data-ar="اخلط ترتيب الأسطر عشوائيًا." data-en="Shuffle lines randomly.">اخلط ترتيب الأسطر عشوائيًا.</span></p>
+  </div>
+  <section class="tool-shell">
+    
+    <div class="panel-grid">
+      <div class="field"><label for="in"><span data-ar="النص الأصلي" data-en="Input text">النص الأصلي</span></label>
+        <textarea id="in" spellcheck="false">١
+٢
+٣
+٤
+٥
+٦</textarea></div>
+      <div class="field"><label for="out-text"><span data-ar="النتيجة" data-en="Result">النتيجة</span></label>
+        <textarea id="out-text" readonly spellcheck="false"></textarea></div>
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="copy"><span data-ar="انسخ النتيجة" data-en="Copy result">انسخ النتيجة</span></button>
+      <button class="btn btn-ghost" id="swap"><span data-ar="استخدم النتيجة كمدخل" data-en="Use result as input">استخدم النتيجة كمدخل</span></button>
+      <button class="btn btn-ghost" id="clear"><span data-ar="فضّي" data-en="Clear">فضّي</span></button>
+    </div>
+  </section>
+  <section class="prose">
+    <h2><span data-ar="إزاي الأداة بتشتغل" data-en="How it works">إزاي الأداة بتشتغل</span></h2>
+    <p><span data-ar="كل التحويل بيحصل جوه متصفحك على النص اللي في المربع، والنتيجة بتتحدّث وانت بتكتب. مفيش نص بيتبعت لأي سيرفر." data-en="Everything runs in your browser on the text in the box; the result updates as you type and nothing is sent anywhere.">كل التحويل بيحصل جوه متصفحك على النص اللي في المربع، والنتيجة بتتحدّث وانت بتكتب. مفيش نص بيتبعت لأي سيرفر.</span></p>
+  </section>
+  <section class="related"><h2><span data-ar="أدوات نصوص تانية" data-en="More text tools">أدوات نصوص تانية</span></h2><div class="grid"><a class="card reveal" href="/t/word-counter.html"><div class="ico">🔢</div><h3><span data-ar="عداد الكلمات والحروف" data-en="Word &amp; Character Counter">عداد الكلمات والحروف</span></h3><p><span data-ar="عدد الكلمات والحروف وزمن القراءة، وحدود تويتر وانستجرام." data-en="احسب عدد الكلمات والحروف والأسطر وزمن القراءة لأي نص، مع حدود تويتر وانستجرام. مجاني وبدون تسجيل.">عدد الكلمات والحروف وزمن القراءة، وحدود تويتر وانستجرام.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/tashkeel.html"><div class="ico">✂️</div><h3><span data-ar="إزالة التشكيل" data-en="Remove Arabic Diacritics">إزالة التشكيل</span></h3><p><span data-ar="شيل التشكيل والتطويل من النص العربي، وحوّل الأرقام بضغطة." data-en="أداة مجانية لإزالة التشكيل (الفتحة والضمة والكسرة والسكون) والتطويل من النص العربي، وتحويل الأرقام.">شيل التشكيل والتطويل من النص العربي، وحوّل الأرقام بضغطة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/fancy-text.html"><div class="ico">✨</div><h3><span data-ar="زخرفة النص" data-en="Fancy Text">زخرفة النص</span></h3><p><span data-ar="نص مزخرف جاهز للبايو والبوستات، بالعربي والإنجليزي." data-en="زوّق نصك بأشكال ورموز جاهزة للبايو والبوستات. يعمل في المتصفح، ومجاني بدون تسجيل.">نص مزخرف جاهز للبايو والبوستات، بالعربي والإنجليزي.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/upper-case.html"><div class="ico">📝</div><h3><span data-ar="تحويل لأحرف كبيرة" data-en="Uppercase">تحويل لأحرف كبيرة</span></h3><p><span data-ar="حوّل كل حروف النص لأحرف كبيرة." data-en="Turn every letter into uppercase.">حوّل كل حروف النص لأحرف كبيرة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/lower-case.html"><div class="ico">📝</div><h3><span data-ar="تحويل لأحرف صغيرة" data-en="Lowercase">تحويل لأحرف صغيرة</span></h3><p><span data-ar="حوّل كل حروف النص لأحرف صغيرة." data-en="Turn every letter into lowercase.">حوّل كل حروف النص لأحرف صغيرة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/title-case.html"><div class="ico">📝</div><h3><span data-ar="كل كلمة بحرف كبير" data-en="Title Case">كل كلمة بحرف كبير</span></h3><p><span data-ar="خلّي أول حرف من كل كلمة كبير." data-en="Capitalize the first letter of every word.">خلّي أول حرف من كل كلمة كبير.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/sentence-case.html"><div class="ico">📝</div><h3><span data-ar="أول حرف كبير" data-en="Sentence Case">أول حرف كبير</span></h3><p><span data-ar="خلّي أول حرف في كل جملة كبير." data-en="Capitalize the first letter of each sentence.">خلّي أول حرف في كل جملة كبير.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/alternating-case.html"><div class="ico">📝</div><h3><span data-ar="أحرف متبادلة" data-en="Alternating Case">أحرف متبادلة</span></h3><p><span data-ar="بدّل بين الكبير والصغير حرف بحرف." data-en="Alternate upper and lower case letters.">بدّل بين الكبير والصغير حرف بحرف.</span></p><div class="tag">نصوص</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/engines.js"></script>
+<script>SDQ.initText("shuffle-lines");</script>
+
+</body>
+</html>

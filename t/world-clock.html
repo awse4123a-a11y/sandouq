@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الساعة العالمية — الوقت في كل المدن | صندوق</title>
+<meta name="description" content="اعرف الوقت الحالي في أي مدينة في العالم وفرق التوقيت عن مكانك، مع تحديث لحظي.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/world-clock.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="الساعة العالمية — الوقت في كل المدن | صندوق">
+<meta property="og:description" content="اعرف الوقت الحالي في أي مدينة في العالم وفرق التوقيت عن مكانك، مع تحديث لحظي.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/world-clock.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "الساعة العالمية — World Clock", "url": "https://sandouq-taupe.vercel.app/t/world-clock.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعرف الوقت الحالي في أي مدينة في العالم وفرق التوقيت عن مكانك، مع تحديث لحظي.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/time.html">وقت</a> <span>›</span> <span>الساعة العالمية</span></div>
+    <h1><span data-ar="الساعة العالمية" data-en="World Clock">الساعة العالمية</span></h1>
+    <p class="lead"><span data-ar="اختار المدن اللي تهمك، وهتشوف وقتها الحالي وفرق التوقيت عنك." data-en="اعرف الوقت الحالي في أي مدينة في العالم وفرق التوقيت عن مكانك، مع تحديث لحظي.">اختار المدن اللي تهمك، وهتشوف وقتها الحالي وفرق التوقيت عنك.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="field"><label for="pick">أضف مدينة</label>
+  <select id="pick"></select></div>
+<div class="result" id="out" style="margin-top:14px"></div>
+<div class="btn-row" style="margin-top:12px"><button class="btn btn-ghost" id="clear">فضّي القايمة</button></div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنستخدم قاعدة بيانات المناطق الزمنية في المتصفح (Intl)، فالتوقيت بيتحسب صح مع فروق التوقيت الصيفي.</p><p>الساعة بتتحدّث كل ثانية، والفرق بيتحسب بالنسبة لتوقيت جهازك.</p><p>المناطق الزمنية بتيجي من نظام التشغيل، فمفيش اتصال بأي سيرفر.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>بيحسب التوقيت الصيفي؟</summary><p>أيوه، المتصفح بيعرف قواعد كل بلد.</p></details><details><summary>ينفع أضيف مدينة؟</summary><p>اختار من القايمة — فيها أكتر من ٣٠ مدينة.</p></details><details><summary>الوقت صح؟</summary><p>بيجي من ساعة جهازك، فلو ساعة الجهاز غلط هيبان غلط.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/timer.html"><div class="ico">⏳</div><h3><span data-ar="مؤقت وعدّاد تنازلي" data-en="Timer &amp; Countdown">مؤقت وعدّاد تنازلي</span></h3><p><span data-ar="مؤقت بعدّاد تنازلي بصوت لما يخلص." data-en="مؤقت تنازلي بسيط بصوت تنبيه عند النهاية. يشتغل في المتصفح من غير تسجيل ومن غير إعلانات.">مؤقت بعدّاد تنازلي بصوت لما يخلص.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/pomodoro.html"><div class="ico">🍅</div><h3><span data-ar="بومودورو" data-en="Pomodoro Timer">بومودورو</span></h3><p><span data-ar="٢٥ دقيقة شغل و٥ راحة — مؤقت بومودورو بسيط." data-en="مؤقت بومودورو بسيط: ٢٥ دقيقة شغل و٥ راحة، مع عدّاد للدورات وتنبيه صوتي. في المتصفح بدون تسجيل.">٢٥ دقيقة شغل و٥ راحة — مؤقت بومودورو بسيط.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-s.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى ثانية" data-en="Millisecond to Second">ملي ثانية إلى ثانية</span></h3><p><span data-ar="حوّل من ملي ثانية إلى ثانية فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Second instantly in your browser.">حوّل من ملي ثانية إلى ثانية فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-min.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى دقيقة" data-en="Millisecond to Minute">ملي ثانية إلى دقيقة</span></h3><p><span data-ar="حوّل من ملي ثانية إلى دقيقة فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Minute instantly in your browser.">حوّل من ملي ثانية إلى دقيقة فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-h.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى ساعة" data-en="Millisecond to Hour">ملي ثانية إلى ساعة</span></h3><p><span data-ar="حوّل من ملي ثانية إلى ساعة فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Hour instantly in your browser.">حوّل من ملي ثانية إلى ساعة فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-d.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى يوم" data-en="Millisecond to Day">ملي ثانية إلى يوم</span></h3><p><span data-ar="حوّل من ملي ثانية إلى يوم فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Day instantly in your browser.">حوّل من ملي ثانية إلى يوم فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-wk.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى أسبوع" data-en="Millisecond to Week">ملي ثانية إلى أسبوع</span></h3><p><span data-ar="حوّل من ملي ثانية إلى أسبوع فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Week instantly in your browser.">حوّل من ملي ثانية إلى أسبوع فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a><a class="card reveal" href="/t/time-ms-to-mo.html"><div class="ico">⏱️</div><h3><span data-ar="ملي ثانية إلى شهر (٣٠٫٤٤ يوم)" data-en="Millisecond to Month (30.44 d)">ملي ثانية إلى شهر (٣٠٫٤٤ يوم)</span></h3><p><span data-ar="حوّل من ملي ثانية إلى شهر (٣٠٫٤٤ يوم) فورًا — الحساب في متصفحك." data-en="Convert Millisecond to Month (30.44 d) instantly in your browser.">حوّل من ملي ثانية إلى شهر (٣٠٫٤٤ يوم) فورًا — الحساب في متصفحك.</span></p><div class="tag">وقت</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var CITIES=[['القاهرة','Africa/Cairo'],['مكة','Asia/Riyadh'],['دبي','Asia/Dubai'],['الدوحة','Asia/Qatar'],['الكويت','Asia/Kuwait'],
+ ['المنامة','Asia/Bahrain'],['مسقط','Asia/Muscat'],['عمّان','Asia/Amman'],['بيروت','Asia/Beirut'],['بغداد','Asia/Baghdad'],
+ ['الخرطوم','Africa/Khartoum'],['طرابلس','Africa/Tripoli'],['تونس','Africa/Tunis'],['الجزائر','Africa/Algiers'],['الرباط','Africa/Casablanca'],
+ ['إسطنبول','Europe/Istanbul'],['لندن','Europe/London'],['باريس','Europe/Paris'],['برلين','Europe/Berlin'],['مدريد','Europe/Madrid'],
+ ['موسكو','Europe/Moscow'],['نيويورك','America/New_York'],['شيكاغو','America/Chicago'],['لوس أنجلوس','America/Los_Angeles'],
+ ['ساو باولو','America/Sao_Paulo'],['طوكيو','Asia/Tokyo'],['سيول','Asia/Seoul'],['بكين','Asia/Shanghai'],['سنغافورة','Asia/Singapore'],
+ ['مومباي','Asia/Kolkata'],['كراتشي','Asia/Karachi'],['جاكرتا','Asia/Jakarta'],['سيدني','Australia/Sydney'],['أوكلاند','Pacific/Auckland'],
+ ['جوهانسبرج','Africa/Johannesburg'],['لاجوس','Africa/Lagos'],['نيروبي','Africa/Nairobi']];
+var pick=document.getElementById('pick'),out=document.getElementById('out');
+var chosen=['Africa/Cairo','Asia/Riyadh','Asia/Dubai','Europe/London','America/New_York','Asia/Tokyo'];
+try{ var saved=JSON.parse(localStorage.getItem('sdq-clocks')||'null'); if(saved&&saved.length) chosen=saved; }catch(e){}
+pick.innerHTML='<option value="">— اختار —</option>'+CITIES.map(function(c){return '<option value="'+c[1]+'">'+c[0]+'</option>';}).join('');
+function name(tz){ var c=CITIES.filter(function(x){return x[1]===tz;})[0]; return c?c[0]:tz; }
+function render(){
+  var now=new Date();
+  out.innerHTML=chosen.map(function(tz){
+    var t;
+    try{ t=now.toLocaleTimeString('ar-EG',{timeZone:tz,hour:'2-digit',minute:'2-digit',second:'2-digit'}); }catch(e){ t='—'; }
+    var d;
+    try{ d=now.toLocaleDateString('ar-EG',{timeZone:tz,weekday:'long',day:'numeric',month:'short'}); }catch(e){ d=''; }
+    return '<div class="stat"><span>'+name(tz)+' · '+d+'</span><b style="font-variant-numeric:tabular-nums">'+t+'</b></div>';
+  }).join('')+'<p class="note">التوقيت من جهازك: '+now.toLocaleString('ar-EG')+'</p>';
+}
+pick.addEventListener('change',function(){
+  if(!pick.value) return;
+  if(chosen.indexOf(pick.value)<0) chosen.push(pick.value);
+  try{ localStorage.setItem('sdq-clocks',JSON.stringify(chosen)); }catch(e){}
+  pick.value=''; render();
+});
+document.getElementById('clear').addEventListener('click',function(){
+  chosen=[]; try{ localStorage.removeItem('sdq-clocks'); }catch(e){} render();
+});
+render(); setInterval(render,1000);
+
+</script>
+
+</body>
+</html>

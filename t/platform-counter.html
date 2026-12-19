@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عدّاد حروف لكل منصة — تويتر وانستجرام ويوتيوب | صندوق</title>
+<meta name="description" content="اعرف عدد الحروف والكلمات وحدود كل منصة (تويتر، انستجرام، يوتيوب، تيك توك، لينكدإن) قبل ما تنشر.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/platform-counter.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="عدّاد حروف لكل منصة — تويتر وانستجرام ويوتيوب | صندوق">
+<meta property="og:description" content="اعرف عدد الحروف والكلمات وحدود كل منصة (تويتر، انستجرام، يوتيوب، تيك توك، لينكدإن) قبل ما تنشر.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/platform-counter.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "عدّاد حروف لكل منصة — Character Counter by Platform", "url": "https://sandouq-taupe.vercel.app/t/platform-counter.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعرف عدد الحروف والكلمات وحدود كل منصة (تويتر، انستجرام، يوتيوب، تيك توك، لينكدإن) قبل ما تنشر.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/social.html">سوشيال ميديا</a> <span>›</span> <span>عدّاد حروف لكل منصة</span></div>
+    <h1><span data-ar="عدّاد حروف لكل منصة" data-en="Character Counter by Platform">عدّاد حروف لكل منصة</span></h1>
+    <p class="lead"><span data-ar="اكتب النص، وشوف طوله على كل منصة وفين الحد الأقصى." data-en="اعرف عدد الحروف والكلمات وحدود كل منصة (تويتر، انستجرام، يوتيوب، تيك توك، لينكدإن) قبل ما تنشر.">اكتب النص، وشوف طوله على كل منصة وفين الحد الأقصى.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="txt">النص</label><textarea id="txt" style="min-height:180px" placeholder="اكتب البوست هنا…"></textarea></div>
+    <div class="note" id="basic"></div>
+  </div>
+  <div class="result"><div id="out"></div></div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الحدود دي هي الحدود المعلنة لكل منصة وقت بناء الأداة، والمنصات بتغيّرها أحيانًا.</p><p>العدّاد بيحسب الحروف بالمسافات، والكلمات، والأسطر، والهاشتاجات.</p><p>لو عدّيت الحد، الخانة بتبقى حمرا وبقولك كام حرف زيادة.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الحد بيتحسب بالحرف ولا بالبكسل؟</summary><p>المنصات بتحسب بالحرف، ما عدا تويتر اللي بيحسب بعض الروابط بحجم أقل.</p></details><details><summary>الإيموجي بيتحسب إزاي؟</summary><p>كل إيموجي بيتحسب ٢ في الغالب — الأداة بتعدّه كحرف واحد هنا.</p></details><details><summary>فيه عدّاد للوصف؟</summary><p>أيوه، يوتيوب وانستجرام بلوحات منفصلة.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/social-resize.html"><div class="ico">📐</div><h3><span data-ar="مقاسات صور السوشيال" data-en="Social Media Image Sizes">مقاسات صور السوشيال</span></h3><p><span data-ar="قص صورتك على مقاس انستا وتيك توك ويوتيوب وخلافه." data-en="قص صور على مقاسات انستجرام وتيك توك ويوتيوب وفيسبوك ولينكدإن. قص تلقائي من النص، تنزيل فوري، بدون رفع.">قص صورتك على مقاس انستا وتيك توك ويوتيوب وخلافه.</span></p><div class="tag">سوشيال ميديا</div></a><a class="card reveal" href="/t/caption-generator.html"><div class="ico">✍️</div><h3><span data-ar="مولّد كابشن وهاشتاجات" data-en="Caption &amp; Hashtag Generator">مولّد كابشن وهاشتاجات</span></h3><p><span data-ar="من وصف قصير: كابشن جاهز وهاشتاجات مناسبين." data-en="ولّد كابشن قصير وهاشتاجات من وصف بسيط. أدوات نصية جاهزة للنسخ، بدون تسجيل.">من وصف قصير: كابشن جاهز وهاشتاجات مناسبين.</span></p><div class="tag">سوشيال ميديا</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var LIMITS=[['تويتر/X',280],['انستجرام — كابشن',2200],['يوتيوب — عنوان',100],['يوتيوب — وصف',5000],
+  ['تيك توك — كابشن',2200],['فيسبوك — بوست',63206],['لينكدإن — بوست',3000],['ثريدز',500]];
+var el=document.getElementById('txt');
+function run(){
+  var t=el.value, n=t.length, words=t.trim()?t.trim().split(/\s+/).length:0;
+  var tags=(t.match(/#[^\s#]+/g)||[]).length;
+  document.getElementById('basic').textContent=n+' حرف · '+words+' كلمة · '+t.split('\n').length+' سطر · '+tags+' هاشتاج';
+  var html='';
+  LIMITS.forEach(function(l){
+    var pct=Math.min(100,Math.round(n/l[1]*100));
+    var over=n-l[1];
+    var color=over>0?'#ff6b6b':(pct>85?'#ffc857':'#7bd88f');
+    html+='<div style="margin-bottom:12px">'+
+      '<div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px"><span>'+l[0]+'</span>'+
+      '<span style="color:'+color+'">'+n+' / '+l[1]+(over>0?' (+'+over+')':'')+'</span></div>'+
+      '<div style="height:8px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden">'+
+      '<div style="height:100%;width:'+pct+'%;background:'+color+'"></div></div></div>';
+  });
+  document.getElementById('out').innerHTML=html;
+}
+el.addEventListener('input',run); run();
+
+</script>
+
+</body>
+</html>

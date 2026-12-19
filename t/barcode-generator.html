@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولّد باركود أونلاين — CODE128 وEAN-13 | صندوق</title>
+<meta name="description" content="اعمل باركود لأي منتج أو كود: CODE128 وEAN-13 وUPC وCODE39، وتنزيله صورة PNG. في المتصفح مجانًا.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/barcode-generator.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="مولّد باركود أونلاين — CODE128 وEAN-13 | صندوق">
+<meta property="og:description" content="اعمل باركود لأي منتج أو كود: CODE128 وEAN-13 وUPC وCODE39، وتنزيله صورة PNG. في المتصفح مجانًا.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/barcode-generator.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "مولّد باركود — Barcode Generator", "url": "https://sandouq-taupe.vercel.app/t/barcode-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "اعمل باركود لأي منتج أو كود: CODE128 وEAN-13 وUPC وCODE39، وتنزيله صورة PNG. في المتصفح مجانًا.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/barcode.html">باركود وQR</a> <span>›</span> <span>مولّد باركود</span></div>
+    <h1><span data-ar="مولّد باركود" data-en="Barcode Generator">مولّد باركود</span></h1>
+    <p class="lead"><span data-ar="اكتب الرقم أو الكود، اختار النوع، ونزّل الباركود PNG جاهز للطباعة." data-en="اعمل باركود لأي منتج أو كود: CODE128 وEAN-13 وUPC وCODE39، وتنزيله صورة PNG. في المتصفح مجانًا.">اكتب الرقم أو الكود، اختار النوع، ونزّل الباركود PNG جاهز للطباعة.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="code">الكود</label><input type="text" id="code" value="SANDOUQ-2026" dir="ltr"></div>
+    <div class="field"><label for="format">النوع</label>
+      <select id="format"><option value="CODE128" selected>CODE128 (حروف وأرقام)</option><option value="EAN13">EAN-13 (١٢ رقم)</option><option value="UPC">UPC-A (١١ رقم)</option><option value="CODE39">CODE39</option><option value="ITF14">ITF-14</option></select></div>
+    <div class="panel-grid">
+      <div class="field"><label for="w">عرض العمود</label><input type="number" id="w" value="2" min="1" max="6"></div>
+      <div class="field"><label for="h">الارتفاع</label><input type="number" id="h" value="100" min="30" max="200"></div>
+    </div>
+    <div class="btn-row"><button class="btn btn-primary" id="dl">نزّل PNG</button></div>
+    <div class="note" id="stat"></div>
+  </div>
+  <div class="result" style="display:grid;place-items:center;background:#fff;border-radius:12px;padding:14px">
+    <svg id="bc"></svg>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>الباركود بيتولد بمكتبة JsBarcode اللي بترسم الأعمدة على canvas.</p><p>EAN-13 بيحتاج ١٢ رقم بالظبط (وبيتحسب رقم التحقق)، وUPC-A بيحتاج ١١ رقم.</p><p>CODE128 بيقبل حروف وأرقام ورموز، وهو الأنسب للأكواد الداخلية.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>بيشتغل على الماسح؟</summary><p>أيوه، لو طبعته بحجم كويس وبتباين عالي.</p></details><details><summary>EAN-13 بيرفض رقمي؟</summary><p>لازم ١٢ رقم. لو كتبت ١٣ هيقولك الرقم مش مظبوط.</p></details><details><summary>العربي ينفع؟</summary><p>الباركود أرقام وحروف لاتينية بس.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/wifi-qr.html"><div class="ico">📶</div><h3><span data-ar="QR واي فاي" data-en="Wi-Fi QR Code">QR واي فاي</span></h3><p><span data-ar="اعمل QR يدخل الضيوف على الواي فاي من غير ما تكتب الباسورد." data-en="اعمل كود QR لشبكة الواي فاي بتاعتك: الضيف بيصوره فيدخل على الشبكة من غير ما يكتب باسورد.">اعمل QR يدخل الضيوف على الواي فاي من غير ما تكتب الباسورد.</span></p><div class="tag">باركود وQR</div></a><a class="card reveal" href="/t/domain-generator.html"><div class="ico">🌐</div><h3><span data-ar="مولّد أسماء دومين" data-en="Domain Name Generator">مولّد أسماء دومين</span></h3><p><span data-ar="طلع أفكار أسماء دومين من كلماتك، وشوف المتاح منها." data-en="ولّد أفكار أسماء نطاقات من كلماتك مع امتدادات .com و.io و.app وغيرها، وانسخ اللي يعجبك.">طلع أفكار أسماء دومين من كلماتك، وشوف المتاح منها.</span></p><div class="tag">باركود وQR</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script src="/assets/vendor/jsbarcode.min.js"></script>
+<script>
+
+var codeEl=document.getElementById('code'),fmtEl=document.getElementById('format'),stat=document.getElementById('stat');
+function run(){
+  if(!window.JsBarcode){ stat.textContent='المكتبة لسه بتتحمّل…'; return; }
+  try{
+    JsBarcode('#bc', codeEl.value, {format:fmtEl.value, width:parseInt(document.getElementById('w').value,10)||2,
+      height:parseInt(document.getElementById('h').value,10)||100, displayValue:true, margin:10});
+    stat.textContent='جاهز ✓';
+  }catch(e){ stat.textContent='مش مظبوط: '+e.message; }
+}
+['code','format','w','h'].forEach(function(id){ document.getElementById(id).addEventListener('input',run); });
+document.getElementById('dl').addEventListener('click',function(){
+  var svg=document.getElementById('bc');
+  var data=new XMLSerializer().serializeToString(svg);
+  var img=new Image();
+  var svgBlob=new Blob([data],{type:'image/svg+xml;charset=utf-8'});
+  var url=URL.createObjectURL(svgBlob);
+  img.onload=function(){
+    var cv=document.createElement('canvas'); cv.width=img.width||600; cv.height=img.height||200;
+    var ctx=cv.getContext('2d'); ctx.fillStyle='#fff'; ctx.fillRect(0,0,cv.width,cv.height); ctx.drawImage(img,0,0);
+    cv.toBlob(function(b){ S.download(b,'sandouq-barcode.png'); });
+  };
+  img.src=url;
+});
+setTimeout(run,300);
+
+</script>
+
+</body>
+</html>

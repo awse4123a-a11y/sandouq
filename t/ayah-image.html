@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صورة آية بخط عربي — تصميم ونزيل PNG | صندوق</title>
+<meta name="description" content="صمّم صورة آية قرآنية أو عبارة بخط عربي (خط أميري)، بألوان وخلفية من اختيارك، ونزّلها PNG.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/ayah-image.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="صورة آية بخط عربي — تصميم ونزيل PNG | صندوق">
+<meta property="og:description" content="صمّم صورة آية قرآنية أو عبارة بخط عربي (خط أميري)، بألوان وخلفية من اختيارك، ونزّلها PNG.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/ayah-image.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "صورة آية بخط عربي — Ayah Image Maker", "url": "https://sandouq-taupe.vercel.app/t/ayah-image.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "صمّم صورة آية قرآنية أو عبارة بخط عربي (خط أميري)، بألوان وخلفية من اختيارك، ونزّلها PNG.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/arabic.html">أدوات عربية</a> <span>›</span> <span>صورة آية بخط عربي</span></div>
+    <h1><span data-ar="صورة آية بخط عربي" data-en="Ayah Image Maker">صورة آية بخط عربي</span></h1>
+    <p class="lead"><span data-ar="اكتب الآية أو العبارة، اختار الخط والألوان، ونزّل صورة جاهزة للنشر." data-en="صمّم صورة آية قرآنية أو عبارة بخط عربي (خط أميري)، بألوان وخلفية من اختيارك، ونزّلها PNG.">اكتب الآية أو العبارة، اختار الخط والألوان، ونزّل صورة جاهزة للنشر.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="text">النص</label><textarea id="text" style="min-height:110px">وَقُل رَّبِّ زِدْنِي عِلْمًا</textarea></div>
+    <div class="field"><label for="caption">سطر تحت (اسم السورة مثلًا)</label><input type="text" id="caption" value="سورة طه — ١١٤"></div>
+    <div class="panel-grid">
+      <div class="field"><label for="size">حجم الخط</label><input type="number" id="size" value="64" min="24" max="120"></div>
+      <div class="field"><label for="dim">المقاس</label><select id="dim"><option value="1080">1080×1080</option><option value="1200">1200×1200</option><option value="1080x1350">1080×1350</option></select></div>
+    </div>
+    <div class="panel-grid">
+      <div class="field"><label for="fg">لون النص</label><input type="color" id="fg" value="#f3ecff"></div>
+      <div class="field"><label for="bg">لون الخلفية</label><input type="color" id="bg" value="#1b1030"></div>
+    </div>
+    <div class="btn-row"><button class="btn btn-primary" id="go">اعمل الصورة</button>
+      <button class="btn btn-ghost" id="dl" disabled>نزّل PNG</button></div>
+    <div class="note" id="stat"></div>
+  </div>
+  <div class="result" style="display:grid;place-items:center">
+    <canvas id="cv" width="1080" height="1080" style="width:100%;max-width:340px;border-radius:14px"></canvas>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>بنجهّز الصورة على canvas بخط أميري المضمّن في الموقع، والنص العربي بيتشكّل صح في المتصفح.</p><p>تقدر تغيّر الحجم واللون والخلفية، وتضيف اسم السورة تحت الآية.</p><p>النزيل بمقاس ١٠٨٠×١٠٨٠ مناسب لإنستجرام، أو مربع ١٢٠٠ حسب اختيارك.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>الخط إيه؟</summary><p>أميري، خط نسخي واضح مناسب للمصحف والشاشة.</p></details><details><summary>ينفع أنشرها؟</summary><p>أيوه، الصورة ملكك. راجع نص الآية قبل النشر.</p></details><details><summary>لو النص طويل؟</summary><p>قلل حجم الخط أو قسّم النص على سطرين بضغطة Enter.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/prayer-times.html"><div class="ico">🕌</div><h3><span data-ar="مواقيت الصلاة" data-en="Prayer Times">مواقيت الصلاة</span></h3><p><span data-ar="مواقيت الصلاة لأي مدينة، محسوبة في المتصفح." data-en="مواقيت الصلاة لأي مدينة عربية أو عالمية، محسوبة فلكيًا في المتصفح بدون سيرفر. الفجر والظهر والعصر والمغرب والعشاء.">مواقيت الصلاة لأي مدينة، محسوبة في المتصفح.</span></p><div class="tag">أدوات عربية</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var cv=document.getElementById('cv'), ctx=cv.getContext('2d'), stat=document.getElementById('stat');
+var ready=false;
+try{
+  var ff=new FontFace('AmiriLocal','url(/assets/vendor/amiri.woff2)');
+  ff.load().then(function(f){ document.fonts.add(f); ready=true; draw(); }).catch(function(){ stat.textContent='الخط مش اتحمّل — هيستخدم خط النظام.'; ready=true; draw(); });
+}catch(e){ ready=true; }
+function draw(){
+  if(!ready) return;
+  var dim=document.getElementById('dim').value.split('x');
+  var W=parseInt(dim[0],10), H=dim[1]?parseInt(dim[1],10):W;
+  cv.width=W; cv.height=H;
+  var fg=document.getElementById('fg').value, bg=document.getElementById('bg').value;
+  ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
+  var g=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,W*0.75);
+  g.addColorStop(0,'rgba(196,164,255,0.16)'); g.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle='rgba(196,164,255,0.45)'; ctx.lineWidth=Math.max(2,W*0.004);
+  ctx.strokeRect(W*0.05,H*0.05,W*0.9,H*0.9);
+  var size=parseInt(document.getElementById('size').value,10)||64;
+  var text=document.getElementById('text').value.trim();
+  var cap=document.getElementById('caption').value.trim();
+  ctx.direction='rtl'; ctx.textAlign='center'; ctx.textBaseline='middle';
+  var scale=W/1080;
+  ctx.font='bold '+(size*scale)+'px AmiriLocal, Amiri, "Noto Naskh Arabic", serif';
+  var words=text.split('\n'); var lines=[];
+  words.forEach(function(par){
+    var cur='';
+    par.split(' ').forEach(function(w){
+      var test=cur?cur+' '+w:w;
+      if(ctx.measureText(test).width > W*0.78 && cur){ lines.push(cur); cur=w; } else cur=test;
+    });
+    if(cur) lines.push(cur);
+  });
+  var lh=size*scale*1.7, startY=H/2-(lines.length-1)*lh/2-(cap?lh*0.7:0);
+  ctx.fillStyle=fg; ctx.shadowColor='rgba(196,164,255,0.35)'; ctx.shadowBlur=18*scale;
+  lines.forEach(function(l,i){ ctx.fillText(l,W/2,startY+i*lh); });
+  ctx.shadowBlur=0;
+  if(cap){
+    ctx.font=(size*scale*0.42)+'px AmiriLocal, Amiri, serif';
+    ctx.fillStyle='rgba(196,164,255,0.9)';
+    ctx.fillText(cap,W/2,startY+lines.length*lh+lh*0.2);
+  }
+  document.getElementById('dl').disabled=false;
+  stat.textContent='جاهزة ✓ '+W+'×'+H;
+}
+['text','caption','size','dim','fg','bg'].forEach(function(id){ document.getElementById(id).addEventListener('input',draw); });
+document.getElementById('go').addEventListener('click',draw);
+document.getElementById('dl').addEventListener('click',function(){ cv.toBlob(function(b){ S.download(b,'sandouq-ayah.png'); }); });
+setTimeout(draw,400);
+
+</script>
+
+</body>
+</html>

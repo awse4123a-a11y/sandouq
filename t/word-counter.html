@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عداد الكلمات والحروف أونلاين | صندوق</title>
+<meta name="description" content="احسب عدد الكلمات والحروف والأسطر وزمن القراءة لأي نص، مع حدود تويتر وانستجرام. مجاني وبدون تسجيل.">
+<link rel="canonical" href="https://sandouq-taupe.vercel.app/t/word-counter.html">
+<meta name="theme-color" content="#12061f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="صندوق">
+<meta property="og:title" content="عداد الكلمات والحروف أونلاين | صندوق">
+<meta property="og:description" content="احسب عدد الكلمات والحروف والأسطر وزمن القراءة لأي نص، مع حدود تويتر وانستجرام. مجاني وبدون تسجيل.">
+<meta property="og:url" content="https://sandouq-taupe.vercel.app/t/word-counter.html">
+<meta property="og:image" content="https://sandouq-taupe.vercel.app/assets/img/og.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "عداد الكلمات والحروف — Word & Character Counter", "url": "https://sandouq-taupe.vercel.app/t/word-counter.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": ["ar", "en"], "description": "احسب عدد الكلمات والحروف والأسطر وزمن القراءة لأي نص، مع حدود تويتر وانستجرام. مجاني وبدون تسجيل.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+</head>
+<body>
+<div class="blob a"></div><div class="blob b"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark">📦</span> <span data-ar="صندوق" data-en="Sandouq">صندوق</span></a>
+    <button class="menu-btn" aria-label="menu">☰</button>
+    <nav class="nav">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <button class="btn btn-ghost" id="langBtn" style="padding:7px 14px;font-size:14px">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap">
+  <div class="tool-head">
+    <div class="crumbs"><a href="/">صندوق</a> <span>›</span> <a href="/c/text.html">نصوص</a> <span>›</span> <span>عداد الكلمات والحروف</span></div>
+    <h1><span data-ar="عداد الكلمات والحروف" data-en="Word &amp; Character Counter">عداد الكلمات والحروف</span></h1>
+    <p class="lead"><span data-ar="الصق النص وهتشوف عدد الكلمات والحروف والأسطر وزمن القراءة — وكل ده وانت بتكتب." data-en="احسب عدد الكلمات والحروف والأسطر وزمن القراءة لأي نص، مع حدود تويتر وانستجرام. مجاني وبدون تسجيل.">الصق النص وهتشوف عدد الكلمات والحروف والأسطر وزمن القراءة — وكل ده وانت بتكتب.</span></p>
+  </div>
+  <section class="tool-shell">
+<div class="panel-grid">
+  <div>
+    <div class="field"><label for="txt">النص</label>
+      <textarea id="txt" placeholder="الصق أو اكتب النص هنا…"></textarea></div>
+    <div class="btn-row"><button class="btn btn-ghost" id="clear">فضّي المربع</button>
+      <button class="btn btn-ghost" id="copy">انسخ النص</button></div>
+  </div>
+  <div class="result">
+    <div class="stat"><span>الكلمات</span><b id="words">0</b></div>
+    <div class="stat"><span>الحروف (من غير مسافات)</span><b id="chars">0</b></div>
+    <div class="stat"><span>الحروف (بالمسافات)</span><b id="charsAll">0</b></div>
+    <div class="stat"><span>الأسطر</span><b id="lines">0</b></div>
+    <div class="stat"><span>زمن القراءة</span><b id="read">0 ثانية</b></div>
+    <div class="stat"><span>زمن الكلام</span><b id="speak">0 ثانية</b></div>
+    <div class="stat"><span>حد تويتر (٢٨٠)</span><b id="tw">0 / 280</b></div>
+    <div class="stat"><span>كابشن انستجرام (٢٢٠٠)</span><b id="ig">0 / 2200</b></div>
+  </div>
+</div>
+</section>
+  <section class="prose"><h2>إزاي الأداة بتشتغل / How it works</h2><p>العدّ بيحصل على النص اللي في المربع على طول، من غير أي إرسال.</p><p>الكلمة = أي مجموعة حروف مفصولة بمسافة. الحروف بتتعد من غير المسافات.</p><p>زمن القراءة محسوب على ٢٠٠ كلمة في الدقيقة، والكلام على ١٣٠ كلمة في الدقيقة.</p></section>
+  <section class="faq" style="margin-top:26px"><h2 style="font-size:22px;margin:0 0 12px">أسئلة / FAQ</h2><details><summary>بيعدّ الحروف العربية صح؟</summary><p>أيوه، بيعدّ الحروف والرموز كلها ما عدا المسافات والأسطر.</p></details><details><summary>حدود المنصات؟</summary><p>تويتر ٢٨٠ حرف، انستجرام ٢٢٠٠ حرف للكابشن. دي حدود المنصات وقت كتابة الصفحة.</p></details><details><summary>بيحفظ النص؟</summary><p>لا، لو عملت تحديث بيرجع فاضي.</p></details></section>
+  <section class="related"><h2><span data-ar="أدوات تانية" data-en="More tools">أدوات تانية</span></h2><div class="grid"><a class="card reveal" href="/t/tashkeel.html"><div class="ico">✂️</div><h3><span data-ar="إزالة التشكيل" data-en="Remove Arabic Diacritics">إزالة التشكيل</span></h3><p><span data-ar="شيل التشكيل والتطويل من النص العربي، وحوّل الأرقام بضغطة." data-en="أداة مجانية لإزالة التشكيل (الفتحة والضمة والكسرة والسكون) والتطويل من النص العربي، وتحويل الأرقام.">شيل التشكيل والتطويل من النص العربي، وحوّل الأرقام بضغطة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/fancy-text.html"><div class="ico">✨</div><h3><span data-ar="زخرفة النص" data-en="Fancy Text">زخرفة النص</span></h3><p><span data-ar="نص مزخرف جاهز للبايو والبوستات، بالعربي والإنجليزي." data-en="زوّق نصك بأشكال ورموز جاهزة للبايو والبوستات. يعمل في المتصفح، ومجاني بدون تسجيل.">نص مزخرف جاهز للبايو والبوستات، بالعربي والإنجليزي.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/upper-case.html"><div class="ico">📝</div><h3><span data-ar="تحويل لأحرف كبيرة" data-en="Uppercase">تحويل لأحرف كبيرة</span></h3><p><span data-ar="حوّل كل حروف النص لأحرف كبيرة." data-en="Turn every letter into uppercase.">حوّل كل حروف النص لأحرف كبيرة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/lower-case.html"><div class="ico">📝</div><h3><span data-ar="تحويل لأحرف صغيرة" data-en="Lowercase">تحويل لأحرف صغيرة</span></h3><p><span data-ar="حوّل كل حروف النص لأحرف صغيرة." data-en="Turn every letter into lowercase.">حوّل كل حروف النص لأحرف صغيرة.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/title-case.html"><div class="ico">📝</div><h3><span data-ar="كل كلمة بحرف كبير" data-en="Title Case">كل كلمة بحرف كبير</span></h3><p><span data-ar="خلّي أول حرف من كل كلمة كبير." data-en="Capitalize the first letter of every word.">خلّي أول حرف من كل كلمة كبير.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/sentence-case.html"><div class="ico">📝</div><h3><span data-ar="أول حرف كبير" data-en="Sentence Case">أول حرف كبير</span></h3><p><span data-ar="خلّي أول حرف في كل جملة كبير." data-en="Capitalize the first letter of each sentence.">خلّي أول حرف في كل جملة كبير.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/alternating-case.html"><div class="ico">📝</div><h3><span data-ar="أحرف متبادلة" data-en="Alternating Case">أحرف متبادلة</span></h3><p><span data-ar="بدّل بين الكبير والصغير حرف بحرف." data-en="Alternate upper and lower case letters.">بدّل بين الكبير والصغير حرف بحرف.</span></p><div class="tag">نصوص</div></a><a class="card reveal" href="/t/reverse-text.html"><div class="ico">📝</div><h3><span data-ar="عكس النص" data-en="Reverse Text">عكس النص</span></h3><p><span data-ar="اقلب حروف النص من الآخر للأول." data-en="Reverse the characters of the text.">اقلب حروف النص من الآخر للأول.</span></p><div class="tag">نصوص</div></a></div></section>
+</div></main>
+<footer class="footer">
+  <div class="wrap">
+    <div data-ar="صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات." data-en="Sandouq — 633 free tools that run in your browser, no sign-up, no uploads.">صندوق — 633 أداة مجانية بتشتغل في متصفحك، من غير تسجيل ولا رفع ملفات.</div>
+    <div class="links">
+      <a href="/#tools" data-ar="الأدوات" data-en="Tools">الأدوات</a>
+      <a href="/guide.html" data-ar="إزاي بتشتغل" data-en="How it works">إزاي بتشتغل</a>
+      <a href="/about.html" data-ar="عن صندوق" data-en="About">عن صندوق</a>
+      <a href="/sitemap.xml" data-ar="خريطة الموقع" data-en="Sitemap">خريطة الموقع</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/app.js"></script>
+<script>
+
+var txt=document.getElementById('txt');
+function human(sec){
+  if(sec<60) return Math.round(sec)+' ثانية';
+  var m=Math.floor(sec/60), s=Math.round(sec%60);
+  return m+' دقيقة'+(s?' و'+s+' ثانية':'');
+}
+function calc(){
+  var v=txt.value;
+  var words=v.trim()?v.trim().split(/\s+/).length:0;
+  var noSpace=v.replace(/\s/g,'').length;
+  var lines=v?v.split(/\n/).length:0;
+  document.getElementById('words').textContent=words.toLocaleString('en-US');
+  document.getElementById('chars').textContent=noSpace.toLocaleString('en-US');
+  document.getElementById('charsAll').textContent=v.length.toLocaleString('en-US');
+  document.getElementById('lines').textContent=lines;
+  document.getElementById('read').textContent=human(words/200*60);
+  document.getElementById('speak').textContent=human(words/130*60);
+  var tw=document.getElementById('tw'); tw.textContent=v.length+' / 280';
+  tw.className=v.length>280?'warn':'ok';
+  var ig=document.getElementById('ig'); ig.textContent=v.length+' / 2200';
+  ig.className=v.length>2200?'warn':'ok';
+}
+txt.addEventListener('input',calc);
+document.getElementById('clear').addEventListener('click',function(){txt.value='';calc();txt.focus();});
+document.getElementById('copy').addEventListener('click',function(){S.copy(txt.value,this);});
+calc();
+
+</script>
+
+</body>
+</html>
